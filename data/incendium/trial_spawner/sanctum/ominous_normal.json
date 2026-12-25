@@ -1,0 +1,171 @@
+{
+    "loot_tables_to_eject": [
+      {
+        "data": "minecraft:blocks/poppy",
+        "weight": 3
+      }
+    ],
+    "spawn_range": 75,
+    "total_mobs": 18.0,
+    "simultaneous_mobs": 13.0,
+    "total_mobs_added_per_player": 3,
+    "simultaneous_mobs_added_per_player": 3,
+    "spawn_potentials": [
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:pillager",
+            "Tags": ["in.sanctum","in.sanctum_apostle"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              },
+              "mainhand": {
+                "id": "crossbow"
+              }
+            }
+          }
+        },
+        "weight": 10
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:pillager",
+            "Tags": ["in.sanctum","in.sanctum_cultist"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              },
+              "mainhand": {
+                "id": "crossbow"
+              }
+            }
+          }
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:vindicator",
+            "Tags": ["in.sanctum","in.sanctum_protector"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              },
+              "mainhand": {
+                "id": "iron_axe"
+              }
+            }
+          }
+        },
+        "weight": 10
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:vindicator",
+            "Tags": ["in.sanctum","in.sanctum_inquisitor"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              },
+              "mainhand": {
+                "id": "iron_axe"
+              }
+            }
+          }
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:evoker",
+            "Tags": ["in.sanctum","in.sanctum_ritualist"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:illusioner",
+            "Tags": ["in.sanctum","in.sanctum_illusionist"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              },
+              "mainhand": {
+                "id": "bow"
+              }
+            }
+          }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:ravager",
+            "Tags": ["in.sanctum","in.sanctum_ravager"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "weight": 1
+      }
+    ],
+    "ticks_between_spawn": 1
+  }

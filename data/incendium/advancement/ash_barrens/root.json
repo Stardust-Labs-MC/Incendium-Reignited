@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "smooth_basalt"
+    },
+    "title": {
+      "translate":"incendium.advancement.ash_barrens.root.title","fallback":"The Dust Settles"
+    },
+    "description": {
+      "translate":"incendium.advancement.ash_barrens.root.desc","fallback":"Enter the Ash Barrens, the forgotten home"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "parent": "incendium:adventure/root",
+  "criteria": {
+    "incendium:ash_barrens": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "location_check",
+          "predicate": {
+            "biomes": "incendium:ash_barrens"
+          }
+        }
+      }
+    }
+  }
+}

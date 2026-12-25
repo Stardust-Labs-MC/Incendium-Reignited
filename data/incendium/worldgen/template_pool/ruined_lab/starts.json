@@ -1,0 +1,15 @@
+{
+  "name": "minecraft:ruined_lab/starts",
+  "fallback": "incendium:ruined_lab/starts",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "location": "incendium:ruined_lab/the_lab",
+        "processors": "incendium:lab",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

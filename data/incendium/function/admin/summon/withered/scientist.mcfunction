@@ -1,0 +1,2 @@
+summon wither_skeleton ~ ~ ~ {Tags:["in.ruined_lab","in.withered_scientist"]}
+execute as @n[type=wither_skeleton,distance=..2,tag=!in.checked,tag=in.withered_scientist] run function incendium:entity/ruined_lab/scientist

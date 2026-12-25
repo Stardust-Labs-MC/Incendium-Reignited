@@ -1,0 +1,155 @@
+{
+  "description": "",
+  "exclusive_set": [
+    "lunge"
+  ],
+  "supported_items": "redstone",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "mainhand",
+    "offhand"
+  ],
+  "effects": {
+    "post_piercing_attack": [
+      {
+        "effect": {
+          "type": "minecraft:change_item_damage",
+          "amount": 1
+        },
+        "requirements": {
+          "type": "inverted",
+          "term": {
+            "type": "entity_scores",
+            "entity": "this",
+            "scores": {
+              "in.melee_cd": {
+                "min": 1
+              }
+            }
+          }
+        }
+      },
+      {
+        "effect": {
+          "type": "all_of",
+          "effects": [
+            {
+              "type": "run_function",
+              "function": "incendium:item/dawnlight_spear/start_projectile"
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/check_item/item_check_main"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "slots": {
+                  "weapon.mainhand": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "incendium:technical/item/dawnlight_spear"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "periodic_tick": 10
+              }
+            },
+            {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "weapon.mainhand": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "incendium": {
+                          "item": "dawnlight_spear"
+                      }
+                    }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/check_item/item_check_off"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "slots": {
+                  "weapon.offhand": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "incendium:technical/item/dawnlight_spear"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "periodic_tick": 10
+              }
+            },
+            {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "weapon.offhand": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "incendium": {
+                          "item": "dawnlight_spear"
+                      }
+                    }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+      }
+    ]
+  }
+}

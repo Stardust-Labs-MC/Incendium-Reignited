@@ -1,0 +1,89 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_axe",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.blazing_hatchet.name",
+                  "fallback": "Blazing Hatchet",
+                  "color": "#ff6622",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.blazing_hatchet.desc1",
+                    "fallback": "Packs a fiery, yet powerful punch",
+                    "color": "#ff8844",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "attribute_modifiers": [
+                  {
+                    "type": "attack_damage",
+                    "id": "base_attack_damage",
+                    "amount": 8,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "attack_speed",
+                    "id": "base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450002
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "blazing_hatchet"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "enchantments": {
+                  "incendium:technical/item/blazing_hatchet": 1
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "item_model": "minecraft:copper_axe",
+                "minimum_attack_charge": 0.6
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

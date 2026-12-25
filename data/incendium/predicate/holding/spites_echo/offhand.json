@@ -1,0 +1,20 @@
+{
+    "type": "minecraft:entity_properties",
+    "entity": "this",
+    "predicate": {
+      "entity_type": "minecraft:player",
+      "equipment": {
+        "offhand": {
+          "items": "minecraft:goat_horn",
+          "predicates": {
+            "minecraft:custom_data": {
+              "incendium": {
+                  "item": "spites_echo"
+              }
+          }
+          }
+        }
+      }
+    }
+  }
+  

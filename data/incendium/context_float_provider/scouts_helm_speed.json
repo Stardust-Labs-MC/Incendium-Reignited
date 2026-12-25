@@ -1,0 +1,41 @@
+{
+      "type": "round",
+      "input": {
+        "type": "min",
+        "inputs": [
+          {
+            "type": "sub",
+            "left": {
+              "type": "div",
+              "left": {
+                "type": "storage",
+                "storage": "incendium:temp",
+                "path": "temp.speed"
+              },
+              "right": {
+                "type": "storage",
+                "storage": "incendium:temp",
+                "path": "temp.health"
+              }
+            },
+            "right": 10
+          },
+          {
+            "type": "number_dispatcher",
+            "cases": [
+              {
+                "condition": {
+                  "type": "entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "entity_type": "player"
+                  }
+                },
+                "value": 25
+              }
+            ],
+            "default": 10
+          }
+        ]
+      }
+    }

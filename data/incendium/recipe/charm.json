@@ -1,0 +1,79 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "show_notification": true,
+  "category": "misc",
+  "key": {
+    "#": "minecraft:blaze_powder",
+    "X": "minecraft:nether_star"
+  },
+  "pattern": [
+    "###",
+    "#X#",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:nether_star",
+    "components":{
+                "item_name": {
+                  "translate": "incendium.item.charm.name",
+                  "fallback": "Infernal Charm",
+                  "color": "#ff3333",
+                  "italic": false
+                },
+                "lore": [
+                  {"text":""},
+                  {
+                    "translate": "incendium.item.charm.desc1",
+                    "fallback": "The infernal sacrifice",
+                    "color": "#ff1234",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450209
+                  ]
+                },
+                "minecraft:consumable": {
+                  "consume_seconds": 1.5,
+                  "animation": "trident",
+                  "sound": {
+                    "sound_id": "entity.blaze.burn",
+                    "range": 7
+                  },
+                  "has_consume_particles": false
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "charm"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "use_cooldown": {
+                  "seconds": 5,
+                  "cooldown_group": "incendium:charm"
+                }
+              }
+  }
+}

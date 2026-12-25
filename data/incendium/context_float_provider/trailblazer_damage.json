@@ -1,0 +1,93 @@
+{
+  "type": "mul",
+  "inputs": [
+    {
+      "type": "minecraft:add",
+      "inputs": [
+        {
+          "type": "minecraft:min",
+          "inputs": [
+            {
+              "type": "minecraft:max",
+              "inputs": [
+                6,
+                {
+                  "type": "mul",
+                  "inputs": [
+                    {
+                      "type": "minecraft:length",
+                      "inputs": [
+                        {
+                          "type": "abs",
+                          "input": {
+                            "type": "minecraft:sub",
+                            "left": {
+                              "type": "minecraft:storage",
+                              "storage": "incendium:temp",
+                              "path": "temp.start_pos_x"
+                            },
+                            "right": {
+                              "type": "minecraft:storage",
+                              "storage": "incendium:temp",
+                              "path": "temp.end_pos_x"
+                            }
+                          }
+                        },
+                        {
+                          "type": "abs",
+                          "input": {
+                            "type": "minecraft:sub",
+                            "left": {
+                              "type": "minecraft:storage",
+                              "storage": "incendium:temp",
+                              "path": "temp.start_pos_y"
+                            },
+                            "right": {
+                              "type": "minecraft:storage",
+                              "storage": "incendium:temp",
+                              "path": "temp.end_pos_y"
+                            }
+                          }
+                        },
+                        {
+                          "type": "abs",
+                          "input": {
+                            "type": "minecraft:sub",
+                            "left": {
+                              "type": "minecraft:storage",
+                              "storage": "incendium:temp",
+                              "path": "temp.start_pos_z"
+                            },
+                            "right": {
+                              "type": "minecraft:storage",
+                              "storage": "incendium:temp",
+                              "path": "temp.end_pos_z"
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    0.5
+                  ]
+                }
+              ]
+            },
+            55
+          ]
+        },
+        {
+          "type": "mul",
+          "inputs": [
+            {
+              "type": "minecraft:storage",
+              "storage": "incendium:temp",
+              "path": "temp.pow"
+            },
+            0.5
+          ]
+        }
+      ]
+    },
+    10
+  ]
+}

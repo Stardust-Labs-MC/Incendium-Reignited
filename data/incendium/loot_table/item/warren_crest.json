@@ -1,0 +1,71 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:gold_ingot",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.warren_crest.name",
+                  "fallback": "Warren Crest",
+                  "color": "#f8d40d",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.warren_crest.desc1",
+                    "fallback": "Proof of the war between Piglins and the Withered",
+                    "color": "#ff8844",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.warren_crest.desc2",
+                    "fallback": "May hold some value to some remaining Piglins",
+                    "color": "#ff8844",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450273
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "warren_crest"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

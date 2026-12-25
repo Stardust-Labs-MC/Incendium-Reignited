@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+
+    {"id":"item_display","required": false},
+    {"id":"armor_stand","required": false},
+    {"id":"marker","required": false}
+
+    
+  ]
+}

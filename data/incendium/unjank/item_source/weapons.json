@@ -1,0 +1,77 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/blazing_hatchet"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/greatsword_of_sacrifice"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/scarlet_rapier"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/daybreaker"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/warping_witherblade"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/withersbane"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/piglin_slayer"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/dawnlight_spear"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/permafrost_pike"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/voltaic_trident"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/ragnarok"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/trailblazer"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/firestorm"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/holy_wrath"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/multiplex"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/sentrys_wrath"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/spites_echo"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/weapon/cake_batter"
+    }
+  ]
+}

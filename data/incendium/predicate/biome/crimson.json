@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:location_check",
+  "predicate": {
+    "biomes": [
+      "crimson_forest",
+      "incendium:magma_marsh"
+    ]
+  }
+}

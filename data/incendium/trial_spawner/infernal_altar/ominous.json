@@ -1,0 +1,46 @@
+{
+    "loot_tables_to_eject": [
+      {
+        "data": "incendium:infernal/spawners_ominous",
+        "weight": 1
+      }
+    ],
+    "spawn_range": 18,
+    "total_mobs": 6.0,
+    "simultaneous_mobs": 3.0,
+    "simultaneous_mobs_added_per_player": 1,
+    "total_mobs_added_per_player": 2,
+    "items_to_drop_when_ominous": "incendium:technical/ominous_item_drops",
+    "spawn_potentials": [
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:blaze",
+            "Tags": [
+              "in.dune_blaze"
+              ],
+          "equipment": {
+            "feet": {
+              "id": "clock",
+              "components": {
+                "minecraft:enchantments": {
+                  "incendium:technical/init": 1
+                }
+              }
+            }
+          }
+        }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:magma_cube"
+          }
+        },
+        "weight": 1
+      }
+    ],
+    "ticks_between_spawn": 1
+  }

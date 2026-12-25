@@ -1,0 +1,101 @@
+{
+  "description": "",
+  "supported_items": "minecraft:clock",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/toxic_heap/toxic_slime/main"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+              "periodic_tick": 20,
+              "entity_tags": {
+                "all_of": [
+                  "in.toxic_slime"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "%toxic_slimeAI"
+                },
+                "score": "in.config"
+              },
+              "test": 1
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:spawn_particles",
+          "particle": {
+            "type": "minecraft:falling_dust",
+            "block_state": "minecraft:slime_block"
+          },
+          "horizontal_position": {
+            "type": "in_bounding_box"
+          },
+          "vertical_position": {
+            "type": "in_bounding_box"
+          },
+          "horizontal_velocity": {},
+          "vertical_velocity": {},
+          "speed": 0
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "periodic_tick": 4
+              }
+            },
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "%toxic_slimeAI"
+                },
+                "score": "in.config"
+              },
+              "test": 1
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:prevent_armor_change": {},
+    "prevent_equipment_drop": {}
+  }
+}

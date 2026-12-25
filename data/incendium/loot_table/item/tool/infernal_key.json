@@ -1,0 +1,74 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_scrap",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.infernal_key.name",
+                  "fallback": "Infernal Key",
+                  "color": "#ff3333",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.infernal_key.desc1",
+                    "fallback": "A choice awaits you under the Altar",
+                    "color": "#b71e35",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.item.infernal_key.desc2",
+                    "fallback": "Unlocks Infernal Vault",
+                    "color": "#636060",
+                    "italic": false
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450210
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "infernal_key"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "item_model": "minecraft:trial_key",
+                "enchantment_glint_override": true
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

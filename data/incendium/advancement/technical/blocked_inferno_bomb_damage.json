@@ -1,0 +1,34 @@
+{
+  "parent": "incendium:technical/root",
+  "criteria": {
+    "direct": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "dealt": {
+            "min": 0
+          },
+          "type": {
+            "direct_entity": {
+              "entity_type": "minecraft:blaze",
+              "entity_tags": {
+                "any_of": [
+                  "in.hovering_inferno"
+                ]
+              }
+            }
+          },
+          "blocked": true
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "direct"
+    ]
+  ],
+  "rewards": {
+    "function": "incendium:inferno/boss/fire_bomb/player_blocked"
+  }
+}

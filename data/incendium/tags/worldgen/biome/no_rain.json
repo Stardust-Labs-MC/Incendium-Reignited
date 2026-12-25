@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#minecraft:is_badlands",
+    "#minecraft:is_savanna",
+    "#has_structure/desert_pyramid",
+    "#has_structure/village_desert",
+    "#has_structure/ruined_portal_desert",
+    "minecraft:the_void"
+  ]
+}

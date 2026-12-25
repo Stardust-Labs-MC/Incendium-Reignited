@@ -1,0 +1,1 @@
+loot give @s loot incendium:item/weapon/voltaic_trident

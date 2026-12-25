@@ -1,0 +1,41 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "stone_sword",
+          "weight": 1,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": "§4§kPIGLIN SLAYER",
+                "custom_model_data": {
+                  "floats": [
+                    1450607
+                  ]
+                },
+                "minecraft:max_damage": 1562,
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "piglin_slayer"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "enchantments": {
+                  "incendium:pork_cleaver": 3
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

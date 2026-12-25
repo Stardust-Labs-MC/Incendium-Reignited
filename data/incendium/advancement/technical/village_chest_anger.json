@@ -1,0 +1,215 @@
+{
+  "parent": "incendium:technical/root",
+  "criteria": {
+    "loot_blacksmith": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "player": {
+            "type": "minecraft:all_of",
+            "terms": [
+                  {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "%piglin_villageAI"
+                  },
+                  "score": "in.config"
+                },
+                "test": 1
+              },
+              {
+                "type": "minecraft:inverted",
+                "term": "incendium:wearing/gold"
+              },
+              "incendium:player/gamemode_living"
+            ]
+          },
+        "loot_tables": "incendium:cvill/blacksmith"
+      }
+    },
+    "loot_butcher": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "player": {
+            "type": "minecraft:all_of",
+            "terms": [
+                  {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "%piglin_villageAI"
+                  },
+                  "score": "in.config"
+                },
+                "test": 1
+              },
+              {
+                "type": "minecraft:inverted",
+                "term": "incendium:wearing/gold"
+              },
+              "incendium:player/gamemode_living"
+            ]
+          },
+        "loot_tables": "incendium:cvill/butcher"
+      }
+    },
+    "loot_farmer": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "player": {
+            "type": "minecraft:all_of",
+            "terms": [
+                  {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "%piglin_villageAI"
+                  },
+                  "score": "in.config"
+                },
+                "test": 1
+              },
+              {
+                "type": "minecraft:inverted",
+                "term": "incendium:wearing/gold"
+              },
+              "incendium:player/gamemode_living"
+            ]
+          },
+        "loot_tables": "incendium:cvill/farmer"
+      }
+    },
+    "loot_low": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "player": {
+            "type": "minecraft:all_of",
+            "terms": [
+                  {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "%piglin_villageAI"
+                  },
+                  "score": "in.config"
+                },
+                "test": 1
+              },
+              {
+                "type": "minecraft:inverted",
+                "term": "incendium:wearing/gold"
+              },
+              "incendium:player/gamemode_living"
+            ]
+          },
+        "loot_tables": "incendium:cvill/low"
+      }
+    },
+    "loot_lumberjack": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "player": {
+            "type": "minecraft:all_of",
+            "terms": [
+                  {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "%piglin_villageAI"
+                  },
+                  "score": "in.config"
+                },
+                "test": 1
+              },
+              {
+                "type": "minecraft:inverted",
+                "term": "incendium:wearing/gold"
+              },
+              "incendium:player/gamemode_living"
+            ]
+          },
+        "loot_tables": "incendium:cvill/lumberjack"
+      }
+    },
+    "loot_medium": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "player": {
+            "type": "minecraft:all_of",
+            "terms": [
+                  {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "%piglin_villageAI"
+                  },
+                  "score": "in.config"
+                },
+                "test": 1
+              },
+              {
+                "type": "minecraft:inverted",
+                "term": "incendium:wearing/gold"
+              },
+              "incendium:player/gamemode_living"
+            ]
+          },
+        "loot_tables": "incendium:cvill/medium"
+      }
+    },
+    "loot_wood": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "player": {
+            "type": "minecraft:all_of",
+            "terms": [
+                  {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "%piglin_villageAI"
+                  },
+                  "score": "in.config"
+                },
+                "test": 1
+              },
+              {
+                "type": "minecraft:inverted",
+                "term": "incendium:wearing/gold"
+              },
+              "incendium:player/gamemode_living"
+            ]
+          },
+        "loot_tables": "incendium:cvill/wood"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "loot_blacksmith",
+      "loot_butcher",
+      "loot_farmer",
+      "loot_low",
+      "loot_lumberjack",
+      "loot_medium",
+      "loot_wood"
+    ]
+  ],
+  "rewards": {
+    "function": "incendium:entity/villagers/anger_villagers"
+  }
+}

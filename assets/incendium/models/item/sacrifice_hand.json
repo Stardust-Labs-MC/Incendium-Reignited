@@ -1,0 +1,37 @@
+{
+	"parent": "minecraft:item/handheld",
+	"textures": {
+		"1": "incendium:item/sacrifice",
+		"particle": "incendium:item/sacrifice",
+		"layer0": "incendium:item/sacrifice_hand"
+	},
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-88.25, 87.7, 143],
+			"translation": [-0.5, 12.5, 4],
+			"scale": [1.75, 1.75, 1]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [151.75, 87.7, 175.69],
+			"translation": [0, 12.5, 4],
+			"scale": [1.75, 1.75, 1]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -90, 25],
+			"translation": [1.13, 7.7, 2.13],
+			"scale": [1.5, 1.5, 1]
+		},
+		"firstperson_lefthand": {
+			"rotation": [0, 90, -25],
+			"translation": [1.13, 7.7, 2.13],
+			"scale": [1.5, 1.5, 1]
+		},
+		"gui": {
+			"translation": [4.25, 4.25, 0],
+			"scale": [1.5, 1.5, 1]
+		},
+		"fixed": {
+			"scale": [2, 2, 2]
+		}
+	}
+}

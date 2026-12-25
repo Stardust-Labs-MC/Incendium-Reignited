@@ -1,0 +1,9 @@
+{
+    "replace": false,
+    "values": [
+        "incendium:magic_fire",
+        "incendium:thunder",
+        "incendium:holy_blight",
+        "incendium:inferno_attack_blockable"
+    ]
+}

@@ -1,0 +1,31 @@
+{
+  "structures": [
+    {
+      "structure": "incendium:ruined_lab",
+      "weight": 1
+    },
+    {
+      "structure": "incendium:sanctum",
+      "weight": 1
+    },
+    {
+      "structure": "incendium:forbidden_castle",
+      "weight": 1
+    },
+    {
+      "structure": "incendium:nether_reactor",
+      "weight": 3
+    },
+    {
+      "structure": "incendium:pipeline",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "salt": 6767,
+    "spacing": 42,
+    "separation": 21,
+    "type": "minecraft:random_spread",
+    "spread_type": "linear"
+  }
+}

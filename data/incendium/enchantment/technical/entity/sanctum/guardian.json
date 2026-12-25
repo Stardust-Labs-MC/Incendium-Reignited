@@ -1,0 +1,79 @@
+{
+  "description": "",
+  "supported_items": "minecraft:golden_helmet",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/sanctum/guardian/main"
+        },
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "periodic_tick": 100
+          }
+        }
+      }
+    ],
+    "minecraft:damage_immunity": [
+      {
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:damage_source_properties",
+              "predicate": {
+                "tags": [
+                  {
+                    "id": "#minecraft:is_explosion",
+                    "expected": true
+                  }
+                ],
+                "source_entity": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.sanctum_guardian"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "effect": {}
+      },
+      {
+        "effect": {},
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:is_fire",
+                "expected": true
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "minecraft:prevent_armor_change": {},
+    "prevent_equipment_drop": {}
+  }
+}

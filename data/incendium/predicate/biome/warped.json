@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:location_check",
+  "predicate": {
+    "biomes": [
+      "warped_forest",
+      "incendium:inverted_forest"
+    ]
+  }
+}

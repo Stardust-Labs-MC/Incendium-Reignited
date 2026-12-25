@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "weapon": {
+      "item_damage_per_attack": 4
+    },
+    "minecraft:attack_animation": {
+      "type": "stab",
+      "duration": 21
+    },
+    "minecraft:piercing_weapon": {
+      "deals_knockback": true,
+      "dismounts": false,
+      "sound": "item.spear.lunge_3",
+      "hit_sound": "item.spear.hit"
+    },
+    "damage_type": "player_attack"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "id": "minecraft:amethyst_block"
+          }
+        },
+        "placement": []
+      },
+      "weight": 5
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:simple_block",
+          "to_place": {
+            "id": "minecraft:budding_amethyst"
+          },
+          "schedule_tick": true
+        },
+        "placement": []
+      },
+      "weight": 1
+    }
+  ]
+}

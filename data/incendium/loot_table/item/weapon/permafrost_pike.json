@@ -1,0 +1,133 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_spear",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.permafrost_pike.name",
+                  "fallback": "Permafrost Pike",
+                  "color": "#0088ff",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.permafrost_pike.desc1",
+                    "fallback": "Freezes souls to the core",
+                    "color": "#0055aa",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/permafrost_pike": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450003
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 5,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.4,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:friction_modifier",
+                    "id": "minecraft:base_friction_modifier_mainhand",
+                    "amount": -1,
+                    "operation": "add_value",
+                    "slot": "mainhand",
+                    "display": {
+                      "type": "hidden"
+                    }
+                  },
+                  {
+                    "type": "minecraft:friction_modifier",
+                    "id": "minecraft:base_friction_modifier_offhand",
+                    "amount": -1,
+                    "operation": "add_value",
+                    "slot": "offhand",
+                    "display": {
+                      "type": "hidden"
+                    }
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "permafrost_pike"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minimum_attack_charge": 1,
+                "minecraft:damage_type": "incendium:chilling",
+                "item_model": "diamond_spear",
+                "minecraft:kinetic_weapon": {
+                  "damage_conditions": {
+                    "max_duration_ticks": 125,
+                    "min_relative_speed": 4.6
+                  },
+                  "damage_multiplier": 1.1,
+                  "delay_ticks": 12,
+                  "dismount_conditions": {
+                    "max_duration_ticks": 50,
+                    "min_speed": 9
+                  },
+                  "forward_movement": 0.38,
+                  "hit_sound": "entity.player.hurt_freeze",
+                  "knockback_conditions": {
+                    "max_duration_ticks": 90,
+                    "min_speed": 5.1
+                  },
+                  "sound": "minecraft:item.spear.use"
+                },
+                "minecraft:piercing_weapon": {
+                  "hit_sound": "entity.player.hurt_freeze",
+                  "sound": "minecraft:item.spear.attack"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

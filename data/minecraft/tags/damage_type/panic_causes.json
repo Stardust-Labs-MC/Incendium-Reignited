@@ -1,0 +1,13 @@
+{
+    "replace": false,
+    "values": [
+        "incendium:thunder",
+        "incendium:holy_blight",
+        "incendium:magic_fire",
+        "incendium:chilling",
+        "incendium:holy_might",
+        "incendium:inferno_attack",
+        "incendium:inferno_attack_blockable",
+        "incendium:echos"
+    ]
+}

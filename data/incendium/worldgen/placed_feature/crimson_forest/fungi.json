@@ -1,0 +1,45 @@
+{
+  "feature": "incendium:crimson_forest/fungi",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 9
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:volume_match",
+            "min": [-1, 0, -1],
+            "max": [1, 0, 1],
+            "match": {
+              "type": "minecraft:not",
+              "predicate": {
+                "type": "minecraft:matching_blocks",
+                "blocks": "minecraft:crimson_stem"
+              }
+            }
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "blocks": "#minecraft:air"
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              -1,
+              0
+            ],
+            "blocks": "minecraft:crimson_nylium"
+          }
+        ]
+      }
+    }
+  ]
+}

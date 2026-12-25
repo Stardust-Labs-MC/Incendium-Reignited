@@ -1,0 +1,2 @@
+# entity detection macro
+$execute positioned ~ ~ ~ at @n[type=!#incendium:other,distance=..7,predicate=!incendium:player/creative_spectator,tag=!in.$(owner_seg1)$(owner_seg2)$(owner_seg3)$(owner_seg4)] run function incendium:item/prismatic_shield/prismatic_vault/attack_entity_check

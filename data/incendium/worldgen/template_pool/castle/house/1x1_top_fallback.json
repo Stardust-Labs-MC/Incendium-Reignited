@@ -1,0 +1,24 @@
+{
+  "name": "incendium:generic",
+  "fallback": "incendium:castle/house/1x1_top_fallback",
+  "elements": [
+    {
+      "weight": 6,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/fallback_top1",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/fallback_top2",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

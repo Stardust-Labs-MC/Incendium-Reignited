@@ -1,0 +1,567 @@
+{
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:netherite_sword"
+    },
+    "title": {
+      "translate": "incendium.advancement.combat.hunted_all.title",
+      "fallback": "A Hunter's Will Forged of Fire"
+    },
+    "description": {
+      "translate": "incendium.advancement.combat.hunted_all.desc",
+      "fallback": "Slay Every Unique Hostile Mob from Incendium"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "parent": "incendium:combat/root",
+  "criteria": {
+    "incendium:piglin_knight": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "piglin_brute",
+            "entity_tags": {
+              "all_of": [
+                "in.knight"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:piglin_archer": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "piglin",
+            "entity_tags": {
+              "all_of": [
+                "in.archer"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:piglin_scout": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "piglin_brute",
+            "entity_tags": {
+              "all_of": [
+                "in.scout"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:piglin_alchemist": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "piglin_brute",
+            "entity_tags": {
+              "all_of": [
+                "in.alchemist"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:piglin_blacksmith": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "piglin_brute",
+            "entity_tags": {
+              "all_of": [
+                "in.blacksmith"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:piglin_paratrooper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "piglin_brute",
+            "entity_tags": {
+              "all_of": [
+                "in.paratrooper"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:piglin_pyro": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "piglin",
+            "entity_tags": {
+              "all_of": [
+                "in.pyro"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:piglin_knight_captain": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "piglin_brute",
+            "entity_tags": {
+              "all_of": [
+                "in.knight_captain"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:sanctum_cultist": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "pillager",
+            "entity_tags": {
+              "all_of": [
+                "in.sanctum_cultist"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:sanctum_inquisitor": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "vindicator",
+            "entity_tags": {
+              "all_of": [
+                "in.sanctum_inquisitor"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:sanctum_protector": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "vindicator",
+            "entity_tags": {
+              "all_of": [
+                "in.sanctum_protector"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:sanctum_ritualist": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "evoker",
+            "entity_tags": {
+              "all_of": [
+                "in.sanctum_ritualist"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:sanctum_ravager": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "ravager",
+            "entity_tags": {
+              "all_of": [
+                "in.sanctum_ravager"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:sanctum_illusionist": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "illusioner",
+            "entity_tags": {
+              "all_of": [
+                "in.sanctum_illusionist"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:sanctum_apostle": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "pillager",
+            "entity_tags": {
+              "all_of": [
+                "in.sanctum_apostle"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:sanctum_guardian": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "pillager",
+            "entity_tags": {
+              "all_of": [
+                "in.sanctum_guardian"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:reactor_worker": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "bogged",
+            "entity_tags": {
+              "all_of": [
+                "in.reactor_worker"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:reactor_sentry": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "ghast",
+            "entity_tags": {
+              "all_of": [
+                "in.ghast_sentry"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:reactor_director": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "wither_skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.director"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:toxic_slime": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "slime",
+            "entity_tags": {
+              "all_of": [
+                "in.toxic_slime"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:skele_bro": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.skele_bro"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:torte": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.torte"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:withered_warrior": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "wither_skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.warrior"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:withered_scientist": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "wither_skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.withered_scientist"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:withered_guard": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "wither_skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.withered_guard"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:withered_forger": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "wither_skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.withered_forger"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:pipeline_sentry": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "blaze",
+            "entity_tags": {
+              "all_of": [
+                "in.sentry"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:dune_blaze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "blaze",
+            "entity_tags": {
+              "all_of": [
+                "in.dune_blaze"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:restless_spirit": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "vex",
+            "entity_tags": {
+              "all_of": [
+                "in.spirit"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:voltaic_ranger": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.voltaic_ranger"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:voltaic_breeze": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "breeze",
+            "entity_tags": {
+              "all_of": [
+                "in.voltaic_breeze"
+              ]
+            }
+          }
+        }
+      }
+    },
+    "incendium:voltaic_guard": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "skeleton",
+            "entity_tags": {
+              "all_of": [
+                "in.voltaic_guard"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

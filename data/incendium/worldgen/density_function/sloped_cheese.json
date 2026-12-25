@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:add",
+  "left": "minecraft:nether/base_3d_noise",
+  "right": {
+    "type": "minecraft:add",
+    "left": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": 0,
+      "to_coordinate": 192,
+      "from_value": 0.05,
+      "to_value": -0.05
+    },
+    "right": {
+      "type": "minecraft:spline",
+      "spline": {
+        "coordinate": {
+          "type": "minecraft:add",
+          "left": {
+            "type": "minecraft:abs",
+            "input": "incendium:climate/erosion"
+          },
+          "right": {
+            "type": "minecraft:gradient",
+            "axis": "y",
+            "from_coordinate": 0,
+            "to_coordinate": 192,
+            "from_value": 0,
+            "to_value": 0.2
+          }
+        },
+        "points": [
+          {
+            "location": 0,
+            "value": 0.1,
+            "derivative": -0.5
+          },
+          {
+            "location": 0.67,
+            "value": -0.5,
+            "derivative": -2
+          },
+          {
+            "location": 0.8,
+            "value": -0.05,
+            "derivative": -2
+          }
+        ]
+      }
+    }
+  }
+}

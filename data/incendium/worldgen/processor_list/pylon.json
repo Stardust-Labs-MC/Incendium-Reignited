@@ -1,0 +1,42 @@
+{
+    "processors": [
+      {
+        "rules": [
+          {
+            "position_predicate": {
+              "predicate_type": "minecraft:always_true"
+            },
+            "output_state": {
+              "id": "minecraft:obsidian"
+            },
+            "input_predicate": {
+              "block": "minecraft:magenta_glazed_terracotta",
+              "probability": 0.05,
+              "predicate_type": "minecraft:random_block_match"
+            },
+            "location_predicate": {
+              "predicate_type": "minecraft:always_true"
+            }
+          },
+          {
+            "position_predicate": {
+              "predicate_type": "minecraft:always_true"
+            },
+            "output_state": {
+              "id": "minecraft:crying_obsidian"
+            },
+            "input_predicate": {
+              "block": "minecraft:magenta_glazed_terracotta",
+              "probability": 1,
+              "predicate_type": "minecraft:random_block_match"
+            },
+            "location_predicate": {
+              "predicate_type": "minecraft:always_true"
+            }
+          }
+        ],
+        "processor_type": "minecraft:rule"
+      }
+    ]
+  }
+  

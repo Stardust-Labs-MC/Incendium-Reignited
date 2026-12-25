@@ -1,0 +1,33 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/armor/scouts_battle_helm"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/armor/hazmat_suit/hazmat_helm"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/armor/hazmat_suit/hazmat_chest"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/armor/hazmat_suit/hazmat_legs"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/armor/hazmat_suit/hazmat_boots"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/armor/infernal_wings"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/armor/tattered_infernal_wings"
+    }
+  ]
+}

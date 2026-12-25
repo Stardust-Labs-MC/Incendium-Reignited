@@ -1,0 +1,1 @@
+execute as @a[scores={in.inferno_stunned=0..}] at @s run function incendium:inferno/boss/shulker/entity/player_hurt_stunned

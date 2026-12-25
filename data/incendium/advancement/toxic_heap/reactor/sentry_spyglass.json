@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "spyglass",
+      "components": {
+        "enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "translate": "incendium.advancement.toxic_heap.reactor.sentry_spyglass.title",
+      "fallback": "Is It.....Looking At Me?"
+    },
+    "description": {
+      "translate": "incendium.advancement.toxic_heap.reactor.sentry_spyglass.desc",
+      "fallback": "Look at a Reactor Sentry through a Spyglass"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "incendium:toxic_heap/root",
+  "criteria": {
+    "incendium:sentry_spyglass": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "entity_properties",
+              "entity": "this",
+              "predicate": {
+                "type_specific/player": {
+                  "looking_at": {
+                    "entity_type": "ghast",
+                    "entity_tags": {
+                      "all_of": [
+                        "in.ghast_sentry"
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "item": {
+          "items": "spyglass"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:disk",
+  
+    "state_provider": {
+      "type": "minecraft:rule_based",
+      "fallback": {
+        "type": "minecraft:simple",
+        "state": {
+          "id": "minecraft:air"
+        }
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              -1,
+              0
+            ],
+            "blocks": "minecraft:warped_stem"
+          },
+          "then": {
+            "type": "minecraft:weighted",
+            "entries": [
+              {
+                "weight": 12,
+                "data": {
+                  "id": "minecraft:warped_roots"
+                }
+              },
+              {
+                "weight": 8,
+                "data": {
+                  "id": "minecraft:warped_fungus"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              -1,
+              0
+            ],
+            "blocks": "minecraft:crimson_stem"
+          },
+          "then": {
+            "type": "minecraft:weighted",
+            "entries": [
+              {
+                "weight": 8,
+                "data": {
+                  "id": "minecraft:crimson_fungus"
+                }
+              },
+              {
+                "weight": 12,
+                "data": {
+                  "id": "minecraft:crimson_roots"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "radius": 0,
+    "half_height": 1,
+    "target": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "air"
+    }
+  
+}

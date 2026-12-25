@@ -1,0 +1,1 @@
+loot give @s loot incendium:item/armor/scouts_battle_helm

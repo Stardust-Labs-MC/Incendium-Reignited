@@ -1,0 +1,62 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "ominous_trial_key",
+          "weight": 20
+        },
+        {
+          "type": "item",
+          "name": "golden_apple",
+          "weight": 5,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 2,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "golden_carrot",
+          "weight": 7,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 6,
+                "max": 12
+              }
+            }
+          ]
+        },
+        {
+          "type": "item",
+          "name": "lingering_potion",
+          "weight": 4,
+          "modifier": {
+            "type": "set_potion",
+            "id": "healing"
+          }
+        },
+        {
+          "type": "item",
+          "name": "potion",
+          "weight": 4,
+          "modifier": {
+            "type": "set_potion",
+            "id": "strength"
+          }
+        }
+      ]
+    }
+  ]
+}

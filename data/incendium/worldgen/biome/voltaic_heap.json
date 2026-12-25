@@ -1,0 +1,132 @@
+{
+  "attributes": {
+    "minecraft:visual/sky_color": 7254527,
+    "minecraft:visual/fog_color": 2169642,
+    "minecraft:audio/ambient_sounds": {
+      "loop": "minecraft:ambient.basalt_deltas.loop",
+      "mood": {
+        "sound": "minecraft:ambient.crimson_forest.mood",
+        "tick_delay": 6000,
+        "block_search_extent": 8,
+        "offset": 2
+      },
+      "additions": [
+        {
+          "sound": "minecraft:ambient.warped_forest.additions",
+          "tick_chance": 0.0111
+        },
+        {
+          "sound": "entity.lightning_bolt.thunder",
+          "tick_chance": 0.005
+        }
+      ]
+    },
+    "minecraft:audio/background_music": {
+      "default": {
+        "sound": "minecraft:music.nether.basalt_deltas",
+        "min_delay": 12000,
+        "max_delay": 24000,
+        "replace_current_music": false
+      }
+    },
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:falling_obsidian_tear"
+        },
+        "probability": 0.001
+      }
+    ],
+    "minecraft:visual/ambient_light_color": 16764157,
+    "gameplay/natural_mob_spawns": {
+      "spawns_by_category": {
+        "water_ambient": [],
+        "ambient": [],
+        "misc": [],
+        "water_creature": [],
+        "creature": [],
+        "monster": [
+          {
+            "type": "minecraft:zombified_piglin",
+            "weight": 3,
+            "count": {
+              "type": "uniform",
+              "min_inclusive": 8,
+              "max_inclusive": 10
+            }
+          },
+          {
+            "type": "minecraft:hoglin",
+            "weight": 1,
+            "count": {
+              "type": "uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            }
+          },
+          {
+            "type": "minecraft:endermite",
+            "weight": 2,
+            "count": {
+              "type": "uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            }
+          },
+          {
+            "type": "minecraft:silverfish",
+            "weight": 4,
+            "count": {
+              "type": "uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 1
+            }
+          }
+        ]
+      },
+      "spawn_costs": {}
+    }
+  },
+  "temperature": 2,
+  "downfall": 0,
+  "has_precipitation": false,
+  "effects": {
+    "water_color": 4159204,
+    "grass_color": 7107950,
+    "foliage_color": 8357004,
+    "dry_foliage_color": 6711920
+  },
+  "carvers": [
+    "incendium:big_cave",
+    "minecraft:nether_cave"
+  ],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [
+      "incendium:voltaic/spike",
+      "incendium:voltaic/copper_ruin",
+      "incendium:voltaic/crack_amethyst"
+    ],
+    [],
+    [],
+    [
+      "minecraft:blackstone_blobs",
+      "minecraft:spring_delta",
+      "minecraft:patch_fire",
+      "minecraft:patch_soul_fire",
+      "minecraft:glowstone_extra",
+      "minecraft:glowstone",
+      "minecraft:brown_mushroom_nether",
+      "minecraft:red_mushroom_nether",
+      "minecraft:ore_magma",
+      "minecraft:spring_closed_double",
+      "minecraft:ore_gold_nether",
+      "minecraft:ore_quartz_nether",
+      "minecraft:ore_ancient_debris_large",
+      "minecraft:ore_debris_small"
+    ]
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "weight": 1,
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.ragnarok.name",
+                  "fallback": "Ragnarok",
+                  "color": "#CCEBDB",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.ragnarok.desc1",
+                    "fallback": "A powerful lightning-infused shot",
+                    "color": "#ABC4B8",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/ragnarok": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450105
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "ragnarok"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minecraft:use_cooldown": {
+                  "seconds": 3,
+                  "cooldown_group": "incendium:ragnarok"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "name": "incendium:quartz_kitchen/buildings",
+  "fallback": "incendium:quartz_kitchen/buildings",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "location": "incendium:quartz_kitchen/roads/dungeon1",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "incendium:quartz_kitchen/roads/dungeon2",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "location": "incendium:quartz_kitchen/roads/small_tower",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "location": "incendium:quartz_kitchen/roads/well",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

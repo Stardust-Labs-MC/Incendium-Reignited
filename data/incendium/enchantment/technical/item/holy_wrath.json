@@ -1,0 +1,176 @@
+{
+  "description": "",
+  "exclusive_set": [
+    "minecraft:piercing",
+    "incendium:alchemist_touch",
+    "minecraft:multishot",
+    "incendium:technical/item/firestorm",
+    "incendium:technical/item/sentrys_wrath",
+    "incendium:technical/item/multiplex"
+  ],
+  "supported_items": "redstone",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "mainhand",
+    "offhand"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/holy_wrath/main_visuals"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "periodic_tick": 4
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_type": "#incendium:other"
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/check_item/item_check_main"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "slots": {
+                  "weapon.mainhand": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "incendium:technical/item/holy_wrath"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "periodic_tick": 10
+              }
+            },
+            {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "weapon.mainhand": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "incendium": {
+                          "item": "holy_wrath"
+                      }
+                    }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/check_item/item_check_off"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "slots": {
+                  "weapon.offhand": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "incendium:technical/item/holy_wrath"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "periodic_tick": 10
+              }
+            },
+            {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "weapon.offhand": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "incendium": {
+                          "item": "holy_wrath"
+                      }
+                    }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+      }
+    ],
+    "minecraft:projectile_spawned": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/holy_wrath/arrow_init"
+        },
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "#minecraft:arrows"
+          }
+        }
+      }
+    ],
+    "crossbow_charge_time": {
+      "type": "minecraft:add",
+      "value": 0.25
+    }
+  }
+}

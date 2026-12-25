@@ -1,0 +1,15 @@
+{
+  "name": "incendium:infernal_altar",
+  "fallback": "incendium:infernal_altar/infernal_altar",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "location": "incendium:infernal/infernal_altar",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

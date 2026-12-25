@@ -1,0 +1,7 @@
+{
+    "type": "minecraft:set_components",
+    "components": {
+      "minecraft:enchantments": {}
+    },
+    "condition": "incendium:holding/broken_item_offhand"
+  }

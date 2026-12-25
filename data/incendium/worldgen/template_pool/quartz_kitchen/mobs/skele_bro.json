@@ -1,0 +1,15 @@
+{
+  "name": "incendium:mobs",
+  "fallback": "incendium:quartz_kitchen/mobs/skele_bro",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "incendium:quartz_kitchen/mobs/skele_bro",
+        "processors": "empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

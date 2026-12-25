@@ -1,0 +1,1 @@
+loot give @s loot incendium:item/potion/eternal_glowing

@@ -1,0 +1,1 @@
+data modify entity @s equipment set value {feet:{id:"minecraft:redstone",count:1,components:{"enchantments":{"incendium:technical/entity/castle/alchemist": 1}}},mainhand:{id:glass_bottle,count:1}}

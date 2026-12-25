@@ -1,0 +1,507 @@
+{
+  "description": "",
+  "supported_items": [
+    "minecraft:redstone"
+  ],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:tick": [
+            {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/paratrooper/player_check"
+        },
+        "requirements": {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_type": "minecraft:piglin_brute",
+                  "periodic_tick": 4
+                }
+              },
+              {
+                "type": "minecraft:int_value_check",
+                "value": {
+                  "type": "minecraft:score",
+                  "target": {
+                    "type": "minecraft:fixed",
+                    "name": "%castleAI"
+                  },
+                  "score": "in.config"
+                },
+                "test": 1
+              }
+            ]
+          }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/paratrooper/flight/sequence"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+                "predicate": {
+                  "periodic_tick": 1                  
+              }
+            },
+            {
+                "type": "minecraft:entity_scores",
+                "entity": "this",
+                "scores": {
+                  "in.mob_tick": {
+                    "min": 0,
+                    "max": 199
+                  }
+                }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+              "type": "apply_impulse",
+              "coordinate_scale": [
+                0.9,
+                1.0,
+                0.9
+              ],
+              "direction": [
+                0.0,
+                0.0,
+                1.0
+              ],
+              "magnitude": 0.18
+            },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+                "predicate": {
+                  "periodic_tick": 1                  
+              }
+            },
+            {
+                "type": "minecraft:entity_scores",
+                "entity": "this",
+                "scores": {
+                  "in.mob_tick": {
+                    "min": 15,
+                    "max": 30
+                  }
+                }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                },
+                {
+                  "type": "minecraft:inverted",
+                  "term": {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "minecraft:entity_tags": {
+                        "all_of": [
+                          "in.paratrooper_player_above"
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/paratrooper/flight/sequence_dive"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+                        {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+                "predicate": {
+                  "periodic_tick": 1                  
+              }
+            },
+            {
+                "type": "minecraft:entity_scores",
+                "entity": "this",
+                "scores": {
+                  "in.mob_tick": {
+                    "min": 200,
+                    "max": 400
+                  }
+                }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/paratrooper/flight/firework_shoot"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+                        {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+                "predicate": {
+                  "periodic_tick": 40,
+                  "entity_tags": {
+                    "all_of": [
+                      "in.piglin_has_target"
+                    ]
+                  }                    
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_scores",
+                "entity": "this",
+                "scores": {
+                  "in.mob_tick": {
+                    "min": 0
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "flags": {
+                    "is_on_ground": true
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.2
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "play_sound",
+              "sound": "block.dripstone_block.place",
+              "pitch": 1.2,
+              "volume": 1
+            },
+            {
+              "type": "apply_impulse",
+              "coordinate_scale": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "direction": [
+                0.0,
+                1.0,
+                0.0
+              ],
+              "magnitude": 0.5
+            }
+          ]
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+                        {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+                "predicate": {
+                  "periodic_tick": 20,
+                  "entity_tags": {
+                    "all_of": [
+                      "in.piglin_has_target"
+                    ]
+                  }                    
+              }
+            },
+            {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "flags": {
+                    "is_on_ground": true
+                  }
+                }
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.25
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/paratrooper/flight/start_sequence"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+                        {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+                "predicate": {
+                  "periodic_tick": 20,
+                  "entity_tags": {
+                    "all_of": [
+                      "in.piglin_has_target"
+                    ]
+                  }                    
+              }
+            },
+            {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "flags": {
+                    "is_on_ground": true
+                  }
+                }
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.2
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/boat_slayer"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "periodic_tick": 20,
+                "vehicle": {}
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                },
+                {
+                  "type": "minecraft:inverted",
+                  "term": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                      {
+                        "type": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                          "effects": {
+                            "weakness": {}
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "post_attack": [
+      {
+        "enchanted": "victim",
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/paratrooper/hurt"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+                        {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+                "predicate": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.piglin_has_target"
+                    ]
+                  }                    
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:prevent_armor_change": {},
+    "prevent_equipment_drop": {}
+  }
+}

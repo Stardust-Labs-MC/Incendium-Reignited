@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "weapon": {
+      "item_damage_per_attack": 1
+    },
+    "minecraft:attack_animation": {
+      "type": "whack",
+      "duration": 6
+    }
+  }
+}

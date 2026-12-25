@@ -1,0 +1,13 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/shield/prismatic_shield"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/shield/radiation_shield"
+    }
+  ]
+}

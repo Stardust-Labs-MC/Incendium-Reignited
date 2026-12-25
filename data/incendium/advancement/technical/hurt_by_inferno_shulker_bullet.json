@@ -1,0 +1,34 @@
+{
+  "parent": "incendium:technical/root",
+  "criteria": {
+    "direct": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "dealt": {
+            "min": 0
+          },
+          "type": {
+            "direct_entity": {
+              "entity_type": "minecraft:shulker_bullet",
+              "entity_tags": {
+                "any_of": [
+                  "in.inferno_shulker"
+                ]
+              }
+            }
+          },
+          "blocked": false
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "direct"
+    ]
+  ],
+  "rewards": {
+    "function": "incendium:inferno/boss/shulker/entity/player_hurt"
+  }
+}

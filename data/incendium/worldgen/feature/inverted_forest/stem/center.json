@@ -1,0 +1,87 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "weight": 9,
+      "data": {
+        "feature": {
+          "type": "minecraft:block_column",
+          "direction": "down",
+          "allowed_placement": {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -3,
+              0
+            ],
+            "max": [
+              0,
+              0,
+              0
+            ],
+            "match": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "#minecraft:air"
+            }
+          },
+          "prioritize_tip": false,
+          "layers": [
+            {
+              "height": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 10,
+                "max_inclusive": 20
+              },
+              "provider": {
+                "type": "minecraft:simple",
+                "state": "minecraft:warped_stem"
+              }
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "weight": 1,
+      "data": {
+        "feature": {
+          "type": "minecraft:block_column",
+          "direction": "down",
+          "allowed_placement": {
+            "type": "minecraft:volume_match",
+            "min": [
+              0,
+              -3,
+              0
+            ],
+            "max": [
+              0,
+              0,
+              0
+            ],
+            "match": {
+              "type": "minecraft:matching_blocks",
+              "blocks": "#minecraft:air"
+            }
+          },
+          "prioritize_tip": false,
+          "layers": [
+            {
+              "height": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 20,
+                "max_inclusive": 30
+              },
+              "provider": {
+                "type": "minecraft:simple",
+                "state": "minecraft:warped_stem"
+              }
+            }
+          ]
+        },
+        "placement": []
+      }
+    }
+  ]
+}

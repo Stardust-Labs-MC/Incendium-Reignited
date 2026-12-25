@@ -1,0 +1,87 @@
+{
+  "name": "incendium:generic",
+  "fallback": "incendium:castle/decor/bookshelf",
+  "elements": [
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf1",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf2",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf3",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf4",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf5",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf6",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf7",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf8",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/decor/bookshelves/bookshelf9",
+        "processors": "incendium:castle/table1_1",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

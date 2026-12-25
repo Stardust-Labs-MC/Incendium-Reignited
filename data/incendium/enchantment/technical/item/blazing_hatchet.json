@@ -1,0 +1,231 @@
+{
+  "description": "",
+  "supported_items": "redstone",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "mainhand",
+    "offhand"
+  ],
+  "effects": {
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "all_of",
+          "effects": [
+            {
+              "type": "minecraft:play_sound",
+              "sound": "item.mace.smash_air",
+              "volume": 5,
+              "pitch": 1.15
+            },
+            {
+              "type": "minecraft:explode",
+              "radius": 3.5,
+              "block_interaction": "none",
+              "small_particle": {
+                "type": "minecraft:small_flame"
+              },
+              "large_particle": {
+                "type": "minecraft:flame"
+              },
+              "sound": "entity.firework_rocket.blast_far",
+              "knockback_multiplier": 1.1,
+              "attribute_to_user": true
+            },
+            {
+              "type": "minecraft:run_function",
+              "function": "incendium:item/blazing_hatchet/hit"
+            }
+          ]
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:damage_source_properties",
+              "predicate": {
+                "is_direct": true
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_type": "#incendium:other_no_armor_stand"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_scores",
+                "entity": "direct_attacker",
+                "scores": {
+                  "in.melee_cd": {
+                    "min": 1
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "all_of",
+          "effects": [
+            {
+              "type": "minecraft:ignite",
+              "duration": 5
+            }
+          ]
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:damage_source_properties",
+              "predicate": {
+                "is_direct": true
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_type": "#incendium:other_no_armor_stand"
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:knockback": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": 2.3
+        }
+      }
+    ],
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/check_item/item_check_main"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "slots": {
+                  "weapon.mainhand": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "incendium:technical/item/blazing_hatchet"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "periodic_tick": 10
+              }
+            },
+            {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "weapon.mainhand": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "incendium": {
+                          "item": "blazing_hatchet"
+                      }
+                    }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/check_item/item_check_off"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "slots": {
+                  "weapon.offhand": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "incendium:technical/item/blazing_hatchet"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "periodic_tick": 10              
+              }
+            },
+            {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "weapon.offhand": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "incendium": {
+                          "item": "blazing_hatchet"
+                      }
+                    }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+            "type": "minecraft:all_of",
+            "terms": [
+              {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_type": "#incendium:piglins",
+                  "entity_tags":{
+                    "all_of": [
+                      "in.castle"
+                    ]
+                  }
+                }
+              }
+            ]
+          }
+      }
+    }
+  },
+  "rewards": {
+    "function": "incendium:entity/castle/kill"
+  }
+}

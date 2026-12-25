@@ -1,0 +1,190 @@
+{
+  "description": "",
+  "supported_items": [
+    "minecraft:redstone"
+  ],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/villagers/villager_ai"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin",
+                "slots": {
+                  "weapon.*": {
+                    "items": "minecraft:gold_ingot"
+                  }
+                },
+                "periodic_tick": 5
+              }
+            },
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "%piglin_villageAI"
+                },
+                "score": "in.config"
+              },
+              "test": 1
+            }
+          ]
+
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/villagers/calm_check"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin",
+                "periodic_tick": 40
+              }
+            },
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "%piglin_villageAI"
+                },
+                "score": "in.config"
+              },
+              "test": 1
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:spawn_particles",
+          "particle": {
+            "type": "minecraft:angry_villager"
+          },
+          "horizontal_position": {
+            "type": "in_bounding_box",
+            "scale": 1
+          },
+          "vertical_position": {
+            "type": "entity_position",
+            "offset": 1.5,
+            "scale": 1
+          },
+          "horizontal_velocity": {
+            "base": 0.1,
+            "movement_scale": 0.1
+          },
+          "vertical_velocity": {
+            "base": 0.1,
+            "movement_scale": 0.1
+          },
+          "speed": 1
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin",
+                "entity_tags":{
+                  "all_of": [
+                    "in.angry"
+                  ]
+                },
+                "periodic_tick": 60
+              }
+            },
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "%piglin_villageAI"
+                },
+                "score": "in.config"
+              },
+              "test": 1
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:post_attack": [
+      {
+        "enchanted": "victim",
+        "affected": "attacker",
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/villagers/anger_villagers"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "attacker",
+              "predicate": {
+                "entity_type": "minecraft:player",
+                "type_specific/player": {
+                  "gamemode": [
+                    "survival",
+                    "adventure"
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "%piglin_villageAI"
+                },
+                "score": "in.config"
+              },
+              "test": 1
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:prevent_armor_change": {},
+    "prevent_equipment_drop": {}
+  }
+}

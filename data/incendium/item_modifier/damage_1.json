@@ -1,0 +1,24 @@
+{
+  "type": "set_damage",
+  "damage": {
+    "type": "minecraft:conditional",
+    "condition": {
+      "type": "minecraft:random_chance",
+      "chance": {
+        "type": "minecraft:mul",
+        "inputs": [
+          0.16,
+          {
+            "type": "minecraft:storage",
+            "storage": "incendium:temp",
+            "path": "temp.unbreaking",
+            "fallback": 0
+          }
+        ]
+      }
+    },
+    "on_true": 0,
+    "on_false": -0.003
+  },
+  "add": true
+}

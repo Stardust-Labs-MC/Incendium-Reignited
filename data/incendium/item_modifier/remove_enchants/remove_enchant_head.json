@@ -1,0 +1,53 @@
+{
+    "type": "minecraft:set_components",
+    "components": {
+      "minecraft:enchantments": {}
+    },
+    "condition": {
+        "type": "minecraft:all_of",
+        "terms": [
+          {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "armor.head": {
+                  "predicates": {
+                    "minecraft:enchantments": [
+                      {
+                        "enchantments": "#incendium:item_enchants"
+                      }
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:inverted",
+                "term": {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "slots": {
+                      "armor.head": {
+                        "predicates": {
+                          "minecraft:custom_data": {
+                            "incendium": {
+                                "item": "scouts_battle_helm"
+                            }
+                        }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+  }

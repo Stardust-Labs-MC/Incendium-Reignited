@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+
+    {"id":"item_display","required": false},
+    {"id":"armor_stand","required": false},
+    {"id":"marker","required": false},
+    {"id":"vex","required": false},
+    {"id":"shulker_bullet","required": false},
+    {"id":"blaze","required": false}
+
+    
+  ]
+}

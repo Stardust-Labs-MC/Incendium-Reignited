@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:player",
+    "#can_equip_saddle",
+    "#can_equip_harness",
+    "#minecraft:followable_friendly_mobs",
+    "minecraft:axolotl",
+    "minecraft:copper_golem",
+    "minecraft:snow_golem",
+    "minecraft:iron_golem",
+    "minecraft:sulfur_cube",
+    "minecraft:item"
+
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smithing_transform",
+  "show_notification": true,
+  "base": "minecraft:netherite_scrap",
+  "addition": "minecraft:elytra",
+  "result": {
+    "id": "elytra",
+    "components": {
+      "minecraft:max_damage": 432,
+      "!minecraft:custom_name": {},
+      "!instrument": {}
+    },
+    "count": 1
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "display": {
+    "icon": {
+      "id": "bedrock",
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "translate": "incendium.advancement.piglin_villagers.depth_barter.title",
+      "fallback": "Barterer of the Depths"
+    },
+    "description": {
+      "translate": "incendium.advancement.piglin_villagers.depth_barter.desc",
+      "fallback": "Barter with a Piglin Villager at the bottom of the Nether"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "incendium:adventure/piglin_villagers/villager_barter",
+  "criteria": {
+    "incendium:depth_barter": {
+      "trigger": "minecraft:thrown_item_picked_up_by_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:piglin",
+            "flags": {
+              "is_baby": false
+            },
+            "location": {
+              "position": {
+                "y": {
+                  "min": 0,
+                  "max": 6
+                }
+              }
+            },
+            "entity_tags": {
+              "all_of": [
+                "in.village_piglin"
+              ]
+            }
+          }
+        },
+        "item": {
+          "items": "minecraft:gold_ingot"
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:player"
+          }
+        }
+      }
+    },
+    "incendium:depth_barter_direct": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:piglin",
+            "flags": {
+              "is_baby": false
+            },
+            "location": {
+              "position": {
+                "y": {
+                  "min": 0,
+                  "max": 6
+                }
+              }
+            },
+            "entity_tags": {
+              "all_of": [
+                "in.village_piglin"
+              ]
+            }
+          }
+        },
+        "item": {
+          "items": "minecraft:gold_ingot"
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:player"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "incendium:depth_barter",
+      "incendium:depth_barter_direct"
+    ]
+  ]
+}

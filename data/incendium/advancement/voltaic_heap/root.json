@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "budding_amethyst",
+        "components": {
+            "minecraft:enchantment_glint_override": true
+          }
+    },
+    "title": {
+      "translate":"incendium.advancement.voltaic_heap.root.title","fallback":"Unlmited Power"
+    },
+    "description": {
+      "translate":"incendium.advancement.voltaic_heap.root.desc","fallback":"Enter the chaotic Voltaic Heap"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "parent": "incendium:adventure/root",
+  "criteria": {
+    "incendium:voltaic_heap": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "location_check",
+          "predicate": {
+            "biomes": "incendium:voltaic_heap"
+          }
+        }
+      }
+    }
+  }
+}

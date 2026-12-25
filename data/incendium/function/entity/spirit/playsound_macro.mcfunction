@@ -1,0 +1,1 @@
+$playsound $(soundevent) hostile @a[distance=..15] ~ ~ ~ 0.35 0.5 0.1

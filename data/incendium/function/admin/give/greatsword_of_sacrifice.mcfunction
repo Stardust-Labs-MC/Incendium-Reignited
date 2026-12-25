@@ -1,0 +1,1 @@
+loot give @s loot incendium:item/weapon/greatsword_of_sacrifice

@@ -1,0 +1,15 @@
+{
+  "name": "incendium:generic",
+  "fallback": "incendium:castle/mobs/knight_random",
+  "elements": [
+    {
+      "weight": 25,
+      "element": {
+        "location": "incendium:castle/mobs/knight_captain",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

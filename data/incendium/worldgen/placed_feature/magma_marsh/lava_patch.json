@@ -1,0 +1,12 @@
+{
+  "feature": "incendium:magma_marsh/lava_patch",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 8
+    },
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

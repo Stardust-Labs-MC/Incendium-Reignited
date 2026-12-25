@@ -1,0 +1,15 @@
+{
+    "fallback": "incendium:sanctum/misc/small_spawner2",
+    "elements": [
+      {
+        "weight": 4,
+        "element": {
+          "location": "incendium:sanctum/misc/small_spawner2",
+          "processors": "minecraft:empty",
+          "projection": "rigid",
+          "element_type": "minecraft:single_pool_element"
+        }
+      }
+    ]
+  }
+  

@@ -1,0 +1,48 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "custom_name":{
+                    "translate": "incendium.head.thekingwhale.name",
+                    "fallback": "The King Whale's Head",
+                    "italic": false,
+                    "color": "aqua"
+                  },
+                "lore": [
+                  {
+                    "translate": "incendium.head.thekingwhale.desc1",
+                    "fallback": "Structure Lead",
+                    "italic": false,
+                    "color": "blue"
+                  },
+                  {
+                    "translate": "incendium.head.thekingwhale.desc2",
+                    "fallback": "Creator of the Sanctum, and Worldgen Creative Designer",
+                    "italic": false,
+                    "color": "blue"
+                  },
+                  {
+                    "translate": "incendium.head.thekingwhale.desc3",
+                    "fallback": "\"Don't tell catter I am more of a dog person\""
+                  }
+                ],
+                "minecraft:note_block_sound": "minecraft:entity.illusioner.ambient",
+                "minecraft:profile": {
+                  "name": "TheKingWhale"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

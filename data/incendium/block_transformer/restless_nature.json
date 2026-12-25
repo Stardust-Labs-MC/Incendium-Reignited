@@ -1,0 +1,125 @@
+[
+  {
+    "consume_on_use": true,
+    "block_state_provider": {
+      "type": "rule_based",
+      "rules": [
+        {
+          "if_true": {
+            "type": "all_of",
+            "predicates": [
+              {
+                "type": "matching_blocks",
+                "blocks": "netherrack"
+              },
+              {
+                "type": "matching_blocks",
+                "blocks": "#air",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "then": {
+            "id": "netherrack"
+          }
+        },
+        {
+          "if_true": {
+            "type": "all_of",
+            "predicates": [
+              {
+                "type": "matching_blocks",
+                "blocks": "soul_sand"
+              },
+              {
+                "type": "matching_blocks",
+                "blocks": "#air",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "then": {
+            "id": "soul_sand"
+          }
+        },
+        {
+          "if_true": {
+            "type": "all_of",
+            "predicates": [
+              {
+                "type": "matching_blocks",
+                "blocks": "crimson_nylium"
+              },
+              {
+                "type": "matching_blocks",
+                "blocks": "#air",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "then": {
+            "id": "crimson_nylium"
+          }
+        },
+        {
+          "if_true": {
+            "type": "all_of",
+            "predicates": [
+              {
+                "type": "matching_blocks",
+                "blocks": "warped_nylium"
+              },
+              {
+                "type": "matching_blocks",
+                "blocks": "#air",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "then": {
+            "id": "warped_nylium"
+          }
+        },
+        {
+          "if_true": {
+            "type": "all_of",
+            "predicates": [
+              {
+                "type": "matching_blocks",
+                "blocks": "warped_wart_block"
+              },
+              {
+                "type": "matching_blocks",
+                "blocks": "#air",
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ]
+              }
+            ]
+          },
+          "then": {
+            "id": "warped_wart_block"
+          }
+        }
+      ]
+    }
+  }
+]

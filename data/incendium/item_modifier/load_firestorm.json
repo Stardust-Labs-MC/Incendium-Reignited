@@ -1,0 +1,12 @@
+{
+    "type": "minecraft:set_components",
+    "components": {
+      "minecraft:charged_projectiles": [
+        {
+          "id": "minecraft:blaze_powder",
+          "count": 1
+        }
+      ]
+    }
+  }
+  

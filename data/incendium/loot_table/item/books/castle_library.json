@@ -1,0 +1,39 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": "§kInvestigations",
+                  "author": "§kThe Ancients",
+                  "generation": 3,
+                  "resolved": true
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_written_book_pages",
+              "pages": [
+                {
+                  "raw": {
+                    "translate": "incendium.book.investigations.page1",
+                    "fallback": "§kVvvvvvvvvvv vvv§0 strange §kvvv§0 pipes. §kVvvvv§0 not known §kvvv§0 built §kvvvv vvv§0 with §kvvvvvvvvsdbdsdg: vvvvvv§0§kIt seems that the§0 blaz§kes there are fuelled by fall§0en souls,§kand their§0 atta§kcks move at an incredible§0 speed.",
+                    "color": "black"
+                  }
+                }
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

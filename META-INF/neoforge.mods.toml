@@ -1,0 +1,39 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="Stardust Labs License"
+licenseURL="https://github.com/Stardust-Labs-MC/license/blob/main/license.txt"
+issueTrackerURL="https://github.com/Stardust-Labs-MC/Incendium-Reignited/issues"
+
+[[mods]]
+    modId="incendium"
+    displayName="Incendium"
+    version="6.0.0+26.4"
+    authors="Stardust Labs"
+    credits="Reiko, catter1, TheKingWhale, limesplatus, Apollo, Destroyer077, Rennen_Rig, Starmute"
+    description="A nether biome overhaul combined with challenging structures to conquer, unique weapons to obtain, and tricky mobs to defeat."
+
+    displayURL="https://www.stardustlabs.net/"
+    iconFile="pack.png"
+    bannerFile="banner.png"
+
+[[dependencies.incendium]]
+    modId="minecraft"
+    type="required"
+    versionRange="[26.3,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.incendium]]
+    modId="unjank"
+    type="optional"
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.incendium]]
+    modId="amplified_nether"
+    type="incompatible"
+    reason="Incendium already has most of what Amplified Nether does"
+    versionRange="*"
+    ordering="NONE"
+    side="BOTH"

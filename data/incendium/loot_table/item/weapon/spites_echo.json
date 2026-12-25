@@ -1,0 +1,80 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:goat_horn",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.spites_echo.name",
+                  "fallback": "Spite's Echo",
+                  "color": "#6822ff",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.spites_echo.desc1",
+                    "fallback": "Fueled by the foes you slay",
+                    "color": "#7900aa",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.spites_echo.desc2",
+                    "fallback": "Their screams are now yours to repay",
+                    "color": "#7900aa",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/spites_echo": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450776
+                  ]
+                },
+                "minecraft:max_damage": 1000,
+                "minecraft:damage": 1,
+                "minecraft:instrument": "incendium:spites_echo",
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "spites_echo"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+summon wither_skeleton ~ ~ ~ {Tags:["in.ruined_lab","in.withered_guard"]}
+execute as @n[type=wither_skeleton,distance=..2,tag=!in.checked,tag=in.withered_guard] run function incendium:entity/ruined_lab/guard

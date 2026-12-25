@@ -1,0 +1,42 @@
+{
+    "parent": "incendium:technical/root",
+    "criteria": {
+      "direct": {
+        "trigger": "minecraft:player_killed_entity",
+        "conditions": {
+          "killing_blow": {
+            "direct_entity": {
+              "entity_type": "minecraft:player",
+              "equipment": {
+                "mainhand": {
+                  "items": "#minecraft:swords",
+                  "predicates": {
+                    "minecraft:custom_data": {
+                        "incendium": {
+                            "item": "daybreaker"
+                        }
+                    }
+                  }
+                }
+              }
+            },
+            "tags": [
+              {
+                "id": "#is_player_attack",
+                "expected": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "requirements": [
+      [
+        "direct"
+      ]
+    ],
+    "rewards": {
+      "function": "incendium:item/daybreaker/kill"
+    }
+  }
+  

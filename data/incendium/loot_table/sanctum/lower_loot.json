@@ -1,0 +1,430 @@
+{
+  "pools": [
+    {
+      "rolls": 6,
+      "bonus_rolls": 9,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.8
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.8
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_spear",
+          "weight": 100,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.8
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bow",
+          "weight": 40,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.9
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "weight": 250,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.8
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:enchanted_golden_apple",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_apple",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:book",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 15,
+                "max": 30
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "incendium:sanctum/potions",
+          "weight": 200
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "weight": 40,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 6
+              }
+            },
+            {
+              "type": "minecraft:set_potion",
+              "id": "minecraft:strong_harming"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:tipped_arrow",
+          "weight": 60,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 8
+              }
+            },
+            {
+              "type": "minecraft:set_potion",
+              "id": "minecraft:harming"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:flint_and_steel",
+          "weight": 100,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_randomly",
+              "options": [
+                "minecraft:mending"
+              ],
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.2
+                }
+            },
+            {
+              "type": "minecraft:enchant_randomly",
+              "options": [
+                "minecraft:unbreaking"
+              ],
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.5
+                }
+            },
+            {
+              "type": "minecraft:enchant_randomly",
+              "options": [
+                "minecraft:vanishing_curse"
+              ],
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.1
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_helmet",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.8
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_leggings",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.8
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_boots",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.8
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_chestplate",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 20,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.8
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald_block",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:chiseled_quartz_block",
+          "weight": 30
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:quartz",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 5,
+                "max": 20
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:bread",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 3,
+                "max": 6
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:spectral_arrow",
+          "weight": 150,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 5,
+                "max": 15
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:cooked_porkchop",
+          "weight": 200,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond",
+          "weight": 45,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ancient_debris",
+          "weight": 15
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_ingot",
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone",
+          "quality": 300,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:emerald",
+          "weight": 250,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_scrap",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.infernal_wings.name",
+                  "fallback": "Infernal Wings",
+                  "color": "#ff6333",
+                  "italic": false
+                },
+                "custom_name": {
+                  "translate": "incendium.item.tattered_infernal_wings.name",
+                  "fallback": "Tattered Wings",
+                  "color": "#ff6333",
+                  "italic": false
+                },
+                "instrument": {
+                  "description": {
+                    "translate": "incendium.item.tattered_infernal_wings.desc1",
+                    "fallback": "Can be repaired an a smithing table using an elytra",
+                    "color": "#ff4112"
+                  },
+                  "range": 0.0000000001,
+                  "sound_event": "block.fire.ambient",
+                  "use_duration": 0,
+                  "durability_damage": 0
+                },
+                "lore": [
+                  {"text":""},
+                  {
+                    "translate": "incendium.item.infernal_wings.desc1",
+                    "fallback": "A pair of armored wings",
+                    "color": "#ff1234",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.infernal_wings.desc2",
+                    "fallback": "forged from the scraps",
+                    "color": "#ff1234",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.infernal_wings.desc3",
+                    "fallback": "of the Hovering Inferno's shields",
+                    "color": "#ff1234",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450201
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:armor",
+                    "id": "minecraft:armor.chestplate",
+                    "amount": 6,
+                    "operation": "add_value",
+                    "slot": "chest"
+                  },
+                  {
+                    "type": "minecraft:armor_toughness",
+                    "id": "minecraft:armor.chestplate",
+                    "amount": 1,
+                    "operation": "add_value",
+                    "slot": "chest"
+                  },
+                  {
+                    "type": "minecraft:movement_speed",
+                    "id": "incendium:speed.infernal_wings",
+                    "amount": -0.05,
+                    "operation": "add_multiplied_base",
+                    "slot": "chest"
+                  },
+                  {
+                    "type": "minecraft:burning_time",
+                    "id": "incendium:burning_time.infernal_wings",
+                    "amount": -0.33,
+                    "operation": "add_multiplied_base",
+                    "slot": "chest"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "infernal_wings"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "item_model":"elytra",
+                "max_stack_size": 1,
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "equippable": {
+                  "asset_id": "minecraft:elytra",
+                  "damage_on_hurt": false,
+                  "equip_sound": "minecraft:item.armor.equip_elytra",
+                  "slot": "chest"
+                },
+                "repairable": {
+                  "items": "netherite_scrap"
+                },
+                "max_damage": 1,
+                "damage": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "arrow",
+          "weight": 4,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 7,
+                "max": 8
+              }
+            },
+            {
+              "type": "minecraft:enchanted_count_increase",
+              "enchantment": "minecraft:looting",
+              "count": {
+                "type": "uniform",
+                "min": 4,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "spectral_arrow",
+          "weight": 4,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 7,
+                "max": 8
+              }
+            },
+            {
+              "type": "minecraft:enchanted_count_increase",
+              "enchantment": "minecraft:looting",
+              "count": {
+                "type": "uniform",
+                "min": 4,
+                "max": 7
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "tipped_arrow",
+          "weight": 2,
+          "modifier": [
+            {
+              "type": "set_potion",
+              "id": "harming"
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 2,
+                "max": 4
+              }
+            },
+            {
+              "type": "minecraft:enchanted_count_increase",
+              "enchantment": "minecraft:looting",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "firework_rocket",
+          "weight": 2,
+          "modifier": [
+            {
+              "type": "set_fireworks",
+              "flight_duration": 1,
+              "explosions": {
+                "mode": "replace_all",
+                "values": [
+                  {
+                    "shape": "burst",
+                    "has_twinkle": false,
+                    "has_trail": false,
+                    "colors": [
+                      6710886
+                    ]
+                  },
+                  {
+                    "shape": "burst",
+                    "has_twinkle": false,
+                    "has_trail": false,
+                    "colors": [
+                      3355443
+                    ]
+                  },
+                  {
+                    "shape": "burst",
+                    "has_twinkle": false,
+                    "has_trail": false,
+                    "colors": [
+                      0
+                    ]
+                  },
+                  {
+                    "shape": "burst",
+                    "has_twinkle": false,
+                    "has_trail": false,
+                    "colors": [
+                      3355443
+                    ]
+                  },
+                  {
+                    "shape": "burst",
+                    "has_twinkle": false,
+                    "has_trail": false,
+                    "colors": [
+                      0
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 2,
+                "max": 4
+              }
+            },
+            {
+              "type": "minecraft:enchanted_count_increase",
+              "enchantment": "minecraft:looting",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

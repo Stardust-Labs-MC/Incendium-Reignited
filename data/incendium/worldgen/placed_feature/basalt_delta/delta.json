@@ -1,0 +1,28 @@
+{
+  "feature": "minecraft:delta",
+  "placement": [
+    {
+      "count": 40,
+      "type": "minecraft:count_on_every_layer"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "block_predicate_filter",
+      "predicate": {
+        "type": "matching_blocks",
+        "blocks": [
+          "basalt",
+          "polished_basalt",
+          "blackstone"
+        ],
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  ]
+}

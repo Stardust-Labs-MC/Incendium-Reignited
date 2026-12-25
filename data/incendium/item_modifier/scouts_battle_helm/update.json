@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:set_attributes",
+  "modifiers": [
+    {
+      "attribute": "minecraft:movement_speed",
+      "id": "incendium:speed.scouts_battle_helm",
+      "amount": {
+        "type": "add",
+        "inputs": [
+          {
+            "type": "mul",
+            "inputs": [
+              "incendium:scouts_helm_speed",
+              0.04
+            ]
+          },
+          -0.1
+        ]
+      },
+      "operation": "add_multiplied_base",
+      "slot": "head"
+    }
+  ],
+  "replace": false
+}

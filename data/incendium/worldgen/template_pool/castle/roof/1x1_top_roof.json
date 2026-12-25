@@ -1,0 +1,60 @@
+{
+  "name": "incendium:generic",
+  "fallback": "incendium:castle/roof/1x1_top_roof",
+  "elements": [
+    {
+      "weight": 20,
+      "element": {
+        "location": "incendium:castle/roofs/1x1_1",
+        "processors": "incendium:nuclear_option",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 20,
+      "element": {
+        "location": "incendium:castle/roofs/1x1_2",
+        "processors": "incendium:nuclear_option",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 7,
+      "element": {
+        "location": "incendium:castle/roofs/1x1_4",
+        "processors": "incendium:nuclear_option",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 7,
+      "element": {
+        "location": "incendium:castle/roofs/1x1_8",
+        "processors": "incendium:nuclear_option",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 6,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/tip_archery_tower",
+        "processors": "incendium:nuclear_option",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 7,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/tip_clock",
+        "processors": "incendium:nuclear_option",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

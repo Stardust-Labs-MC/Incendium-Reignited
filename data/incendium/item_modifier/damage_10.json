@@ -1,0 +1,15 @@
+{
+    "type": "minecraft:set_damage",
+    "damage": {
+      "type": "mul",
+      "inputs": [
+        {
+          "type": "storage",
+            "storage": "incendium:temp",
+            "path": "temp.damage"
+        },
+        -0.03
+      ]
+    },
+    "add": true
+  }

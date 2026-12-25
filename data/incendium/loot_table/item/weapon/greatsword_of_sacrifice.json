@@ -1,0 +1,273 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.greatsword.name",
+                  "fallback": "Greatsword of Sacrifice",
+                  "color": "#ff0000",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.greatsword.desc1",
+                    "fallback": "Drains the life of its wielder",
+                    "color": "#990000",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.greatsword.desc2",
+                    "fallback": "to inflict massive damage",
+                    "color": "#990000",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450004
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 18,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "greatsword_of_sacrifice"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minecraft:enchantments": {
+                  "incendium:technical/item/greatsword_of_sacrifice": 1
+                },
+                "weapon": {
+                  "disable_blocking_for_seconds": 2
+                },
+                "minimum_attack_charge": 0.75
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.greatsword.name",
+                  "fallback": "Greatsword of Sacrifice",
+                  "color": "#ff0000",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.greatsword.desc1",
+                    "fallback": "Drains the life of its wielder",
+                    "color": "#990000",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.greatsword.desc2",
+                    "fallback": "to inflict massive damage",
+                    "color": "#990000",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450004
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 19,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "greatsword_of_sacrifice"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minecraft:enchantments": {
+                  "incendium:technical/item/greatsword_of_sacrifice": 1
+                },
+                "weapon": {
+                  "disable_blocking_for_seconds": 2
+                },
+                "minimum_attack_charge": 0.75
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.greatsword.name",
+                  "fallback": "Greatsword of Sacrifice",
+                  "color": "#ff0000",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.greatsword.desc1",
+                    "fallback": "Drains the life of its wielder",
+                    "color": "#990000",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.greatsword.desc2",
+                    "fallback": "to inflict massive damage",
+                    "color": "#990000",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450004
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 20,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "greatsword_of_sacrifice"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minecraft:enchantments": {
+                  "incendium:technical/item/greatsword_of_sacrifice": 1
+                },
+                "weapon": {
+                  "disable_blocking_for_seconds": 2
+                },
+                "minimum_attack_charge": 0.75
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

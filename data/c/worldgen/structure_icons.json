@@ -1,0 +1,29 @@
+{
+  "incendium:forbidden_castle": {
+    "item": "minecraft:chiseled_polished_blackstone"
+  },
+  "incendium:infernal_altar": {
+    "item": "minecraft:lectern"
+  },
+  "incendium:nether_reactor": {
+    "item": "minecraft:waxed_oxidized_chiseled_copper"
+  },
+  "incendium:piglin_village": {
+    "item": "minecraft:piglin_head"
+  },
+  "incendium:pipeline": {
+    "item": "minecraft:soul_torch"
+  },
+  "incendium:quartz_kitchen": {
+    "item": "minecraft:dried_ghast"
+  },
+  "incendium:ruined_lab": {
+    "item": "minecraft:vault"
+  },
+  "incendium:sanctum": {
+    "item": "minecraft:quartz_bricks"
+  },
+  "incendium:voltaic_pylon": {
+    "item": "minecraft:amethyst_cluster"
+  }
+}

@@ -1,0 +1,4 @@
+
+
+data modify entity @s item.components."minecraft:custom_model_data".floats set value [1450500f]
+data modify entity @s item.components."minecraft:banner_patterns" set value [{pattern: 'half_horizontal_bottom', color: 'red'}, {pattern: 'rhombus', color: 'red'}, {pattern: 'small_stripes', color: 'yellow'}, {pattern: 'small_stripes', color: 'yellow'}, {pattern: 'half_horizontal', color: 'red'}, {pattern: 'cross', color: 'red'}, {pattern: 'skull', color: 'red'}, {pattern: 'skull', color: 'yellow'}, {pattern: "gradient", color: 'red'}, {pattern: 'skull', color: 'yellow'}, {pattern: 'gradient_up', color: 'red'}]

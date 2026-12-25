@@ -1,0 +1,43 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "incendium:ruined_lab/vault/ominous_rare",
+          "weight": 8
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "incendium:ruined_lab/vault/ominous_common",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "max": 3,
+        "min": 1
+      },
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "incendium:ruined_lab/vault/ominous_common"
+        }
+      ]
+      
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "incendium:ruined_lab/vault/ominous_unique"
+        }
+      ],
+      "condition": "incendium:chance/75_percent"
+    }
+  ]
+}

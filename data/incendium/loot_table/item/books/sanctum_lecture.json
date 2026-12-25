@@ -1,0 +1,39 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": "Refuge",
+                  "author": "Supreme Leader",
+                  "generation": 3,
+                  "resolved": true
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_written_book_pages",
+              "pages": [
+                {
+                  "raw": {
+                    "translate": "incendium.book.sanctum.page1",
+                    "fallback": "E",
+                    "color": "black"
+                  }
+                }
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

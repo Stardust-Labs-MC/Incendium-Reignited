@@ -1,0 +1,694 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "",
+  "external_title": {
+    "translate": "incendium.menu.admin.give.title",
+    "fallback": "Incendium Give Items"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "incendium.menu.admin.give.title",
+        "fallback": "Incendium Give Items"
+      },
+      "width": 100
+    }
+  ],
+  "inputs": [],
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "none",
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "incendium:admin"
+    }
+  },
+  "columns": 2,
+  "actions": [
+    {
+      "label": {
+        "color": "#e86868",
+        "extra":[
+          " 🗡"
+        ],
+        "translate": "incendium.item.greatsword.name",
+        "fallback": "Greatsword of Sacrifice"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 210"
+      }
+    },
+    {
+      "label": {
+        "color": "#e86868",
+        "extra":[
+          " 🗡"
+        ],
+        "translate":"incendium.item.scarlet_rapier.name",
+        "fallback":"Scarlet Rapier"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 211"
+      }
+    },
+    {
+      "label": {
+        "color": "#a072eb",
+        "extra":[
+          " 🗡"
+        ],
+        "translate":"incendium.item.warping_witherblade.name",
+        "fallback":"Warping Witherblade"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 212"
+      }
+    },
+    {
+      "label": {
+        "color": "#afa859",
+        "extra":[
+          " 🗡"
+        ],
+        "translate":"incendium.item.daybreaker.name",
+        "fallback":"Daybreaker"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 213"
+      }
+    },
+    {
+      "label": {
+        "color": "#e9e180",
+        "extra":[
+          " 🗡"
+        ],
+        "translate": "incendium.item.withersbane.name",
+        "fallback": "Withersbane"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 214"
+      }
+    },
+    {
+      "label": {
+        "color": "#c78496",
+        "extra":[
+          " 🗡"
+        ],
+        "translate": "incendium.item.piglin_slayer.name",
+        "fallback": "Piglin Slayer"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 215"
+      }
+    },
+    {
+      "label": {
+        "color": "#916eb7",
+        "extra":[
+          " 🔱"
+        ],
+        "translate": "incendium.item.dawnlight_spear.name",
+        "fallback": "Dawnlight"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 216"
+      }
+    },
+    {
+      "label": {
+        "color": "#fa8d5f",
+        "extra":[
+          " 🪓"
+        ],
+        "translate": "incendium.item.blazing_hatchet.name",
+        "fallback": "Blazing Hatchet"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 220"
+      }
+    },
+    {
+      "label": {
+        "color": "#9d66fb",
+        "extra":[
+          " 🔱"
+        ],
+        "translate": "incendium.item.voltaic_trident.name",
+        "fallback": "Voltaic Trident"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 221"
+      }
+    },
+    {
+      "label": {
+        "color": "#77cbf2",
+        "extra":[
+          " 🔱"
+        ],
+        "translate": "incendium.item.permafrost_pike.name",
+        "fallback": "Permafrost Pike"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 222"
+      }
+    },
+    {
+      "label": {
+        "color": "#fa93b4",
+        "extra":[
+          " 🎂"
+        ],
+        "translate": "incendium.item.cake_batter.name",
+        "fallback": "Cake Batter"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 223"
+      }
+    },
+    {
+      "label": {
+        "color": "#9985f1",
+        "extra":[
+          " 🏹"
+        ],
+        "translate": "incendium.item.ragnarok.name",
+        "fallback": "Ragnarok"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 230"
+      }
+    },
+    {
+      "label": {
+        "color": "#fa8d5f",
+        "extra":[
+          " 🏹"
+        ],
+        "translate": "incendium.item.trailblazer.name",
+        "fallback": "Trailblazer"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 231"
+      }
+    },
+    {
+      "label": {
+        "color": "#fa8d5f",
+        "extra":[
+          " 🏹"
+        ],
+        "translate":"incendium.item.firestorm.name",
+        "fallback":"Firestorm"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 232"
+      }
+    },
+    {
+      "label": {
+        "color": "#fdf368",
+        "extra":[
+          " 🏹"
+        ],
+        "translate":"incendium.item.holy_wrath.name",
+        "fallback":"Holy Wrath"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 233"
+      }
+    },
+    {
+      "label": {
+        "color": "#7695fa",
+        "extra":[
+          " 🏹"
+        ],
+        "translate":"incendium.item.sentrys_wrath.name",
+        "fallback":"Sentry's Wrath"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 234"
+      }
+    },
+    {
+      "label": {
+        "color": "#f7723d",
+        "extra":[
+          " 🏹"
+        ],
+        "translate":"incendium.item.multiplex.name",
+        "fallback":"Multiplex"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 235"
+      }
+    },
+    {
+      "label": {
+        "color": "#767afa",
+        "extra":[
+          " 𐂠"
+        ],
+        "translate": "incendium.item.spites_echo.name",
+        "fallback": "Spite's Echo"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 236"
+      }
+    },
+    {
+      "label": {
+        "color": "#61fb61",
+        "extra":[
+          " 🪖"
+        ],
+        "translate": "incendium.item.battle_helm.name",
+        "fallback": "Scout's Battle Helm"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 240"
+      }
+    },
+    {
+      "label": {
+        "color": "#fa8d5f",
+        "extra":[
+          " 🪽"
+        ],
+        "translate":"incendium.item.infernal_wings.name",
+        "fallback":"Infernal Wings"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 241"
+      }
+    },
+    {
+      "label": {
+        "color": "#6df46d",
+        "extra":[
+          " ☢"
+        ],
+        "translate": "incendium.item.hazmat.helmet.name",
+        "fallback": "Hazmat Helmet"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 242"
+      }
+    },
+    {
+      "label": {
+        "color": "#6df46d",
+        "extra":[
+          " ☢"
+        ],
+        "translate": "incendium.item.hazmat.chestplate.name",
+        "fallback": "Hazmat Chestplate"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 243"
+      }
+    },
+    {
+      "label": {
+        "color": "#6df46d",
+        "extra":[
+          " ☢"
+        ],
+        "translate": "incendium.item.hazmat.leggings.name",
+        "fallback": "Hazmat Leggings"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 244"
+      }
+    },
+    {
+      "label": {
+        "color": "#6df46d",
+        "extra":[
+          " ☢"
+        ],
+        "translate": "incendium.item.hazmat.boots.name",
+        "fallback": "Hazmat Boots"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 245"
+      }
+    },
+    {
+      "label": {
+        "color": "#5c9668",
+        "extra":[
+          " ⛏"
+        ],
+        "translate": "incendium.item.hefty_pickaxe.name",
+        "fallback": "Hefty Pickaxe"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 250"
+      }
+    },
+    {
+      "label": {
+        "color": "#e6ee50",
+        "extra":[
+          " 🍾"
+        ],
+        "translate": "incendium.item.unstable_powder.name",
+        "fallback": "Unstable Powder"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 251"
+      }
+    },
+    {
+      "label": {
+        "color": "#e6ee50",
+        "extra":[
+          " 📜"
+        ],
+        "translate": "incendium.item.returning_scroll.name",
+        "fallback": "Scroll of Returning"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 252"
+      }
+    },
+    {
+      "label": {
+        "color": "#707db7",
+        "extra":[
+          " 🎇"
+        ],
+        "translate":"incendium.item.lunacy_torch.name",
+        "fallback":"Torch of Lunacy"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 253"
+      }
+    },
+    {
+      "label": {
+        "color": "#707db7",
+        "extra":[
+          " 🌱"
+        ],
+        "translate":"incendium.item.restless_nature.name",
+        "fallback":"Restless Nature"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 254"
+      }
+    },
+    {
+      "label": {
+        "color": "#fa8d5f",
+        "extra":[
+          " 🪶"
+        ],
+        "translate": "incendium.item.tattered_infernal_wings.name",
+        "fallback": "Tattered Wings"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 255"
+      }
+    },
+    {
+      "label": {
+        "color": "#f4db6d",
+        "extra":[
+          " 🎖"
+        ],
+        "translate": "incendium.item.warren_crest.name",
+        "fallback": "Warren Crest"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 256"
+      }
+    },
+    {
+      "label": {
+        "color": "#f4db6d",
+        "extra":[
+          " ★"
+        ],
+        "translate": "incendium.item.charm.name",
+        "fallback": "Charm"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 257"
+      }
+    },
+    {
+      "label": {
+        "color": "#f4db6d",
+        "extra":[
+          " 🔑"
+        ],
+        "translate": "incendium.item.infernal_key.name",
+        "fallback": "Infernal Key"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 258"
+      }
+    },
+    {
+      "label": {
+        "color": "#6df46d",
+        "extra":[
+          " 🛡"
+        ],
+        "translate": "incendium.item.radiation_shield.name",
+        "fallback": "Radiation Shield"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 260"
+      }
+    },
+    {
+      "label": {
+        "color": "#ff75f6",
+        "extra":[
+          " 🛡"
+        ],
+        "translate": "incendium.item.prismatic_shield.name",
+        "fallback": "Prismatic Shield"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 261"
+      }
+    },
+    {
+      "label": {
+        "color": "#cd5ed1",
+        "extra":[
+          " 🧪"
+        ],
+        "translate": "incendium.item.undying_elixer.name",
+        "fallback": "Elixir of Undying"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 270"
+      }
+    },
+    {
+      "label": {
+        "color": "#cd5ed1",
+        "extra":[
+          " 🧪"
+        ],
+        "translate": "incendium.item.miners_ale.name",
+        "fallback": "Miner's Ale"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 271"
+      }
+    },
+    {
+      "label": {
+        "color": "#cd5ed1",
+        "extra":[
+          " 🧪"
+        ],
+        "translate": "incendium.item.death_pot.name",
+        "fallback": "Death Potion"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 272"
+      }
+    },
+    {
+      "label": {
+        "color": "#cd5ed1",
+        "extra":[
+          " 🧪"
+        ],
+        "translate": "incendium.item.sus_brew.name",
+        "fallback": "Suspicious Brew"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 273"
+      }
+    },
+    {
+      "label": {
+        "color": "#cd5ed1",
+        "extra":[
+          " 🧪"
+        ],
+        "translate": "incendium.item.eternal_glowing.name",
+        "fallback": "Eternal Glowing"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 274"
+      }
+    },
+    {
+      "label": {
+        "color": "#3ddada",
+        "extra":[
+          " 🏳"
+        ],
+        "translate": "incendium.item.banner_blade.name",
+        "fallback": "Banner of the Blade"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 280"
+      }
+    },
+    {
+      "label": {
+        "color": "#3ddada",
+        "extra":[
+          " 🏳"
+        ],
+        "translate": "incendium.item.banner_ominous.name",
+        "fallback": "Ominous Banner"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 281"
+      }
+    },
+    {
+      "label": {
+        "color": "#3ddada",
+        "extra":[
+          " 🏳"
+        ],
+        "translate": "incendium.item.banner_poppy.name",
+        "fallback": "A Poppy's Pledge"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 282"
+      }
+    },
+    {
+      "label": {
+        "color": "#3ddada",
+        "extra":[
+          " 🏳"
+        ],
+        "translate": "incendium.item.banner_sanctum.name",
+        "fallback": "A Sanctum's Oath"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 283"
+      }
+    }
+  ]
+}

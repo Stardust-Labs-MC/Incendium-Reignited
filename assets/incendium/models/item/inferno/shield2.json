@@ -1,0 +1,6 @@
+{
+	"textures": {
+		"layer0": "incendium:item/inferno/shield2"
+	},
+	"parent": "incendium:item/inferno/shield"
+}

@@ -1,0 +1,313 @@
+{
+  "pools": [
+    {
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "redstone_block",
+          "weight": 5,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 4
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "coal_block",
+          "weight": 4,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 2,
+                "max": 5
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "iron_block",
+          "weight": 2,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 2
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "copper_block",
+          "weight": 3,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 4,
+                "max": 7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "diamond",
+          "weight": 9,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 1,
+                "max": 3
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "ancient_debris",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "netherite_scrap",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "netherite_ingot",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "obsidian",
+          "weight": 4,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 5,
+                "max": 9
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "crying_obsidian",
+          "weight": 2,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 3,
+                "max": 7
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "value": "incendium:item/weapon/piglin_slayer",
+          "weight": 1,
+          "condition": {
+            "type": "all_of",
+            "terms": [
+              {
+            "type": "minecraft:int_value_check",
+            "value": {
+              "type": "minecraft:score",
+              "target": {
+                "type": "minecraft:fixed",
+                "name": "%spawnitems_piglin_slayer"
+              },
+              "score": "in.config"
+            },
+            "test": 1
+          },
+          "incendium:chance/7.5_percent"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 2,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "redstone",
+          "weight": 4,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 4,
+                "max": 16
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "redstone_torch",
+          "weight": 2,
+          "modifier": [
+            {
+              "type": "minecraft:set_count",
+              "count": {
+                "type": "uniform",
+                "min": 4,
+                "max": 16
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "netherite_pickaxe",
+          "weight": 6,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": 18,
+              "options": "#minecraft:on_random_loot"
+            },
+            {
+              "type": "set_damage",
+              "damage": {
+                "type": "uniform",
+                "min": 0.9,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "diamond_sword",
+          "weight": 6,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": 22,
+              "options": "#minecraft:on_random_loot"
+            },
+            {
+              "type": "set_damage",
+              "damage": {
+                "type": "uniform",
+                "min": 0.7,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "diamond_spear",
+          "weight": 6,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": 22,
+              "options": "#minecraft:on_random_loot"
+            },
+            {
+              "type": "set_damage",
+              "damage": {
+                "type": "uniform",
+                "min": 0.7,
+                "max": 1
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "diamond_chestplate",
+          "weight": 6,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": 17,
+              "options": "#minecraft:on_random_loot"
+            },
+            {
+              "type": "set_damage",
+              "damage": {
+                "type": "uniform",
+                "min": 0.7,
+                "max": 1
+              }
+            }
+          ]
+        }
+      ],
+      "condition": "incendium:chance/40_percent"
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wither_skeleton_skull",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_upgrade_smithing_template",
+          "weight": 3
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:trial_key",
+          "weight": 1
+        }
+      ],
+      "condition": "incendium:chance/25_percent"
+    }
+  ]
+}

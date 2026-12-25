@@ -1,0 +1,101 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.withersbane.name",
+                  "fallback": "Withersbane",
+                  "color": "#ffee99",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.withersbane.desc1",
+                    "fallback": "An ancient blade to smite",
+                    "color": "#ffdd66",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.withersbane.desc2",
+                    "fallback": "the impurity from the Nether",
+                    "color": "#ffdd66",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450007
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 6,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -2.7,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:movement_speed",
+                    "id": "incendium:speed.withersbane",
+                    "amount": -0.15,
+                    "operation": "add_multiplied_base",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:max_damage": 1562,
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "withersbane"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minecraft:enchantments": {
+                  "incendium:technical/item/withersbane": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

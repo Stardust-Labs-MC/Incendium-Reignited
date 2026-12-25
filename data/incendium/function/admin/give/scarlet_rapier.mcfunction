@@ -1,0 +1,1 @@
+loot give @s loot incendium:item/weapon/scarlet_rapier

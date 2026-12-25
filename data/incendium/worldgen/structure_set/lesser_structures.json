@@ -1,0 +1,22 @@
+{
+  "structures": [
+    {
+      "structure": "incendium:quartz_kitchen",
+      "weight": 2
+    },
+    {
+      "structure": "incendium:infernal_altar",
+      "weight": 2
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 399125,
+    "exclusion_zone": {
+      "other_set": "incendium:greater_structures",
+      "chunk_count": 10
+    },
+    "spacing": 36,
+    "separation": 12
+  }
+}

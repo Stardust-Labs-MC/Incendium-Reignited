@@ -1,0 +1,8 @@
+{
+    "replace": false,
+    "values": [
+        "incendium:inverted_forest",
+        "incendium:ash_barrens",
+        "incendium:magma_marsh"
+    ]
+}

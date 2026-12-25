@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "id": "leather_chestplate",
+      "components": {
+        "minecraft:dyed_color": 6219030,
+        "minecraft:tooltip_display": {
+          "hidden_components": [
+            "minecraft:dyed_color"
+          ]
+        }
+      }
+    },
+    "title": {
+      "translate": "incendium.advancement.toxic_heap.hazmat_protection.title",
+      "fallback": "Safety First"
+    },
+    "description": {
+      "translate": "incendium.advancement.toxic_heap.hazmat_protection.desc",
+      "fallback": "Protect yourself from poison by wearing any hazmat gear"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "incendium:toxic_heap/root",
+  "criteria": {
+    "incendium:poison_hazmat": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            "incendium:wearing/hazmat"
+          ]
+        },
+        "effects": {
+          "poison": {}
+        }
+      }
+    },
+    "incendium:hazmat_poison": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            "incendium:wearing/hazmat",
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "minecraft:effects": {
+                  "poison": {}
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "incendium:poison_hazmat",
+      "incendium:hazmat_poison"
+    ]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+    "type": "sub",
+    "left": 4,
+    "right": {
+        "type": "storage",
+        "storage": "incendium:temp",
+        "path": "temp.unbreaking"
+    }
+}

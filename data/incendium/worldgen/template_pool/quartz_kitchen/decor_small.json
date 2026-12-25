@@ -1,0 +1,42 @@
+{
+  "name": "incendium:quartz_kitchen/decor_small",
+  "fallback": "incendium:quartz_kitchen/decor_small",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "incendium:quartz_kitchen/roads/bone1",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "incendium:quartz_kitchen/roads/bone2",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "incendium:quartz_kitchen/roads/bone3",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "incendium:quartz_kitchen/roads/decor_small1",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

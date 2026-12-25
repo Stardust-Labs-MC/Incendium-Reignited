@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "slots": {
+      "weapon.*": {
+        "items": "minecraft:gold_ingot",
+        "predicates": {
+          "custom_data": {
+            "incendium": "warrens_crest"
+          }
+        }
+      }
+    }
+  }
+}

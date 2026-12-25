@@ -1,0 +1,522 @@
+{
+  "description": "",
+  "supported_items": [
+    "minecraft:redstone"
+  ],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/boat_slayer"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "periodic_tick": 20,
+                "vehicle": {}
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                },
+                {
+                  "type": "minecraft:inverted",
+                  "term": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                      {
+                        "type": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                          "effects": {
+                            "weakness": {}
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/blacksmith/tnt/tnt_throw"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "entity_tags": {
+                    "all_of": [
+                      "in.panic_tnt"
+                    ]
+                  },
+                "periodic_tick": 30
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.tnt_thrown"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/blacksmith/main"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "periodic_tick": 30
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "minecraft:apply_impulse",
+              "coordinate_scale": [
+                0.75,
+                0.75,
+                0.75
+              ],
+              "direction": [
+                0,
+                1.45,
+                0.9
+              ],
+              "magnitude": 0.9
+            },
+            {
+              "type": "minecraft:run_function",
+              "function": "incendium:entity/castle/blacksmith/hammer_time/jump"
+            }
+          ]
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "periodic_tick": 30,
+                "flags": {
+                  "is_on_ground": true
+                }
+              }
+            },
+            {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.jump_ready"
+                    ]
+                  }
+                }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.hammer_time"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "vehicle": {}
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "flags": {
+                    "is_in_water": true
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.2
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "minecraft:run_function",
+              "function": "incendium:entity/castle/blacksmith/hammer_time/falling_verify"
+            }
+          ]
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "periodic_tick": 10
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.hammer_time"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_scores",
+                "entity": "this",
+                "scores": {
+                  "in.idle": {
+                    "min": 0
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "flags": {
+                  "is_on_ground": false
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "vehicle": {}
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "flags": {
+                    "is_in_water": true
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "minecraft:run_function",
+              "function": "incendium:entity/castle/blacksmith/hammer_time/hammer_time"
+            }
+          ]
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "flags": {
+                  "is_on_ground": true
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "vehicle": {}
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "flags": {
+                    "is_in_water": true
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_tags": {
+                    "all_of": [
+                      "in.hammer_time"
+                    ]
+                  }
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:knockback": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": 2
+        }
+      }
+    ],
+    "post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "all_of",
+          "effects": [
+            {
+              "type": "minecraft:run_function",
+              "function": "incendium:entity/castle/blacksmith/hit"
+            }
+          ]
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "attacker",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute"
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "attacker",
+                "predicate": {
+                  "effects": {
+                    "minecraft:weakness": {}
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.33
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:prevent_armor_change": {},
+    "prevent_equipment_drop": {}
+  }
+}

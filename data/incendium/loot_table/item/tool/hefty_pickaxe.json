@@ -1,0 +1,72 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_pickaxe",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.hefty_pickaxe.name",
+                  "fallback": "Hefty Pickaxe",
+                  "color": "#990025",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.hefty_pickaxe.desc1",
+                    "fallback": "A nether-oriented excavator",
+                    "color": "#880012",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/hefty_pickaxe": 1
+                },
+                "max_damage": 4062,
+                "custom_model_data": {
+                  "floats": [
+                    1450500
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "hefty_pickaxe"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

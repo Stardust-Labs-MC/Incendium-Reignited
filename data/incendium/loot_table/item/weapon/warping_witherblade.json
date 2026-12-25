@@ -1,0 +1,557 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.warping_witherblade.name",
+                  "fallback": "Warping Witherblade",
+                  "color": "#330099",
+                  "italic": false
+                },
+                "lore": [
+                  [
+                    {
+                      "text": "\"",
+                      "color": "#006666",
+                      "italic": true
+                    },
+                    {
+                      "translate": "incendium.item.warping_witherblade.desc1",
+                      "fallback": "For in life all things return",
+                      "color": "#006666",
+                      "italic": true
+                    }
+                  ],
+                  {
+                    "translate": "incendium.item.warping_witherblade.desc2",
+                    "fallback": "to death, and in death all things",
+                    "color": "#006666",
+                    "italic": true
+                  },
+                  [
+                    {
+                      "translate": "incendium.item.warping_witherblade.desc3",
+                      "fallback": "return to the shadow of",
+                      "color": "#006666",
+                      "italic": true
+                    },
+                    " ",
+                    {
+                      "text": "CENSOR",
+                      "color": "#006666",
+                      "italic": true,
+                      "obfuscated": true
+                    },
+                    {
+                      "text": "\"",
+                      "color": "#006666",
+                      "italic": true,
+                      "obfuscated": false
+                    }
+                  ],
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/warping_witherblade": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450001
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 11,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:movement_speed",
+                    "id": "incendium:speed.warping_witherblade",
+                    "amount": -0.225,
+                    "operation": "add_multiplied_base",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "warping_witherblade"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "blocks_attacks": {
+                  "block_delay_seconds": 0.25,
+                  "block_sound": "minecraft:item.shield.block",
+                  "bypassed_by": "#minecraft:bypasses_shield",
+                  "disabled_sound": "minecraft:item.shield.break",
+                  "damage_reductions": [
+                    {
+                      "base": 0,
+                      "factor": 0.25
+                    }
+                  ],
+                  "item_damage": {
+                    "base": 1,
+                    "factor": 1,
+                    "threshold": 3
+                  }
+                },
+                "minimum_attack_charge": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.warping_witherblade.name",
+                  "fallback": "Warping Witherblade",
+                  "color": "#330099",
+                  "italic": false
+                },
+                "lore": [
+                  [
+                    {
+                      "text": "\"",
+                      "color": "#006666",
+                      "italic": true
+                    },
+                    {
+                      "translate": "incendium.item.warping_witherblade.desc1",
+                      "fallback": "For in life all things return",
+                      "color": "#006666",
+                      "italic": true
+                    }
+                  ],
+                  {
+                    "translate": "incendium.item.warping_witherblade.desc2",
+                    "fallback": "to death, and in death all things",
+                    "color": "#006666",
+                    "italic": true
+                  },
+                  [
+                    {
+                      "translate": "incendium.item.warping_witherblade.desc3",
+                      "fallback": "return to the shadow of",
+                      "color": "#006666",
+                      "italic": true
+                    },
+                    " ",
+                    {
+                      "text": "CENSOR",
+                      "color": "#006666",
+                      "italic": true,
+                      "obfuscated": true
+                    },
+                    {
+                      "text": "\"",
+                      "color": "#006666",
+                      "italic": true,
+                      "obfuscated": false
+                    }
+                  ],
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/warping_witherblade": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450001
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 11,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:movement_speed",
+                    "id": "incendium:speed.warping_witherblade",
+                    "amount": -0.2,
+                    "operation": "add_multiplied_base",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "warping_witherblade"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "blocks_attacks": {
+                  "block_delay_seconds": 0.25,
+                  "block_sound": "minecraft:item.shield.block",
+                  "bypassed_by": "#minecraft:bypasses_shield",
+                  "disabled_sound": "minecraft:item.shield.break",
+                  "damage_reductions": [
+                    {
+                      "base": 0,
+                      "factor": 0.25
+                    }
+                  ],
+                  "item_damage": {
+                    "base": 1,
+                    "factor": 1,
+                    "threshold": 3
+                  }
+                },
+                "minimum_attack_charge": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.warping_witherblade.name",
+                  "fallback": "Warping Witherblade",
+                  "color": "#330099",
+                  "italic": false
+                },
+                "lore": [
+                  [
+                    {
+                      "text": "\"",
+                      "color": "#006666",
+                      "italic": true
+                    },
+                    {
+                      "translate": "incendium.item.warping_witherblade.desc1",
+                      "fallback": "For in life all things return",
+                      "color": "#006666",
+                      "italic": true
+                    }
+                  ],
+                  {
+                    "translate": "incendium.item.warping_witherblade.desc2",
+                    "fallback": "to death, and in death all things",
+                    "color": "#006666",
+                    "italic": true
+                  },
+                  [
+                    {
+                      "translate": "incendium.item.warping_witherblade.desc3",
+                      "fallback": "return to the shadow of",
+                      "color": "#006666",
+                      "italic": true
+                    },
+                    " ",
+                    {
+                      "text": "CENSOR",
+                      "color": "#006666",
+                      "italic": true,
+                      "obfuscated": true
+                    },
+                    {
+                      "text": "\"",
+                      "color": "#006666",
+                      "italic": true,
+                      "obfuscated": false
+                    }
+                  ],
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/warping_witherblade": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450001
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 11,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:movement_speed",
+                    "id": "incendium:speed.warping_witherblade",
+                    "amount": -0.175,
+                    "operation": "add_multiplied_base",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "warping_witherblade"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "blocks_attacks": {
+                  "block_delay_seconds": 0.25,
+                  "block_sound": "minecraft:item.shield.block",
+                  "bypassed_by": "#minecraft:bypasses_shield",
+                  "disabled_sound": "minecraft:item.shield.break",
+                  "damage_reductions": [
+                    {
+                      "base": 0,
+                      "factor": 0.25
+                    }
+                  ],
+                  "item_damage": {
+                    "base": 1,
+                    "factor": 1,
+                    "threshold": 3
+                  }
+                },
+                "minimum_attack_charge": 0.8
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.warping_witherblade.name",
+                  "fallback": "Warping Witherblade",
+                  "color": "#330099",
+                  "italic": false
+                },
+                "lore": [
+                  [
+                    {
+                      "text": "\"",
+                      "color": "#006666",
+                      "italic": true
+                    },
+                    {
+                      "translate": "incendium.item.warping_witherblade.desc1",
+                      "fallback": "For in life all things return",
+                      "color": "#006666",
+                      "italic": true
+                    }
+                  ],
+                  {
+                    "translate": "incendium.item.warping_witherblade.desc2",
+                    "fallback": "to death, and in death all things",
+                    "color": "#006666",
+                    "italic": true
+                  },
+                  [
+                    {
+                      "translate": "incendium.item.warping_witherblade.desc3",
+                      "fallback": "return to the shadow of",
+                      "color": "#006666",
+                      "italic": true
+                    },
+                    " ",
+                    {
+                      "text": "CENSOR",
+                      "color": "#006666",
+                      "italic": true,
+                      "obfuscated": true
+                    },
+                    {
+                      "text": "\"",
+                      "color": "#006666",
+                      "italic": true,
+                      "obfuscated": false
+                    }
+                  ],
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/warping_witherblade": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450001
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 11,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:movement_speed",
+                    "id": "incendium:speed.warping_witherblade",
+                    "amount": -0.15,
+                    "operation": "add_multiplied_base",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "warping_witherblade"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "blocks_attacks": {
+                  "block_delay_seconds": 0.25,
+                  "block_sound": "minecraft:item.shield.block",
+                  "bypassed_by": "#minecraft:bypasses_shield",
+                  "disabled_sound": "minecraft:item.shield.break",
+                  "damage_reductions": [
+                    {
+                      "base": 0,
+                      "factor": 0.25
+                    }
+                  ],
+                  "item_damage": {
+                    "base": 1,
+                    "factor": 1,
+                    "threshold": 3
+                  }
+                },
+                "minimum_attack_charge": 0.8
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

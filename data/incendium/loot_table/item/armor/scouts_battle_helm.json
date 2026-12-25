@@ -1,0 +1,77 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_helmet",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.battle_helm.name",
+                  "fallback": "Scout's Battle Helm",
+                  "color": "#ff9944",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.battle_helm.desc1",
+                    "fallback": "As you near death, gain the agility to peservere",
+                    "color": "#ccbb88",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450200
+                  ]
+                },
+                "minecraft:trim": {
+                  "material": "minecraft:emerald",
+                  "pattern": "minecraft:sentry"
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "scouts_battle_helm"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "minecraft:enchantments": {
+                  "incendium:technical/item/scouts_battle_helm": 1
+                },
+                "tooltip_display": {
+                  "hidden_components": [
+                    "trim"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

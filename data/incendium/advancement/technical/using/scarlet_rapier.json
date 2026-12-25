@@ -1,0 +1,23 @@
+{
+  "parent": "incendium:technical/root",
+  "criteria": {
+    "using": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "predicates": {
+            "minecraft:custom_data": {
+              "incendium": {
+                  "item": "scarlet_rapier"
+              }
+            },
+              "blocks_attacks": {}
+          }
+        }
+      }
+    },
+    "log_spam_fixer": {
+      "trigger": "minecraft:location"
+    }
+  }
+}

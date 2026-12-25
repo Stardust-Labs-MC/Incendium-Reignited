@@ -1,0 +1,2 @@
+summon skeleton ~ ~ ~ {Tags:["in.voltaic_ranger"],equipment:{head:{id:"minecraft:iron_helmet",count:1,components:{"minecraft:trim":{pattern:"minecraft:silence",material:"minecraft:amethyst"},enchantments:{"minecraft:protection":1,blast_protection:1,projectile_protection:1}}}}}
+execute as @n[type=skeleton,distance=..2,tag=!in.checked,tag=in.voltaic_ranger] run function incendium:entity/voltaic/ranger

@@ -1,0 +1,1 @@
+loot give @s loot incendium:item/tool/scroll_of_returning

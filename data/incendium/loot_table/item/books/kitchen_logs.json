@@ -1,0 +1,88 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": "My Legacy",
+                  "author": "Torte",
+                  "generation": 3,
+                  "resolved": true
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_written_book_pages",
+              "pages": [
+                {
+                  "raw": {
+                    "translate": "incendium.book.torte_book.page1",
+                    "fallback": "This pale and soul scorched land, it is home to many monstrosities and enough carnage to give my worn bones a fright. Yet, despite the war of dominance between the ghasts and the repeated conflict with those Sanctum sought cultists,",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.torte_book.page2",
+                    "fallback": "I will succeed in the creation of my finest dish yet. The secret lies in those lost youth. Yes, the lost and forgotten youth of those mindless balloons. Near dried  and forgotten by their mothers they had no way to keep themselves afloat",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.torte_book.page3",
+                    "fallback": "amid the bleak conditions their elders leave this place and are doomed to dry up like the ones at home. However they were no whole forgotten for I the Great Torte will give their empty lives true meaning. By soaking them in scorching lava gathered from the seas and lakes",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.torte_book.page4",
+                    "fallback": "and left to burn they will be tenderized and ashed before their infantile bodies can adapt. This fine powder left by their remains and the extract they expel can be combined into some of the finest icing I have ever had the pleasure of working with. ",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.torte_book.page5",
+                    "fallback": "By no means a simple task, their bodies must be scorched and cooled in rotation periodically, burning up too yeilds less powder, as when they cool they begin to regenerate and provide more ingredients for me to work with.",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.torte_book.page6",
+                    "fallback": "And if they cooled too much they will regain a lucid state and attempt escape, it is for this reason we must keep them caged while they are prepared, as to not risk the shortcomings of my brothers to risk halting my genius",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.torte_book.page7",
+                    "fallback": "As lucky bonus the warmonger hungry creatures will lash out in defence as if almost naturally to any incoming explosions hurled at us via their conflicting elders. It is to that discovery we have survived this long me and my brothers here",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.torte_book.page8",
+                    "fallback": "Eureka, I have discovered a new method to prepare my icing. If soul charged items are exposed to their bodies while they are in thier burning state then thier eventual flavor will be altered into a taste equally as divine as the norm.",
+                    "color": "black"
+                  }
+                }
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

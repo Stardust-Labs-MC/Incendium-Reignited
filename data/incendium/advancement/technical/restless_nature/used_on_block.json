@@ -1,0 +1,212 @@
+{
+  "parent": "incendium:technical/root",
+  "criteria": {
+    "netherrack": {
+      "trigger": "item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "match_tool",
+              "predicate": {
+                "predicates": {
+                  "custom_data": {
+                    "incendium": {
+                      "item": "restless_nature"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:netherrack"
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "offsetY": 1,
+              "predicate": {
+                "block": {
+                  "blocks": "#air"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "soul_sand": {
+      "trigger": "item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "match_tool",
+              "predicate": {
+                "predicates": {
+                  "custom_data": {
+                    "incendium": {
+                      "item": "restless_nature"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:soul_sand"
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "offsetY": 1,
+              "predicate": {
+                "block": {
+                  "blocks": "#air"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "crimson_nylium": {
+      "trigger": "item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "match_tool",
+              "predicate": {
+                "predicates": {
+                  "custom_data": {
+                    "incendium": {
+                      "item": "restless_nature"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:crimson_nylium"
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "offsetY": 1,
+              "predicate": {
+                "block": {
+                  "blocks": "#air"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "warped_nylium": {
+      "trigger": "item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "match_tool",
+              "predicate": {
+                "predicates": {
+                  "custom_data": {
+                    "incendium": {
+                      "item": "restless_nature"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:warped_nylium"
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "offsetY": 1,
+              "predicate": {
+                "block": {
+                  "blocks": "#air"
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "warped_wart_block": {
+      "trigger": "item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type": "match_tool",
+              "predicate": {
+                "predicates": {
+                  "custom_data": {
+                    "incendium": {
+                      "item": "restless_nature"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:warped_wart_block"
+                }
+              }
+            },
+            {
+              "type": "location_check",
+              "offsetY": -1,
+              "predicate": {
+                "block": {
+                  "blocks": "#air"
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "netherrack",
+      "soul_sand",
+      "crimson_nylium",
+      "warped_nylium",
+      "warped_wart_block"
+    ]
+  ],
+  "rewards": {
+    "function": "incendium:item/restless_nature/use"
+  }
+}

@@ -1,0 +1,1 @@
+execute as @e[tag=in.prismatic_item,tag=in.checked,type=item_display] at @s run function incendium:item/prismatic_shield/prismatic_vault/main

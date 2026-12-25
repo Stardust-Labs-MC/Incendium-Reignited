@@ -1,0 +1,106 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.daybreaker.name",
+                  "fallback": "Daybreaker",
+                  "color": "#ffcc00",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.daybreaker.desc1",
+                    "fallback": "Slash in the name of Gold and Glory",
+                    "color": "#cc9900",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -2,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450000
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "daybreaker"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "minecraft:piercing_weapon": {
+                  "deals_knockback": false,
+                  "dismounts": false,
+                  "hit_sound": "entity.player.attack.sweep"
+                },
+                "minecraft:attack_animation": {
+                  "type": "whack",
+                  "duration": 6
+                },
+                "damage_type": "incendium:holy_might",
+                "weapon": {
+                  "item_damage_per_attack": 5
+                },
+                "minimum_attack_charge": 0.7,
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minecraft:enchantments": {
+                  "incendium:technical/item/daybreaker": 1
+                },
+                "minecraft:attack_range": {
+                "hitbox_margin": 0.3,
+                "max_reach": 2.7,
+                "max_creative_reach": 5
+              }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

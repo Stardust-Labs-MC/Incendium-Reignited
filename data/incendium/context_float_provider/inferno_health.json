@@ -1,0 +1,35 @@
+{
+  "type": "add",
+  "inputs": [
+    {
+      "type": "storage",
+      "storage": "incendium:temp",
+      "path": "temp.inferno_base_health"
+    },
+    {
+      "type": "mul",
+      "inputs": [
+        {
+          "type": "max",
+          "inputs": [
+            {
+              "type": "sub",
+              "left": {
+                "type": "storage",
+                "storage": "incendium:temp",
+                "path": "temp.player_count"
+              },
+              "right": 1
+            },
+            0
+          ]
+        },
+        {
+          "type": "storage",
+          "storage": "incendium:temp",
+          "path": "temp.inferno_bonus_health"
+        }
+      ]
+    }
+  ]
+}

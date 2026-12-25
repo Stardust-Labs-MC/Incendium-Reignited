@@ -1,0 +1,28 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "loot_table",
+          "value": "incendium:item/weapon/firestorm"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "spectral_arrow",
+          "modifier": [
+            {
+              "type": "set_count",
+              "count": 64
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

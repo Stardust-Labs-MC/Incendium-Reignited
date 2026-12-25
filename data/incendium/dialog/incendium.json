@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "translate": "incendium",
+    "fallback": "Incendium",
+    "underlined": true
+  },
+  "external_title": {
+    "translate": "incendium",
+    "fallback": "Incendium"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "incendium.menu.body1",
+        "fallback": "These are resources and admin tools related to Incendium"
+      },
+      "width": 300
+    },
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "incendium.menu.body2",
+        "fallback": "v1.0.0\nBy Stardust Labs",
+        "color": "gray"
+      },
+      "width": 300
+    }
+  ],
+  "can_close_with_escape": true,
+  "columns": 1,
+  "actions": [
+    {
+      "label": {
+        "translate": "incendium.menu.admin_menu",
+        "fallback": "Admin Menu"
+      },
+      "width": 250,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "function incendium:_admin_menu"
+      }
+    },
+    {
+      "label": {
+        "translate": "incendium.menu.wiki",
+        "fallback": "Wiki"
+      },
+      "width": 250,
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://wiki.catter.dev/"
+      }
+    },
+    {
+      "label": {
+        "translate": "incendium.menu.resource_download",
+        "fallback": "Resource Pack Download"
+      },
+      "width": 250,
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://modrinth.com/resourcepack/sparkles"
+      }
+    }
+  ],
+  "exit_action": {
+    "action": {
+      "type": "show_dialog",
+      "dialog": "smithed:data_packs"
+    },
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  }
+}

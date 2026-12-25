@@ -1,0 +1,48 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "custom_name":{
+                    "translate": "incendium.head.limesplatus.name",
+                    "fallback": "Limesplatus's Head",
+                    "italic": false,
+                    "color": "aqua"
+                  },
+                "lore": [
+                  {
+                    "translate": "incendium.head.limesplatus.desc1",
+                    "fallback": "Function Dev",
+                    "italic": false,
+                    "color": "blue"
+                  },
+                  {
+                    "translate": "incendium.head.limesplatus.desc2",
+                    "fallback": "Hovering Inferno Creative Lead",
+                    "italic": false,
+                    "color": "blue"
+                  },
+                  {
+                    "translate": "incendium.head.limesplatus.desc3",
+                    "fallback": "\"This isn't cannon is it\""
+                  }
+              ],
+                "minecraft:note_block_sound": "minecraft:entity.axolotl.idle_water",
+                "minecraft:profile": {
+                  "name": "Splatus"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

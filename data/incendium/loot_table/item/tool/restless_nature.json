@@ -1,0 +1,93 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stick",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.restless_nature.name",
+                  "fallback": "Restless Nature",
+                  "color": "#137682",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.restless_nature.desc1",
+                    "fallback": "A seed infused by spirits",
+                    "color": "#169e7e",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.restless_nature.desc2",
+                    "fallback": "with a final wish to regrow",
+                    "color": "#169e7e",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.restless_nature.desc3",
+                    "fallback": "the lost nature of the Nether",
+                    "color": "#169e7e",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/restless_nature": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450404
+                  ]
+                },
+                "minecraft:item_model": "pitcher_pod",
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "restless_nature"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minecraft:rarity": "epic",
+                "block_transformer": "incendium:restless_nature",
+                "compostable": {
+                  "layers": 2
+                },
+                "use_cooldown": {
+                  "seconds": 2,
+                  "cooldown_group": "incendium:restless_nature"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

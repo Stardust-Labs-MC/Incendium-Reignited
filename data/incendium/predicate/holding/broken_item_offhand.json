@@ -1,0 +1,45 @@
+{
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:all_of",
+                "terms": [
+                  {
+                    "type": "minecraft:entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "equipment": {
+                        "offhand": {
+                          "predicates": {
+                            "enchantments": [
+                              {
+                                "enchantments": "#incendium:item_enchants"
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "type": "minecraft:inverted",
+                    "term": {
+                      "type": "minecraft:entity_properties",
+                      "entity": "this",
+                      "predicate": {
+                        "equipment": {
+                          "offhand": {
+                            "predicates": {
+                              "custom_data": {
+                                "incendium": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }

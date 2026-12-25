@@ -1,0 +1,97 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.firestorm.name",
+                  "fallback": "Firestorm",
+                  "color": "#ff4400",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.firestorm.desc1",
+                    "fallback": "Crouch to charge multiple spectral arrows",
+                    "color": "#eb783f",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.firestorm.desc2",
+                    "fallback": "into a fast paced explosive barrage",
+                    "color": "#eb783f",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.firestorm.shots",
+                    "fallback": "Loaded Shots: ",
+                    "color": "#ec5d16",
+                    "extra": [
+                      {
+                        "text": "0"
+                      }
+                    ]
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450101
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "firestorm"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "weapon": {
+                  "item_damage_per_attack": 0
+                },
+                "item_model": "crossbow",
+                "minecraft:enchantments": {
+                  "incendium:technical/item/firestorm": 1
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minecraft:rarity": "epic",
+                "tooltip_display": {
+                  "hidden_components": [
+                    "charged_projectiles"
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

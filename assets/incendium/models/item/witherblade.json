@@ -1,0 +1,112 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "incendium:item/warping_witherblade"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -40,
+        -90,
+        0
+      ],
+      "translation": [
+        -0.5,
+        12.5,
+        4
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        151.75,
+        87.7,
+        175.69
+      ],
+      "translation": [
+        0,
+        12.5,
+        4
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        25
+      ],
+      "translation": [
+        1.13,
+        7.7,
+        2.63
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -25
+      ],
+      "translation": [
+        1.13,
+        7.7,
+        2.88
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        1
+      ]
+    },
+    "gui": {
+      "translation": [
+        4.25,
+        4.25,
+        0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1
+      ]
+    },
+    "head": {
+      "rotation": [
+        -180,
+        90,
+        -180
+      ],
+      "translation": [
+        0,
+        9,
+        -7.75
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1
+      ]
+    },
+    "fixed": {
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  }
+}

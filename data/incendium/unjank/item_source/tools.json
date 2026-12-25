@@ -1,0 +1,37 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/tool/hefty_pickaxe"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/tool/charm"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/tool/restless_nature"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/tool/scroll_of_returning"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/tool/infernal_key"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/tool/torch_of_lunacy"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/tool/unstable_powder"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/warren_crest"
+    }
+  ]
+}

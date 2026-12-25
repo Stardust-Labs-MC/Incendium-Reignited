@@ -1,0 +1,4 @@
+summon minecraft:piglin ~ ~.2 ~ {Tags: ["in.pyro", "in.castle"],equipment:{feet:{id: "minecraft:netherite_boots", count: 1b, components: {enchantments:{'minecraft:blast_protection':3},"minecraft:trim": {"material": "minecraft:gold","pattern": "minecraft:raiser"}}}, legs:{id: "minecraft:netherite_leggings", count: 1b, components: {enchantments:{'minecraft:blast_protection':3},"minecraft:trim": {"material": "minecraft:gold","pattern": "minecraft:silence"}}}, chest:{id: "minecraft:golden_chestplate", count: 1b, components: {enchantments:{'minecraft:blast_protection':3},"minecraft:trim": {"material": "minecraft:netherite","pattern": "minecraft:snout"}}},mainhand:{id:"minecraft:crossbow",count:1,components:{item_model:"minecraft:blaze_rod",enchantments:{"incendium:technical/entity/castle/pyro":1}}}}}
+
+execute as @n[distance=..0.1,type=piglin,tag=!in.checked,tag=in.pyro] run function incendium:entity/init
+

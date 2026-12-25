@@ -1,0 +1,24 @@
+{
+    "parent": "incendium:technical/root",
+    "criteria": {
+      "use_horn": {
+        "trigger": "minecraft:using_item",
+        "conditions": {
+          "item": {
+            "items": "minecraft:goat_horn",
+            "predicates": {
+              "minecraft:custom_data": {
+                "incendium": {
+                    "item": "spites_echo"
+                }
+            }
+            }
+          }
+        }
+      }
+    },
+    "rewards": {
+      "function": "incendium:item/spites_echo/use"
+    }
+  }
+  

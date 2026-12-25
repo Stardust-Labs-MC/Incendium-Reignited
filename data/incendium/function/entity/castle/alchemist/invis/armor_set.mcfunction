@@ -1,0 +1,3 @@
+data modify entity @s equipment set value {feet:{id:"minecraft:leather_boots",count:1,components:{"minecraft:dyed_color":1673839,"enchantments":{"incendium:technical/entity/castle/alchemist": 1},"minecraft:trim":{material:"minecraft:quartz",pattern:"minecraft:flow"}}},legs:{id:"minecraft:iron_leggings",count:1,components:{"minecraft:dyed_color":1673839,"minecraft:trim":{material:"minecraft:amethyst",pattern:"minecraft:silence"}}},chest:{id:"minecraft:leather_chestplate",count:1,components:{"minecraft:dyed_color":1673839,"minecraft:trim":{material:"minecraft:quartz",pattern:"minecraft:sentry"}}},mainhand:{id:glass_bottle,count:1}}
+
+effect clear @s invisibility

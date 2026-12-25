@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:bow",
+      "components": {
+        "custom_model_data": {
+          "floats": [
+            1450104
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "translate": "incendium.advancement.combat.overoverheat.title",
+      "fallback": "Over-Overheat!!"
+    },
+    "description": {
+      "translate": "incendium.advancement.combat.overoverheat.desc",
+      "fallback": "Deal over 25 hearts of damage with a single shot from the Trailblazer"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "parent": "incendium:combat/overcharged",
+  "criteria": {
+    "incendium:overoverheat": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "dealt": {
+            "min": 50
+          },
+          "type": {
+            "tags": [
+              {
+                "id": "incendium:magic_fire",
+                "expected": true
+              }
+            ],
+            "source_entity": {
+              "entity_type": "player"
+            }
+          }
+        }
+      }
+    }
+  }
+}

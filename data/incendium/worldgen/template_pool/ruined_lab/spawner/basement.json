@@ -1,0 +1,15 @@
+{
+    "fallback": "incendium:ruined_lab/spawner/basement",
+    "elements": [
+      {
+        "weight": 4,
+        "element": {
+          "location": "incendium:ruined_lab/spawners/basement",
+          "processors": "minecraft:empty",
+          "projection": "rigid",
+          "element_type": "minecraft:single_pool_element"
+        }
+      }
+    ]
+  }
+  

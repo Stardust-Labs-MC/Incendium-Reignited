@@ -1,0 +1,75 @@
+{
+  "display": {
+    "icon": {
+      "id": "golden_pickaxe"
+    },
+    "title": {
+      "translate": "incendium.advancement.piglin_villagers.loot_piglin_village.title",
+      "fallback": "Piglin Pillage"
+    },
+    "description": {
+      "translate": "incendium.advancement.piglin_villagers.loot_piglin_village.desc",
+      "fallback": "Steal some loot from a Piglin Village"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "incendium:adventure/piglin_villagers/villager_barter",
+  "criteria": {
+    "incendium:loot_blacksmith": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": "incendium:cvill/blacksmith"
+      }
+    },
+    "incendium:loot_butcher": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": "incendium:cvill/butcher"
+      }
+    },
+    "incendium:loot_farmer": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": "incendium:cvill/farmer"
+      }
+    },
+    "incendium:loot_low": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": "incendium:cvill/low"
+      }
+    },
+    "incendium:loot_lumberjack": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": "incendium:cvill/lumberjack"
+      }
+    },
+    "incendium:loot_medium": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": "incendium:cvill/medium"
+      }
+    },
+    "incendium:loot_wood": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_tables": "incendium:cvill/wood"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "incendium:loot_blacksmith",
+      "incendium:loot_butcher",
+      "incendium:loot_farmer",
+      "incendium:loot_low",
+      "incendium:loot_lumberjack",
+      "incendium:loot_medium",
+      "incendium:loot_wood"
+    ]
+  ]
+}

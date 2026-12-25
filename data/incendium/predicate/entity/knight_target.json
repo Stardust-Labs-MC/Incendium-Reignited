@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:any_of",
+      "terms": [
+        {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_tags": {
+              "none_of": [
+                "in.found_feet"
+              ]
+            }
+          }
+        },
+        {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_tags": {
+              "none_of": [
+                "in.found_player"
+              ]
+            }
+          }
+        }
+      ]
+          
+    }
+  ]
+}

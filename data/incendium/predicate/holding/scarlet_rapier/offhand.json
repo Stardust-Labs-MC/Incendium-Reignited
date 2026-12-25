@@ -1,0 +1,24 @@
+{
+    "type": "minecraft:any_of",
+    "terms": [
+      {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "equipment": {
+            "offhand": {
+              "items": "minecraft:netherite_sword",
+              "predicates": {
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "scarlet_rapier"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+  

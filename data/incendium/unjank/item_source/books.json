@@ -1,0 +1,30 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/books/castle_library",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/books/infernal_memory",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/books/kitchen_logs",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/books/ruined_findings",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/books/sanctum_lecture",
+      "operator": true
+    }
+  ]
+}

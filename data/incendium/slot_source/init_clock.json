@@ -1,0 +1,45 @@
+{
+  "type": "minecraft:filtered",
+  "slot_source": [
+    {
+      "type": "minecraft:slot_range",
+      "source": "container",
+      "slots": "container.*"
+    },
+    {
+      "type": "minecraft:slot_range",
+      "source": "container",
+      "slots": "armor.*"
+    },
+    {
+      "type": "minecraft:slot_range",
+      "source": "container",
+      "slots": "weapon.*"
+    },
+    {
+      "type": "minecraft:slot_range",
+      "source": "container",
+      "slots": "player.crafting.*"
+    },
+    {
+      "type": "minecraft:slot_range",
+      "source": "container",
+      "slots": "inventory.*"
+    },
+    {
+      "type": "minecraft:slot_range",
+      "source": "container",
+      "slots": "horse.*"
+    }
+  ],
+  "item_filter": {
+    "items": "clock",
+    "predicates": {
+      "minecraft:enchantments": [
+        {
+          "enchantments": "incendium:technical/init"
+        }
+      ]
+    }
+  }
+}

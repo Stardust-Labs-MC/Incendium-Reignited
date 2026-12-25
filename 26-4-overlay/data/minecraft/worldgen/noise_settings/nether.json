@@ -1,0 +1,49 @@
+{
+  "debug_functions": [
+    {
+      "function": "incendium:final_density",
+      "label": "N"
+    },
+    {
+      "function": "incendium:climate/temperature",
+      "label": "T"
+    },
+    {
+      "function": "incendium:climate/humidity",
+      "label": "H"
+    },
+    {
+      "function": "incendium:climate/erosion",
+      "label": "E"
+    },
+    {
+      "function": "incendium:climate/depth",
+      "label": "D"
+    }
+  ],
+  "sea_level": 32,
+  "disable_mob_generation": false,
+  "legacy_random_source": false,
+  "default_fluid": {
+    "id": "minecraft:lava",
+    "properties": {
+      "level": "0"
+    }
+  },
+  "noise_router": {
+    "final_density": "incendium:final_density",
+    "chunk_surface_level": 0,
+    "temperature": "incendium:climate/temperature",
+    "vegetation": "incendium:climate/humidity",
+    "continents": 0,
+    "erosion": "incendium:climate/erosion",
+    "depth": "incendium:climate/depth",
+    "ridges": 0
+  },
+  "noise": {
+    "min_y": 0,
+    "height": 192
+  },
+  "material_rule": "incendium:nether",
+  "spawn_target": []
+}

@@ -1,0 +1,45 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/heads/reiko_the_goat",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/heads/catter",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/heads/starmute",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/heads/thekingwhale",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/heads/apollo",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/heads/limesplatus",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/heads/destroyer",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/heads/rennen",
+      "operator": true
+    }
+  ]
+}

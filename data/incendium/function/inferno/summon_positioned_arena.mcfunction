@@ -1,0 +1,1 @@
+execute positioned as @n[type=marker,tag=in.altar] run function incendium:inferno/summon

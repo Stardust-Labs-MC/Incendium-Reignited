@@ -1,0 +1,14 @@
+{
+  "fallback": "incendium:infernal_altar/vaults/trailblazer",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "incendium:infernal/vault/trailblazer",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

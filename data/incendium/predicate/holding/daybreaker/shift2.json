@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "equipment": {
+          "mainhand": {
+            "components": {
+              "minecraft:weapon": {
+                "item_damage_per_attack": 3
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

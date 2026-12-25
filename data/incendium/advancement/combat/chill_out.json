@@ -1,0 +1,58 @@
+{
+  "display": {
+    "icon": {
+      "count": 1,
+      "id": "minecraft:diamond_spear",
+      "components": {
+        "custom_model_data": {
+          "floats": [
+            1450003
+          ]
+        },
+        "enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "translate": "incendium.advancement.combat.chill_out.title",
+      "fallback": "Chill Out"
+    },
+    "description": {
+      "translate": "incendium.advancement.combat.chill_out.desc",
+      "fallback": "Use a snowball from the Permafrost Pike to defeat a blaze"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "announce_to_chat": true,
+    "show_toast": true
+  },
+  "parent": "incendium:combat/root",
+  "criteria": {
+    "incendium:chill_out": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "blaze"
+              }
+            }
+          ]
+        },
+        "killing_blow": {
+          "direct_entity": {
+            "entity_type": "snowball",
+            "entity_tags": {
+              "all_of": [
+                "in.chilling_snowball"
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

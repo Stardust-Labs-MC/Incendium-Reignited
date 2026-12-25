@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "weight": 47,
+      "data": {
+        "feature": "incendium:inverted_forest/fungi_small",
+        "placement": []
+      }
+    },
+    {
+      "weight": 3,
+      "data": {
+        "feature": "incendium:inverted_forest/fungi_large",
+        "placement": []
+      }
+    }
+  ]
+}

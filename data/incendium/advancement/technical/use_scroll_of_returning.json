@@ -1,0 +1,28 @@
+{
+    "parent": "incendium:technical/root",
+    "criteria": {
+        "use_scroll": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "items": "minecraft:paper",
+                    "predicates": {
+                        "minecraft:custom_data": {
+                            "incendium": {
+                                "item": "scroll_of_returning"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "requirements": [
+        [
+            "use_scroll"
+        ]
+    ],
+    "rewards": {
+        "function": "incendium:item/scroll_of_returning/use"
+    }
+}

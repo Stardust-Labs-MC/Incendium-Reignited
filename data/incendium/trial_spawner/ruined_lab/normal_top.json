@@ -1,0 +1,82 @@
+{
+    "loot_tables_to_eject": [
+      {
+        "data": "incendium:ruined_lab/trial_spawner_rewards",
+        "weight": 3
+      }
+    ],
+    "spawn_range": 50,
+    "total_mobs": 10.0,
+    "simultaneous_mobs": 5.0,
+    "total_mobs_added_per_player": 2,
+    "simultaneous_mobs_added_per_player": 2,
+    "spawn_potentials": [
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:wither_skeleton",
+            "Tags": ["in.ruined_lab","in.withered_scientist"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "weight": 4
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:wither_skeleton",
+            "Tags": ["in.ruined_lab","in.withered_guard"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              },
+              "mainhand": {
+                "id": "iron_sword"
+              }
+            }
+          }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "entity": {
+            "id": "minecraft:wither_skeleton",
+            "Tags": ["in.ruined_lab","in.withered_forger"],
+            "equipment": {
+              "feet": {
+                "id": "minecraft:clock",
+                "count": 1,
+                "components": {
+                  "enchantments": {
+                    "incendium:technical/init": 1
+                  }
+                }
+              },
+              "mainhand": {
+                "id": "iron_sword"
+              }
+            }
+          }
+        },
+        "weight": 1
+      }
+    ],
+    "ticks_between_spawn": 1
+  }

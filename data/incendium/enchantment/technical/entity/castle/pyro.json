@@ -1,0 +1,235 @@
+{
+  "description": "",
+  "supported_items": [
+    "minecraft:redstone"
+  ],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/pyro/main"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin",
+                "periodic_tick": 10
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/boat_slayer"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "periodic_tick": 20,
+                "vehicle": {}
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                },
+                {
+                  "type": "minecraft:inverted",
+                  "term": {
+                    "type": "minecraft:all_of",
+                    "terms": [
+                      {
+                        "type": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                          "effects": {
+                            "weakness": {}
+                          }
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/reset_piglin_brain"
+        },
+        "requirements": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "entity_type": "minecraft:piglin",
+              "periodic_tick": 200
+            }
+          }
+      }
+    ],
+    "minecraft:prevent_armor_change": {},
+    "prevent_equipment_drop": {},
+    "minecraft:projectile_spawned": [
+      {
+        "effect": {
+          "type": "minecraft:ignite",
+          "duration": 7
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/pyro/fireball/attack_init"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "#arrows"
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:play_sound",
+          "sound": "entity.blaze.shoot",
+          "volume": 1,
+          "pitch": 0.5
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "#arrows"
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:crossbow_charging_sounds": [
+      {
+        "end": "minecraft:block.fire.ambient",
+        "start": "minecraft:block.fire.ambient"
+      }
+    ],
+    "crossbow_charge_time": {
+      "type": "minecraft:add",
+      "value": 0.5
+    },
+    "minecraft:damage_immunity": [
+      {
+        "requirements": {
+          "type": "minecraft:damage_source_properties",
+          "predicate": {
+            "tags": [
+              {
+                "id": "#minecraft:is_fire",
+                "expected": true
+              }
+            ]
+          }
+        },
+        "effect": {}
+      }
+    ]
+  }
+}

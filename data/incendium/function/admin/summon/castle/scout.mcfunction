@@ -1,0 +1,4 @@
+summon minecraft:piglin_brute ~ ~ ~ {Tags: ["in.scout", "in.castle"],equipment: {mainhand:{id: "minecraft:netherite_spear", count: 1b,components:{enchantments:{"minecraft:lunge":1},"minecraft:attack_range": {"hitbox_margin": 0.125,"max_reach": 4.5,"mob_factor": 0.5}}},feet: {id: "minecraft:netherite_boots", count: 1b,components:{enchantments:{"incendium:technical/entity/castle/scout":1},enchantment_glint_override:false,"minecraft:trim":{pattern:"minecraft:flow",material:"minecraft:netherite"}}}, legs: {id: "minecraft:leather_leggings", count: 1b,components:{"minecraft:trim":{pattern:"minecraft:silence",material:"minecraft:gold"},"minecraft:dyed_color":1776411}}, chest:{id: "minecraft:leather_chestplate", count: 1b,components:{"minecraft:trim":{pattern:"minecraft:flow",material:"minecraft:netherite"}}}}}
+
+execute as @n[distance=..0.1,tag=!in.checked,tag=in.scout,type=piglin_brute] run function incendium:entity/init
+

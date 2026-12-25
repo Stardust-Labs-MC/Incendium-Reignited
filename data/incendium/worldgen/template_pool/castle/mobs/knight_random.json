@@ -1,0 +1,31 @@
+{
+  "name": "incendium:generic",
+  "fallback": "incendium:castle/mobs/knight_random",
+  "elements": [
+    {
+      "weight": 20,
+      "element": {
+        "location": "incendium:castle/mobs/knight",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/mobs/knight_elite",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 12,
+      "element": {
+        "element_type": "minecraft:empty_pool_element",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

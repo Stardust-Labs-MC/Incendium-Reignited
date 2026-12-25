@@ -1,0 +1,29 @@
+{
+  "feature": "minecraft:delta",
+  "placement": [
+    {
+      "count": 4,
+      "type": "minecraft:count_on_every_layer"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "block_predicate_filter",
+      "predicate": {
+        "type": "matching_blocks",
+        "blocks": [
+          "red_sand",
+          "magma_block",
+          "netherrack",
+          "terracotta"
+        ],
+        "offset": [
+          0,
+          -1,
+          0
+        ]
+      }
+    }
+  ]
+}

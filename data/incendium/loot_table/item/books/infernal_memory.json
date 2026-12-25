@@ -1,0 +1,39 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": "Infernal Memory",
+                  "author": "?????",
+                  "generation": 3,
+                  "resolved": true
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_written_book_pages",
+              "pages": [
+                {
+                  "raw": {
+                    "translate": "incendium.book.alter.page1",
+                    "fallback": "On this alt§ker a§0 nether sta§kr in§0fused with blaze powd§ker be§klongs:§0To summon the INFERNO, a §kgod o§0f fire. A warrior §kmust§0 be worthy §kand§0 str§kong,§0to survi§kve t§0his blaze§k's§0 terr§kible§0 ire.",
+                    "color": "black"
+                  }
+                }
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

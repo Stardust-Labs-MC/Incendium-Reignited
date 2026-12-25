@@ -1,0 +1,61 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:player_head",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "custom_name":{
+                    "translate": "incendium.head.destroyer.name",
+                    "fallback": "Destroyer's Head",
+                    "italic": false,
+                    "color": "aqua"
+                  },
+                "lore": [
+                  {
+                    "translate": "incendium.head.destroyer.desc1",
+                    "fallback": "Worldgen Dev",
+                    "italic": false,
+                    "color": "blue"
+                  },
+                  {
+                    "translate": "incendium.head.destroyer.desc2",
+                    "fallback": "Creator of Magma Marsh, Resident Tree Expert",
+                    "italic": false,
+                    "color": "blue"
+                  },
+                  {
+                    "translate": "incendium.head.destroyer.desc3",
+                    "fallback": "\"Guess what?\""
+                  },
+                  {
+                    "text": ""
+                  },
+                  {
+                    "text": ""
+                  },
+                  {
+                    "text": ""
+                  },
+                  {
+                    "translate": "incendium.head.destroyer.desc4",
+                    "fallback": "\"Chicken butt\""
+                  }
+                ],
+                "minecraft:note_block_sound": "minecraft:entity.dolphin.death",
+                "minecraft:profile": {
+                  "name": "Destroyer077"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

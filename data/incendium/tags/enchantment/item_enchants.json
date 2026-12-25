@@ -1,0 +1,27 @@
+{
+    "replace": false,
+    "values": [
+        "incendium:technical/item/voltaic_trident",
+        "incendium:technical/item/sentrys_wrath",
+        "incendium:technical/item/multiplex",
+        "incendium:technical/item/holy_wrath",
+        "incendium:technical/item/firestorm",
+        "incendium:technical/item/restless_nature",
+        "incendium:technical/item/hefty_pickaxe",
+        "incendium:technical/item/permafrost_pike",
+        "incendium:technical/item/spites_echo",
+        "incendium:technical/item/blazing_hatchet",
+        "incendium:technical/item/ragnarok",
+        "incendium:technical/item/warping_witherblade",
+        "incendium:technical/item/daybreaker",
+        "incendium:technical/item/greatsword_of_sacrifice",
+        "incendium:technical/item/scarlet_rapier",
+        "incendium:technical/item/trailblazer",
+        "incendium:technical/item/cake_batter",
+        "incendium:technical/item/scouts_battle_helm",
+        "incendium:technical/item/withersbane",
+        "incendium:technical/item/unstable_powder",
+        "incendium:technical/item/prismatic_shield",
+        "incendium:technical/item/dawnlight_spear"
+    ]
+  }

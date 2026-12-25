@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "touch_alter": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": {
+          "type": "location_check",
+          "predicate": {
+            "block": {
+              "blocks": "lectern"
+            },
+            "structures": "incendium:infernal_altar"
+          }
+        }
+      }
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipes": "incendium:charm"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "touch_alter"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "incendium:charm"
+    ]
+  }
+}

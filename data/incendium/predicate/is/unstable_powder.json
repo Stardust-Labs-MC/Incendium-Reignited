@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:entity_properties",
+  "entity": "this",
+  "predicate": {
+    "entity_type": "minecraft:area_effect_cloud",
+    "nbt": "{potion_contents:{potion: \"minecraft:water\",custom_color:13817120,custom_effects:[{amplifier:4b,duration:1,show_particles:false,show_icon:false,id:\"minecraft:glowing\"}]}}"
+  }
+}

@@ -1,0 +1,11 @@
+scoreboard players set %spawn_mobs in.config 2
+
+execute if score %castle_spawn in.config matches 0 if score %sanctum_spawn in.config matches 0 if score %pipeline_spawn in.config matches 0 if score %piglin_village_spawn in.config matches 0 if score %kitchen_spawn in.config matches 0 if score %reactor_spawn in.config matches 0 if score %withered_spawn in.config matches 0 if score %toxic_slime_spawn in.config matches 0 if score %dune_blaze_spawn in.config matches 0 if score %spirit_spawn in.config matches 0 if score %pyre_ghastling_spawn in.config matches 0 if score %voltaic_pylon_spawn in.config matches 0 if score %warped_wither_spawn in.config matches 0 run scoreboard players set %spawn_mobs in.config 0
+
+execute if score %castle_spawn in.config matches 1 if score %sanctum_spawn in.config matches 1 if score %pipeline_spawn in.config matches 1 if score %piglin_village_spawn in.config matches 1 if score %kitchen_spawn in.config matches 1 if score %reactor_spawn in.config matches 1 if score %withered_spawn in.config matches 1 if score %toxic_slime_spawn in.config matches 1 if score %dune_blaze_spawn in.config matches 1 if score %spirit_spawn in.config matches 1 if score %pyre_ghastling_spawn in.config matches 1 if score %voltaic_pylon_spawn in.config matches 1 if score %warped_wither_spawn in.config matches 1 run scoreboard players set %spawn_mobs in.config 1
+
+
+execute if score %spawn_mobs in.config matches 0 run data modify storage incendium:storage config_display.dialog.inputs[{key:"spawn_mobs"}].options[0].initial set value 1b
+execute if score %spawn_mobs in.config matches 1 run data modify storage incendium:storage config_display.dialog.inputs[{key:"spawn_mobs"}].options[1].initial set value 1b
+execute if score %spawn_mobs in.config matches 2 run data modify storage incendium:storage config_display.dialog.inputs[{key:"spawn_mobs"}].options[2].initial set value 1b
+execute if score %spawn_mobs in.config matches 2 run data modify storage incendium:storage config_display.dialog.inputs[{key:"spawn_mobs"}].options append value {id:"2",display:[{"translate":"incendium.config.mixed","fallback":"(Mixed)","color":"yellow"}," ",{"translate":"incendium.config.keep_as_is","fallback":"Keep as is","color":"gold"}],initial:1b}

@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:any_of",
+  "terms": [
+    {
+      "type": "minecraft:all_of",
+      "terms": [
+          {
+        "type": "minecraft:entity_properties",
+        "entity": "this",
+        "predicate": {
+          "entity_type": "#incendium:piglins",
+          "entity_tags": {
+                    "all_of": [
+                      "in.castle"
+                    ]
+                  },
+          "flags": {
+            "is_on_fire": true
+            }
+          }
+        },
+        {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "effects": {
+                "fire_resistance": {}
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "type": "minecraft:entity_properties",
+      "entity": "this",
+      "predicate": {
+        "entity_tags": {
+          "all_of": [
+            "in.target_spotted"
+          ]
+        }
+      }
+    }
+  ]
+}

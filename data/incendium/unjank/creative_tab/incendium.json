@@ -1,0 +1,19 @@
+{
+  "icon": {
+    "id": "minecraft:blaze_powder",
+    "components": {
+      "minecraft:item_model": "incendium:creative_tab"
+    }
+  },
+  "title": "Incendium",
+  "items": [
+    "incendium:weapons",
+    "incendium:armor",
+    "incendium:shields",
+    "incendium:tools",
+    "incendium:potions",
+    "incendium:banners",
+    "incendium:heads",
+    "incendium:books"
+  ]
+}

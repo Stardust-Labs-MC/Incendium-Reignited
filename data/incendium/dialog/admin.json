@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:multi_action",
+  "title": [
+    {
+      "text": "",
+      "color": "#ffffff",
+      "shadow_color": 328965
+    }
+  ],
+  "external_title": {
+    "translate": "incendium",
+    "fallback": "Incendium"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "translate": "incendium.menu.admin.title",
+          "fallback": "Incendium Admin Menu",
+          "color": "white"
+        },
+        {
+          "text": "\n\n\n"
+        }
+      ],
+      "width": 200
+    }
+  ],
+  "inputs": [],
+  "pause": false,
+  "after_action": "none",
+  "columns": 1,
+  "actions": [
+    {
+      "label": {
+        "color": "white",
+        "translate": "incendium.menu.admin.config",
+        "fallback": "🔥 Config"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger in.admin_trigger set 401"
+      }
+    },
+    {
+      "label": {
+        "color": "white",
+        "translate": "incendium.menu.admin.give",
+        "fallback": "⛏ Give Items"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger in.admin_trigger set 201"
+      }
+    },
+    {
+      "label": {
+        "color": "white",
+        "translate": "incendium.menu.admin.summon",
+        "fallback": "☠ Summon Mobs"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger in.admin_trigger set 101"
+      }
+    },
+    {
+      "label": {
+        "color": "white",
+        "translate": "incendium.menu.admin.hovering_inferno",
+        "fallback": "⭐ Hovering Inferno"
+      },
+      "width": 120,
+      "action": {
+        "type": "run_command",
+        "command": "trigger in.admin_trigger set 301"
+      }
+    }
+  ]
+}

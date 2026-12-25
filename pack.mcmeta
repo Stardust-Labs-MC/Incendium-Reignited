@@ -1,0 +1,34 @@
+{
+    "pack": {
+        "id": "incendium",
+        "min_format": [121, 0],
+        "max_format": [129, 0],
+        "description": [
+            {
+                "text": "Incendium",
+                "color": "#ffd229"
+            },
+            {
+                "text": " - Reignited",
+                "color": "#ed6529"
+            },
+            {
+                "text": "\nCreated by ",
+                "color": "gray"
+            },
+            {
+                "text": "Stardust Labs",
+                "color": "#683edd"
+            }
+        ]
+    },
+    "overlays": {
+        "entries": [
+            {
+                "min_format": [129, 0],
+                "max_format": [129, 0],
+                "directory": "26-4-overlay"
+            }
+        ]
+    }
+}

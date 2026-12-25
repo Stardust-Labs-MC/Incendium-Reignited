@@ -1,0 +1,3 @@
+summon piglin ~ ~ ~ {Tags:["in.village_lumberjack","in.village_piglin"],equipment:{feet:{count:1b, id:"minecraft:iron_boots",components:{enchantments:{"incendium:technical/entity/village_ai":1},enchantment_glint_override:false}},chest:{count:1b, id:"minecraft:chainmail_chestplate"},mainhand:{count:1b, id:"minecraft:golden_axe"}}}
+
+execute as @n[type=piglin,distance=..2,tag=in.village_lumberjack,tag=!in.checked] run function incendium:entity/villagers/init/init

@@ -1,0 +1,94 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "minecraft:custom_model_data",
+    "entries": [
+      {
+        "threshold": 1450000,
+        "model": {
+          "type": "minecraft:model",
+          "model": "incendium:item/daybreaker"
+        }
+      },
+      {
+        "threshold": 1450001,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "fixed",
+                "ground",
+                "gui",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "incendium:item/witherblade_gui"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "incendium:item/witherblade"
+          }
+        }
+      },
+      {
+        "threshold": 1450004,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "ground",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "incendium:item/sacrifice"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "incendium:item/sacrifice_hand"
+          }
+        }
+      },
+      {
+        "threshold": 1450005,
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:display_context",
+          "cases": [
+            {
+              "when": [
+                "gui",
+                "ground",
+                "fixed",
+                "on_shelf"
+              ],
+              "model": {
+                "type": "minecraft:model",
+                "model": "incendium:item/scarlet"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "incendium:item/scarlet_hand"
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_sword"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+        "feature": "incendium:voltaic/spike/large",
+        "placement": [
+          {
+            "type": "offset",
+            "x": 0,
+            "y": 1,
+            "z": 0
+          }
+        ]
+      }

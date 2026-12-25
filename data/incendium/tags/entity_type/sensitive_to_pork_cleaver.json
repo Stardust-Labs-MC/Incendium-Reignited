@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#incendium:piglins",
+    "pig",
+    "zombified_piglin",
+    "hoglin",
+    "zoglin"
+    
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "minecraft:decor",
+  "fallback": "incendium:ruined_lab/mobs/random",
+  "elements": [
+    {
+      "weight": 6,
+      "element": {
+        "location": "incendium:ruined_lab/mobs/withered_guard",
+        "processors": "empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "incendium:ruined_lab/mobs/withered_forger",
+        "processors": "empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 12,
+      "element": {
+        "location": "incendium:ruined_lab/mobs/withered_scientist",
+        "processors": "empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

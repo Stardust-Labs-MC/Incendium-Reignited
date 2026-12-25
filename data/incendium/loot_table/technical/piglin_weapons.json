@@ -1,0 +1,70 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_sword",
+          "weight": 4,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 10,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.2
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_spear",
+          "weight": 2,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 10,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.2
+                }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "weight": 6,
+          "modifier": [
+            {
+              "type": "minecraft:enchant_with_levels",
+              "options": "#minecraft:on_random_loot",
+              "levels": {
+                "type": "uniform",
+                "min": 10,
+                "max": 30
+              },
+              "condition": {
+                  "type": "minecraft:random_chance",
+                  "chance": 0.2
+                }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

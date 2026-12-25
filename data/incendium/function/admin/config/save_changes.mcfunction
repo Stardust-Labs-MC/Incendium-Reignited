@@ -1,0 +1,67 @@
+
+
+
+# ai toggles
+$scoreboard players set %castleAI in.config $(castleAI)
+$scoreboard players set %pipelineAI in.config $(pipelineAI)
+$scoreboard players set %reactorAI in.config $(reactorAI)
+$scoreboard players set %piglin_villageAI in.config $(piglin_villageAI)
+$scoreboard players set %dune_blazeAI in.config $(dune_blazeAI)
+$scoreboard players set %pyre_ghastlingAI in.config $(pyre_ghastlingAI)
+$scoreboard players set %toxic_slimeAI in.config $(toxic_slimeAI)
+
+# griefing toggles
+$scoreboard players set %knightgriefing in.config $(knightgriefing)
+$scoreboard players set %pyrogriefing in.config $(pyrogriefing)
+$scoreboard players set %blacksmithgriefing in.config $(blacksmithgriefing)
+
+# custom mob spawn toggles
+$scoreboard players set %castle_spawn in.config $(castle_spawn)
+$scoreboard players set %sanctum_spawn in.config $(sanctum_spawn)
+$scoreboard players set %pipeline_spawn in.config $(pipeline_spawn)
+$scoreboard players set %piglin_village_spawn in.config $(piglin_village_spawn)
+$scoreboard players set %kitchen_spawn in.config $(kitchen_spawn)
+$scoreboard players set %reactor_spawn in.config $(reactor_spawn)
+$scoreboard players set %voltaic_pylon_spawn in.config $(voltaic_pylon_spawn)
+$scoreboard players set %withered_spawn in.config $(withered_spawn)
+$scoreboard players set %toxic_slime_spawn in.config $(toxic_slime_spawn)
+$scoreboard players set %dune_blaze_spawn in.config $(dune_blaze_spawn)
+$scoreboard players set %spirit_spawn in.config $(spirit_spawn)
+$scoreboard players set %pyre_ghastling_spawn in.config $(pyre_ghastling_spawn)
+$scoreboard players set %warped_wither_spawn in.config $(warped_wither_spawn)
+$scoreboard players set %inferno_spawn in.config $(inferno_spawn)
+
+# custom item toggles
+$scoreboard players set %spawnitems_blazing_hatchet in.config $(spawnitems_blazing_hatchet)
+$scoreboard players set %spawnitems_cake_batter in.config $(spawnitems_cake_batter)
+$scoreboard players set %spawnitems_permafrost_pike in.config $(spawnitems_permafrost_pike)
+$scoreboard players set %spawnitems_daybreaker in.config $(spawnitems_daybreaker)
+$scoreboard players set %spawnitems_dawnlight_spear in.config $(spawnitems_dawnlight_spear)
+$scoreboard players set %spawnitems_firestorm in.config $(spawnitems_firestorm)
+$scoreboard players set %spawnitems_greatsword_of_sacrifice in.config $(spawnitems_greatsword_of_sacrifice)
+$scoreboard players set %spawnitems_hazmat_suit in.config $(spawnitems_hazmat_suit)
+$scoreboard players set %spawnitems_hefty_pickaxe in.config $(spawnitems_hefty_pickaxe)
+$scoreboard players set %spawnitems_holy_wrath in.config $(spawnitems_holy_wrath)
+$scoreboard players set %spawnitems_infernal_wings in.config $(spawnitems_infernal_wings)
+$scoreboard players set %spawnitems_piglin_slayer in.config $(spawnitems_piglin_slayer)
+$scoreboard players set %spawnitems_prismatic_shield in.config $(spawnitems_prismatic_shield)
+$scoreboard players set %spawnitems_radiation_shield in.config $(spawnitems_radiation_shield)
+$scoreboard players set %spawnitems_ragnarok in.config $(spawnitems_ragnarok)
+$scoreboard players set %spawnitems_restless_nature in.config $(spawnitems_restless_nature)
+$scoreboard players set %spawnitems_scarlet_rapier in.config $(spawnitems_scarlet_rapier)
+$scoreboard players set %spawnitems_scouts_battle_helm in.config $(spawnitems_scouts_battle_helm)
+$scoreboard players set %spawnitems_scroll_of_returning in.config $(spawnitems_scroll_of_returning)
+$scoreboard players set %spawnitems_sentrys_wrath in.config $(spawnitems_sentrys_wrath)
+$scoreboard players set %spawnitems_spites_echo in.config $(spawnitems_spites_echo)
+$scoreboard players set %spawnitems_torch_of_lunacy in.config $(spawnitems_torch_of_lunacy)
+$scoreboard players set %spawnitems_trailblazer in.config $(spawnitems_trailblazer)
+$scoreboard players set %spawnitems_unstable_powder in.config $(spawnitems_unstable_powder)
+$scoreboard players set %spawnitems_voltaic_trident in.config $(spawnitems_voltaic_trident)
+$scoreboard players set %spawnitems_warping_witherblade in.config $(spawnitems_warping_witherblade)
+$scoreboard players set %spawnitems_withersbane in.config $(spawnitems_withersbane)
+$scoreboard players set %spawnitems_multiplex in.config $(spawnitems_multiplex)
+$scoreboard players set %spawnitems_warrens_crest in.config $(spawnitems_warrens_crest)
+$scoreboard players set %spawnitems_alchemists_touch in.config $(spawnitems_alchemists_touch)
+$scoreboard players set %spawnitems_custom_potions in.config $(spawnitems_custom_potions)
+
+function incendium:admin/config/quick_set/open_config

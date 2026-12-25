@@ -1,0 +1,63 @@
+{
+  "type": "minecraft:max",
+  "inputs": [
+    1,
+    {
+      "type": "from_float",
+      "input": {
+        "type": "minecraft:ceil",
+        "input": {
+        "type": "minecraft:mul",
+        "inputs": [
+          {
+            "type": "from_int",
+            "input": {
+              "type": "minecraft:score",
+              "target": {
+                "type": "minecraft:context",
+                "target": "this"
+              },
+              "score": "in.mob_health",
+              "fallback": 20
+            }
+          },
+          {
+            "type": "minecraft:add",
+            "inputs": [
+              0.2,
+              {
+                "type": "minecraft:conditional",
+                "condition": {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "minecraft:effects": {
+                      "minecraft:weakness": {}
+                    }
+                  }
+                },
+                "on_true": -0.1,
+                "on_false": 0
+              },
+              {
+                "type": "minecraft:conditional",
+                "condition": {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "minecraft:effects": {
+                      "minecraft:strength": {}
+                    }
+                  }
+                },
+                "on_true": 0.1,
+                "on_false": 0
+              }
+            ]
+          }
+        ]
+      }
+      }
+    }
+  ]
+}

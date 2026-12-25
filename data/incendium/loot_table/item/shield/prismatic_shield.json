@@ -1,0 +1,249 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:shield",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.prismatic_shield.name",
+                  "fallback": "Prismatica",
+                  "color": "#bbddff",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.prismatic_shield.desc1",
+                    "fallback": "Unleash the prismatic vault",
+                    "color": "#88aaff",
+                    "italic": false
+                  },
+                  {
+                    "translate": "incendium.item.prismatic_shield.desc2",
+                    "fallback": "againist your enemies",
+                    "color": "#88aaff",
+                    "italic": false
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/prismatic_shield": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450301
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "armor_toughness",
+                    "id": "incendium:armor_toughness.prismatic_shield",
+                    "amount": -0.1,
+                    "operation": "add_multiplied_base",
+                    "slot": "any"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "banner_patterns"
+                  ]
+                },
+                "minecraft:banner_patterns": [
+                  {
+                    "pattern": "minecraft:base",
+                    "color": "lime"
+                  },
+                  {
+                    "pattern": "minecraft:half_horizontal",
+                    "color": "yellow"
+                  },
+                  {
+                    "pattern": "minecraft:stripe_top",
+                    "color": "orange"
+                  },
+                  {
+                    "pattern": "minecraft:stripe_bottom",
+                    "color": "light_blue"
+                  },
+                  {
+                    "pattern": "minecraft:triangles_bottom",
+                    "color": "purple"
+                  },
+                  {
+                    "pattern": "minecraft:triangles_top",
+                    "color": "red"
+                  },
+                  {
+                    "pattern": "minecraft:curly_border",
+                    "color": "white"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "prismatic_shield"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "max_damage": 1021,
+                "repairable": {
+                  "items": "#diamond_tool_materials"
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "blocks_attacks": {
+                  "disable_cooldown_scale": 1.75
+                }
+              }
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 1,
+          "name": "minecraft:shield",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.prismatic_shield.name",
+                  "fallback": "Prismatica",
+                  "color": "#bbddff",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.prismatic_shield.desc1",
+                    "fallback": "Unleash the prismatic vault",
+                    "color": "#88aaff",
+                    "italic": false
+                  },
+                  {
+                    "translate": "incendium.item.prismatic_shield.desc2",
+                    "fallback": "againist your enemies",
+                    "color": "#88aaff",
+                    "italic": false
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/prismatic_shield": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450303
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "armor_toughness",
+                    "id": "incendium:armor_toughness.prismatic_shield",
+                    "amount": -0.1,
+                    "operation": "add_multiplied_base",
+                    "slot": "any"
+                  }
+                ],
+                "minecraft:tooltip_display": {
+                  "hidden_components": [
+                    "banner_patterns"
+                  ]
+                },
+                "minecraft:banner_patterns": [
+                  {
+                    "pattern": "minecraft:base",
+                    "color": "gray"
+                  },
+                  {
+                    "pattern": "minecraft:flower",
+                    "color": "light_gray"
+                  },
+                  {
+                    "pattern": "minecraft:half_horizontal",
+                    "color": "gray"
+                  },
+                  {
+                    "pattern": "minecraft:triangle_top",
+                    "color": "yellow"
+                  },
+                  {
+                    "pattern": "minecraft:stripe_top",
+                    "color": "gray"
+                  },
+                  {
+                    "pattern": "minecraft:gradient",
+                    "color": "white"
+                  },
+                  {
+                    "pattern": "minecraft:border",
+                    "color": "gray"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "prismatic_shield"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "max_damage": 1021,
+                "repairable": {
+                  "items": "#diamond_tool_materials"
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "blocks_attacks": {
+                  "disable_cooldown_scale": 1.75
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+    "type": "sequence",
+    "features": [
+        {
+            "feature": {
+                "type": "minecraft:random_neighbor_spread",
+                "accepted_neighbors": "minecraft:glowstone",
+                "attempts": 15,
+                "block": {
+                    "id": "minecraft:glowstone"
+                },
+                "can_replace": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                        "smooth_quartz"
+                    ]
+                },
+                "xz_offset": {
+                    "type": "minecraft:trapezoid",
+                    "max": 10,
+                    "min": -10,
+                    "plateau": 0
+                },
+                "y_offset": {
+                    "type": "minecraft:uniform",
+                    "max_inclusive": 0,
+                    "min_inclusive": -1
+                }
+                },
+                "placement": []
+        },
+        {
+            "feature": {
+                "type": "minecraft:random_neighbor_spread",
+                "accepted_neighbors": "minecraft:glowstone",
+                "attempts": 25,
+                "block": {
+                    "id": "minecraft:glowstone"
+                },
+                "can_replace": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                        "air",
+                        "cave_air",
+                        "void_air",
+                        "smooth_quartz"
+                    ]
+                },
+                "xz_offset": {
+                    "type": "minecraft:trapezoid",
+                    "max": 4,
+                    "min": -4,
+                    "plateau": 0
+                },
+                "y_offset": {
+                    "type": "minecraft:uniform",
+                    "max_inclusive": 1,
+                    "min_inclusive": -10
+                }
+                },
+                "placement": [
+                    {
+                        "type": "offset",
+                        "x": 0,
+                        "y": 1,
+                        "z": 0
+                    }
+                ]
+        }
+    ]
+}

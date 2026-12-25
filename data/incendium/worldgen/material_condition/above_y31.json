@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:y_above",
+  "add_stone_depth": false,
+  "anchor": {
+    "absolute": 31
+  },
+  "surface_depth_multiplier": 0
+}

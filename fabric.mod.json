@@ -1,0 +1,49 @@
+{
+    "schemaVersion": 1,
+    "id": "incendium",
+    "version": "6.0.0+26.4",
+    "name": "Incendium",
+    "description": "A nether biome overhaul combined with challenging structures to conquer, unique weapons to obtain, and tricky mobs to defeat.",
+    "authors": [
+        "Reiko",
+        "catter1",
+        "TheKingWhale",
+        "limesplatus",
+        "Apollo",
+        "Destroyer077",
+        "Rennen_Rig",
+        "Starmute"
+    ],
+    "contact": {
+        "homepage": "https://www.stardustlabs.net/",
+        "sources": "https://github.com/Stardust-Labs-MC/Incendium-Reignited",
+        "issues": "https://github.com/Stardust-Labs-MC/Incendium-Reignited/issues",
+        "discord": "https://discord.gg/stardustlabs"
+    },
+    "license": "Stardust Labs License",
+    "icon": "pack.png",
+    "environment": "*",
+    "entrypoints": {},
+    "mixins": [],
+    "depends": {
+        "minecraft": ">=26.3"
+    },
+    "suggests": {
+        "unjank": "*"
+    },
+    "breaks": {
+        "amplified_nether": "*"
+    },
+    "custom": {
+        "modmenu": {
+            "links": {
+                "modmenu.curseforge": "https://www.curseforge.com/minecraft/mc-mods/incendium",
+                "modmenu.discord": "https://discord.gg/stardustlabs",
+                "modmenu.kofi": "https://ko-fi.com/catter1",
+                "modmenu.modrinth": "https://modrinth.com/mod/incendium",
+                "modmenu.wiki": "https://wiki.catter.dev/",
+                "modmenu.youtube": "https://www.youtube.com/@stardustlabs"
+            }
+        }
+    }
+}

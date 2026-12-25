@@ -1,0 +1,95 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:netherite_spear",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.dawnlight_spear.name",
+                  "fallback": "Dawnlight",
+                  "color": "#e393e7",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.dawnlight_spear.desc1",
+                    "fallback": "Send forth Spectral Swords",
+                    "color": "#ca58d0",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/dawnlight_spear": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450009
+                  ]
+                },
+                "attribute_modifiers": [
+                  {
+                    "type": "minecraft:attack_damage",
+                    "id": "minecraft:base_attack_damage",
+                    "amount": 6,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  },
+                  {
+                    "type": "minecraft:attack_speed",
+                    "id": "minecraft:base_attack_speed",
+                    "amount": -3.3,
+                    "operation": "add_value",
+                    "slot": "mainhand"
+                  }
+                ],
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "dawnlight_spear"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                },
+                "minimum_attack_charge": 1,
+                "minecraft:damage_type": "incendium:holy_blight",
+                "item_model": "iron_spear",
+                "!minecraft:kinetic_weapon": {},
+                "minecraft:piercing_weapon": {
+                  "hit_sound": "item.mace.smash_air",
+                  "sound": "minecraft:item.spear.attack"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

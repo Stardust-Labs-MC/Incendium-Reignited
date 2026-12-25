@@ -1,0 +1,25 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/banner/blade",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/banner/ominous",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/banner/poppy",
+      "operator": true
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/banner/sanctum",
+      "operator": true
+    }
+  ]
+}

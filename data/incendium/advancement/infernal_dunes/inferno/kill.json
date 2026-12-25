@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "nether_star",
+      "components": {
+        "custom_model_data": {
+          "floats": [
+            1450209
+          ]
+        },
+        "minecraft:enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "translate": "incendium.advancement.infernal_dunes.inferno.kill.title",
+      "fallback": "Fallen to Ashes"
+    },
+    "description": {
+      "translate": "incendium.advancement.infernal_dunes.inferno.kill.desc",
+      "fallback": "Survive the Inferno's last spell and claim your reward"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "parent": "incendium:infernal_dunes/inferno/summon",
+  "criteria": {
+    "incendium:inferno_kill": {
+      "trigger": "minecraft:impossible",
+      "conditions": {}
+    }
+  }
+}

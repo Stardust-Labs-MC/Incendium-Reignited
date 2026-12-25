@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:all_of",
+  "terms": [
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 1,
+      "predicate": {
+        "block": {
+          "blocks": "#incendium:air"
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 2,
+      "predicate": {
+        "block": {
+          "blocks": "#incendium:air"
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 3,
+      "predicate": {
+        "block": {
+          "blocks": "#incendium:air"
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 4,
+      "predicate": {
+        "block": {
+          "blocks": "#incendium:air"
+        }
+      }
+    },
+    {
+      "type": "minecraft:location_check",
+      "offsetY": 5,
+      "predicate": {
+        "block": {
+          "blocks": "#incendium:air"
+        }
+      }
+    }
+  ]
+}

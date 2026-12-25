@@ -1,0 +1,15 @@
+{
+    "fallback": "incendium:ruined_lab/tower",
+    "elements": [
+      {
+        "weight": 4,
+        "element": {
+          "location": "incendium:ruined_lab/basalt_tower",
+          "processors": "incendium:lab",
+          "projection": "rigid",
+          "element_type": "minecraft:single_pool_element"
+        }
+      }
+    ]
+  }
+  

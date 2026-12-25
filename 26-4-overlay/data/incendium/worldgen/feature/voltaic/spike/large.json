@@ -1,0 +1,125 @@
+{
+  "type": "sequence",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:large_speleothem",
+        "base_block": "minecraft:amethyst_block",
+        "column_radius": {
+          "type": "minecraft:clamped",
+          "max_inclusive": 10,
+          "min_inclusive": 5,
+          "source": {
+            "type": "minecraft:uniform",
+            "max_inclusive": 17,
+            "min_inclusive": 5
+          }
+        },
+        "height_scale": {
+          "type": "minecraft:uniform",
+          "max_exclusive": 2.0,
+          "min_inclusive": 0.4
+        },
+        "max_column_radius_to_cave_height_ratio": 0.33,
+        "min_bluntness_for_wind": 0.6,
+        "min_radius_for_wind": 4,
+        "replaceable_blocks": "#incendium:voltaic_spike_replace",
+        "stalactite_bluntness": {
+          "type": "minecraft:uniform",
+          "max_exclusive": 0.9,
+          "min_inclusive": 0.3
+        },
+        "stalagmite_bluntness": {
+          "type": "minecraft:uniform",
+          "max_exclusive": 0.9,
+          "min_inclusive": 0.3
+        },
+        "wind_speed": {
+          "type": "minecraft:uniform",
+          "max_exclusive": 0.8,
+          "min_inclusive": 0.0
+        },
+        "floor_to_ceiling_search_range": 156
+      },
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "template",
+        "templates": [
+          {
+            "data": {
+              "id": "incendium:voltaic/spike/tip"
+            },
+            "weight": 1
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:count_on_every_layer",
+          "count": 256
+        },
+        {
+          "type": "environment_scan",
+          "direction_of_search": "down",
+          "max_steps": 32,
+          "target_condition": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "matching_blocks",
+                "blocks": "amethyst_block"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  0,
+                  1,
+                  0
+                ],
+                "blocks": "#minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  1,
+                  0,
+                  0
+                ],
+                "blocks": "#minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  0,
+                  0,
+                  1
+                ],
+                "blocks": "#minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  -1,
+                  0,
+                  0
+                ],
+                "blocks": "#minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  0,
+                  0,
+                  -1
+                ],
+                "blocks": "#minecraft:air"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+    "values": [
+      "minecraft:starve",
+      "#is_fire",
+      "#panic_environmental_causes"
+    ]
+  }

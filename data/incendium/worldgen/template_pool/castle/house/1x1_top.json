@@ -1,0 +1,51 @@
+{
+  "name": "incendium:generic",
+  "fallback": "incendium:castle/house/1x1_top",
+  "elements": [
+    {
+      "weight": 15,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/top/top_party",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/top/top_brewing",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/top/top_brewing_w",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 12,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/top/top_dandelion",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 12,
+      "element": {
+        "location": "incendium:castle/rooms/1x1/top/top_dandelion_w",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

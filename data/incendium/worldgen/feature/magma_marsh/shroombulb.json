@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:tree",
+  
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "min_clipped_height": 2,
+      "limit": 3,
+      "lower_size": 1,
+      "upper_size": 2
+    },
+    "below_trunk_provider": {
+      "type": "minecraft:simple",
+        "state": {
+          "id": "minecraft:crimson_nylium"
+        }
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple",
+      "state": {
+        "id": "minecraft:weeping_vines_plant"
+      }
+    },
+    "foliage_provider": {
+      "type": "minecraft:simple",
+      "state": {
+        "id": "minecraft:nether_wart_block"
+      }
+    },
+    "trunk_placer": {
+      "type": "minecraft:straight_trunk_placer",
+      "base_height": 5,
+      "height_rand_a": 2,
+      "height_rand_b": 0
+    },
+    "foliage_placer": {
+      "type": "minecraft:blob_foliage_placer",
+      "radius": 0,
+      "offset": 0,
+      "height": 3
+    },
+    "decorators": []
+  
+}

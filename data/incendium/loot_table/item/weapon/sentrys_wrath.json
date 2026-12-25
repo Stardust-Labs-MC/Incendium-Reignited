@@ -1,0 +1,83 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.sentrys_wrath.name",
+                  "fallback": "Sentry's Wrath",
+                  "color": "#33ccff",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.firestorm.desc1",
+                    "fallback": "Turns arrows into",
+                    "color": "#0077bb",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.sentrys_wrath.desc2",
+                    "fallback": "a slow, powerful attack, but",
+                    "color": "#0077bb",
+                    "italic": true
+                  },
+                  {
+                    "translate": "incendium.item.sentrys_wrath.desc3",
+                    "fallback": "Beware the cooldown",
+                    "color": "#0077bb",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "enchantments": {
+                  "incendium:technical/item/sentrys_wrath": 1
+                },
+                "custom_model_data": {
+                  "floats": [
+                    1450103
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "sentrys_wrath"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

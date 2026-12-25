@@ -1,0 +1,74 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "item_name": {
+                  "translate": "incendium.item.holy_wrath.name",
+                  "fallback": "Holy Wrath",
+                  "color": "#ffee77",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.holy_wrath.desc1",
+                    "fallback": "Turn arrows into a holy explosion",
+                    "color": "#ccbb88",
+                    "italic": true
+                  },
+                  "",
+                  {
+                    "translate": "incendium.blank",
+                    "with": [
+                      {
+                        "translate": "incendium.pack_mark",
+                        "color": "white",
+                        "font": "incendium:tooltip",
+                        "italic": false
+                      }
+                    ],
+                    "fallback": "Incendium",
+                    "color": "#FF8000",
+                    "font": "minecraft:default",
+                    "italic": true
+                  }
+                ],
+                "custom_model_data": {
+                  "floats": [
+                    1450100
+                  ]
+                },
+                "minecraft:custom_data": {
+                  "incendium": {
+                    "item": "holy_wrath"
+                  },
+                  "smithed": {
+                    "ignore": {
+                      "functionality": true
+                    }
+                  }
+                },
+                "damage_resistant": {
+                  "types": "#minecraft:no_knockback"
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "incendium:technical/item/holy_wrath": 1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

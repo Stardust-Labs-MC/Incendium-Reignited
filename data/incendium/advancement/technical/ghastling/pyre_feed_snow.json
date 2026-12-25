@@ -1,0 +1,39 @@
+{
+    "parent": "incendium:technical/root",
+    "criteria": {
+      "requirement": {
+        "trigger": "minecraft:player_interacted_with_entity",
+        "conditions": {
+          "item": {
+            "items": [
+              "minecraft:snowball"
+            ]
+          },
+          "entity": {
+              "type": "minecraft:all_of",
+              "terms": [
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "entity_type": "minecraft:happy_ghast",
+                    "entity_tags":{
+                      "all_of": [
+                        "in.pyre_ghastling",
+                        "in.baby"
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+        }
+      },
+      "log_spam_fixer": {
+        "trigger": "minecraft:location"
+      }
+    },
+    "rewards": {
+      "function": "incendium:entity/pyre_ghastling/feed"
+    }
+  }

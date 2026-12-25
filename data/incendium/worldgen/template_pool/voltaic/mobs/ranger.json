@@ -1,0 +1,15 @@
+{
+    "name": "incendium:generic",
+    "fallback": "incendium:voltaic/mobs/ranger",
+    "elements": [
+        {
+            "weight": 1,
+            "element": {
+                "location": "incendium:voltaic/mobs/ranger",
+                "processors": "minecraft:empty",
+                "projection": "rigid",
+                "element_type": "minecraft:single_pool_element"
+            }
+        }
+    ]
+}

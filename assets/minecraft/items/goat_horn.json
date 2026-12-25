@@ -1,0 +1,59 @@
+{
+    "model": {
+      "type": "minecraft:range_dispatch",
+      "property": "minecraft:custom_model_data",
+      "entries": [
+        {
+          "threshold": 1450776,
+          "model": {
+            "type": "minecraft:range_dispatch",
+            "property": "minecraft:damage",
+            "entries": [
+              {
+                "threshold": 0,
+                "model": {
+                  "type": "minecraft:condition",
+                  "property": "minecraft:using_item",
+                  "on_true": {
+                    "type": "minecraft:model",
+                    "model": "incendium:item/spites_echo/full_tooting"
+                  },
+                  "on_false": {
+                    "type": "minecraft:model",
+                    "model": "incendium:item/spites_echo/full"
+                  }
+                }
+              },
+              {
+                "threshold": 0.08,
+                "model": {
+                  "type": "minecraft:condition",
+                  "property": "minecraft:using_item",
+                  "on_true": {
+                    "type": "minecraft:model",
+                    "model": "incendium:item/spites_echo/empty_tooting"
+                  },
+                  "on_false": {
+                    "type": "minecraft:model",
+                    "model": "incendium:item/spites_echo/empty"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:condition",
+        "on_false": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/goat_horn"
+        },
+        "on_true": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/tooting_goat_horn"
+        },
+        "property": "minecraft:using_item"
+      }
+    }
+  }

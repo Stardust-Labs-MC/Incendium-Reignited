@@ -1,0 +1,15 @@
+{
+    "fallback": "incendium:ruined_lab/ominous_vault",
+    "elements": [
+      {
+        "weight": 4,
+        "element": {
+          "location": "incendium:ruined_lab/misc/ominous_vault",
+          "processors": "minecraft:empty",
+          "projection": "rigid",
+          "element_type": "minecraft:single_pool_element"
+        }
+      }
+    ]
+  }
+  

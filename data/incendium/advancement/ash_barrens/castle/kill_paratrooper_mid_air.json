@@ -1,0 +1,66 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:elytra",
+      "components": {
+        "minecraft:enchantment_glint_override": false
+      }
+    },
+    "title": {
+      "translate": "incendium.advancement.castle.kill_paratrooper_mid_air.title",
+      "fallback": "When Pigs Fly"
+    },
+    "description": {
+      "translate": "incendium.advancement.castle.kill_paratrooper_mid_air.desc",
+      "fallback": "Duel a Piglin Paratrooper mid-air and kill them without touching the ground"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "incendium:ash_barrens/castle/root",
+  "criteria": {
+    "incendium:incendium:forbidden_castle": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "flags": {
+                  "is_on_ground": false
+                }
+              }
+            },
+            "incendium:location/air_beneath"
+          ]
+        },
+        "entity": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "piglin_brute",
+                "entity_tags": {
+                  "all_of": [
+                    "in.paratrooper"
+                  ]
+                },
+                "flags": {
+                  "is_on_ground": false
+                }
+              }
+            },
+            "incendium:location/air_beneath"
+          ]
+        }
+      }
+    }
+  }
+}

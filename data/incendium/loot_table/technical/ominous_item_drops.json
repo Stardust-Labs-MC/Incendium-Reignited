@@ -1,0 +1,46 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "fire_charge",
+          "weight": 15
+        },
+        {
+          "type": "item",
+          "name": "spectral_arrow",
+          "weight": 15
+        },
+        {
+          "type": "item",
+          "name": "splash_potion",
+          "weight": 5,
+          "modifier": {
+            "type": "set_potion",
+            "id": "fire_resistance"
+          }
+        },
+        {
+          "type": "item",
+          "name": "splash_potion",
+          "weight": 3,
+          "modifier": {
+            "type": "set_potion",
+            "id": "weakness"
+          }
+        },
+        {
+          "type": "item",
+          "name": "lingering_potion",
+          "weight": 5,
+          "modifier": {
+            "type": "set_potion",
+            "id": "slowness"
+          }
+        }
+      ]
+    }
+  ]
+}

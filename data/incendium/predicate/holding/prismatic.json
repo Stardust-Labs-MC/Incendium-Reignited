@@ -1,0 +1,7 @@
+{
+    "type": "minecraft:any_of",
+    "terms": [
+        "incendium:holding/prismatic/left",
+        "incendium:holding/prismatic/right"
+    ]
+}

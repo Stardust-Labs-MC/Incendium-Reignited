@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:barter",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "potion",
+          "weight": 1,
+          "modifier": [
+            {
+              "type": "set_potion",
+              "id": "long_fire_resistance"
+            }
+          ]
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "incendium:item/tool/unstable_powder",
+          "weight": 3,
+          "condition": {
+              "type": "minecraft:int_value_check",
+              "value": {
+                "type": "minecraft:score",
+                "target": {
+                  "type": "minecraft:fixed",
+                  "name": "%spawnitems_unstable_powder"
+                },
+                "score": "in.config"
+              },
+              "test": 1
+            }
+          
+        }
+      ]
+    }
+  ]
+}

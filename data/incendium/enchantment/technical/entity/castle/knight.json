@@ -1,0 +1,347 @@
+{
+  "description": "",
+  "supported_items": [
+    "minecraft:redstone"
+  ],
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "any"
+  ],
+  "effects": {
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/knight/main"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "periodic_tick": 20
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/utils/equip/fire_resistance"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.choose_action"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "effects": {
+                    "minecraft:fire_resistance": {}
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "entity_tags": {
+                  "all_of": [
+                    "in.knight",
+                    "in.fire_man"
+                  ]
+                },
+                "flags": {
+                  "is_on_fire": true
+                },
+                "periodic_tick": 60
+              }
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.5
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/utils/equip/golden_apple"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.choose_action"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:any_of",
+              "terms": [
+                {
+                  "type": "minecraft:all_of",
+                  "terms": [
+                        {
+                      "type": "minecraft:inverted",
+                      "term": {
+                        "type": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                          "effects": {
+                            "minecraft:absorption": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "type": "minecraft:all_of",
+                  "terms": [
+                        {
+                        "type": "minecraft:entity_properties",
+                        "entity": "this",
+                        "predicate": {
+                          "effects": {
+                            "minecraft:absorption": {}
+                          }
+                        }
+                      },
+                    {
+                      "type": "minecraft:random_chance",
+                      "chance": 0.2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+                "type": "minecraft:entity_scores",
+                "entity": "this",
+                "scores": {
+                  "in.mob_health": {
+                    "min": 1,
+                    "max": 39
+                  }
+                }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "entity_tags": {
+                    "all_of": [
+                      "in.knight"
+                    ]
+                  },
+                "periodic_tick": 100
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.2
+            }
+          ]
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:entity/castle/utils/equip/milk"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "entity_tags": {
+                    "all_of": [
+                      "in.choose_action"
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:any_of",
+              "terms": [
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "effects": {
+                      "minecraft:wither": {}
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "effects": {
+                      "minecraft:weakness": {}
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "effects": {
+                      "minecraft:poison": {}
+                    }
+                  }
+                },
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "this",
+                  "predicate": {
+                    "effects": {
+                      "minecraft:slowness": {}
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:piglin_brute",
+                "entity_tags": {
+                  "all_of": [
+                    "in.knight",
+                    "in.milk_man"
+                  ]
+                },
+                "periodic_tick": 60
+              }
+            },
+            {
+              "type": "minecraft:all_of",
+              "terms": [
+                    {
+                  "type": "minecraft:int_value_check",
+                  "value": {
+                    "type": "minecraft:score",
+                    "target": {
+                      "type": "minecraft:fixed",
+                      "name": "%castleAI"
+                    },
+                    "score": "in.config"
+                  },
+                  "test": 1
+                }
+              ]
+            },
+            {
+              "type": "minecraft:random_chance",
+              "chance": 0.5
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:prevent_armor_change": {},
+    "prevent_equipment_drop": {}
+  }
+}

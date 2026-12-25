@@ -1,0 +1,1 @@
+loot give @s loot incendium:item/tool/torch_of_lunacy

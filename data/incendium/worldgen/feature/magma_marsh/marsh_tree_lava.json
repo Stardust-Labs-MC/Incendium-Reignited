@@ -1,0 +1,138 @@
+{
+  "type": "minecraft:tree",
+  
+    "ignore_vines": true,
+    "minimum_size": {
+      "type": "minecraft:three_layers_feature_size",
+      "min_clipped_height": 7,
+      "limit": 2,
+      "lower_size": 2,
+      "middle_size": 3,
+      "upper_size": 4
+    },
+    "below_trunk_provider": {
+      "type": "minecraft:simple",
+       "state": {
+          "id": "minecraft:crimson_hyphae",
+            "properties": {
+              "axis": "y"
+            }
+        }
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple",
+      "state": {
+        "id": "minecraft:crimson_stem",
+        "properties": {
+          "axis": "y"
+        }
+      }
+    },
+    "foliage_provider": {
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "weight": 4,
+          "data": {
+            "id": "minecraft:nether_wart_block"
+          }
+        },
+        {
+          "weight": 1,
+          "data": {
+            "id": "minecraft:air"
+          }
+        }
+      ]
+    },
+    "trunk_placer": {
+      "type": "minecraft:straight_trunk_placer",
+      "base_height": 7,
+      "height_rand_a": 1,
+      "height_rand_b": 12
+    },
+    "root_placer": {
+      "type": "minecraft:mangrove_root_placer",
+      "root_provider": {
+        "type": "minecraft:simple",
+        "state": {
+          "id": "minecraft:crimson_hyphae",
+          "properties": {
+            "axis": "y"
+          }
+        }
+      },
+      "trunk_offset_y": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 3
+      },
+      "above_root_placement": {
+        "above_root_provider": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "weight": 1,
+              "data": {
+                "id": "minecraft:crimson_roots"
+              }
+            },
+            {
+              "weight": 1,
+              "data": {
+                "id": "minecraft:crimson_fungus"
+              }
+            }
+          ]
+        },
+        "above_root_placement_chance": 0.5
+      },
+      "mangrove_root_placement": {
+        "max_root_width": 8,
+        "max_root_length": 15,
+        "random_skew_chance": 0.5,
+        "can_grow_through": [
+          "minecraft:lava",
+          "minecraft:crimson_nylium"
+        ],
+        "muddy_roots_in": [
+          "minecraft:lava",
+          "minecraft:crimson_nylium"
+        ],
+        "muddy_roots_provider": {
+          "type": "minecraft:simple",
+          "state": {
+            "id": "minecraft:crimson_hyphae",
+            "properties": {
+              "axis": "y"
+            }
+          }
+        }
+      }
+    },
+    "foliage_placer": {
+      "type": "minecraft:blob_foliage_placer",
+      "radius": 2,
+      "offset": 3,
+      "height": 7
+    },
+    "decorators": [
+      {
+        "type": "minecraft:attached_to_leaves",
+        "probability": 1,
+        "exclusion_radius_xz": 3,
+        "exclusion_radius_y": 0,
+        "required_empty_blocks": 9,
+        "block_provider": {
+          "type": "minecraft:simple",
+          "state": {
+            "id": "minecraft:nether_wart_block"
+          }
+        },
+        "directions": [
+          "down"
+        ]
+      }
+    ]
+  
+}

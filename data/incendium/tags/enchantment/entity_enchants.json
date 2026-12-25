@@ -1,0 +1,21 @@
+{
+    "replace": false,
+    "values": [
+        "incendium:technical/entity/castle/alchemist",
+        "incendium:technical/entity/castle/archer",
+        "incendium:technical/entity/castle/knight",
+        "incendium:technical/entity/castle/paratrooper",
+        "incendium:technical/entity/castle/pyro",
+        "incendium:technical/entity/castle/scout",
+        "incendium:technical/entity/sanctum/guardian",
+        "incendium:technical/entity/dune_blaze",
+        "incendium:technical/entity/ghast_sentry",
+        "incendium:technical/entity/pyre_ghastling",
+        "incendium:technical/entity/reactor_worker",
+        "incendium:technical/entity/sentry",
+        "incendium:technical/entity/spirit",
+        "incendium:technical/entity/toxic_slime",
+        "incendium:technical/entity/village_ai",
+        "incendium:technical/entity/hovering_inferno"
+    ]
+  }

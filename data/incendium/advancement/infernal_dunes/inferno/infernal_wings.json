@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:elytra",
+      "components": {
+        "custom_model_data": {
+          "floats": [
+            1450201
+          ]
+        }
+      }
+    },
+    "title": {
+      "translate": "incendium.advancement.infernal_dunes.inferno.armored_wings.title",
+      "fallback": "Forged in Flames"
+    },
+    "description": {
+      "translate": "incendium.advancement.infernal_dunes.inferno.armored_wings.desc",
+      "fallback": "Use the Tattered Wings to upgrade your elytra in a Smithing Table"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "incendium:infernal_dunes/inferno/kill",
+  "criteria": {
+    "incendium:armored_wings": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "incendium:infernal_wings",
+        "ingredients": [
+          {
+            "predicates": {
+              "custom_data": {
+                "incendium": {
+                  "item": "infernal_wings"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

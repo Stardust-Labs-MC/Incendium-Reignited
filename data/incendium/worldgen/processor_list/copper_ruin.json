@@ -1,0 +1,165 @@
+[
+  {
+    "processor_type": "minecraft:rule",
+    "rules": [
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:red_concrete",
+          "probability": 0.1
+        },
+        "output_state": {
+          "id": "minecraft:waxed_weathered_copper_trapdoor",
+          "properties": {
+            "facing": "north",
+            "half": "top",
+            "open": "true",
+            "powered": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:yellow_concrete",
+          "probability": 0.1
+        },
+        "output_state": {
+          "id": "minecraft:waxed_weathered_copper_trapdoor",
+          "properties": {
+            "facing": "east",
+            "half": "top",
+            "open": "true",
+            "powered": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:green_concrete",
+          "probability": 0.1
+        },
+        "output_state": {
+          "id": "minecraft:waxed_weathered_copper_trapdoor",
+          "properties": {
+            "facing": "south",
+            "half": "top",
+            "open": "true",
+            "powered": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:blue_concrete",
+          "probability": 0.1
+        },
+        "output_state": {
+          "id": "minecraft:waxed_weathered_copper_trapdoor",
+          "properties": {
+            "facing": "west",
+            "half": "top",
+            "open": "true",
+            "powered": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:purple_concrete",
+          "probability": 0.1
+        },
+        "output_state": {
+          "id": "minecraft:waxed_weathered_copper_trapdoor",
+          "properties": {
+            "facing": "north",
+            "half": "bottom",
+            "open": "false",
+            "powered": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:pink_concrete",
+          "probability": 0.1
+        },
+        "output_state": {
+          "id": "minecraft:waxed_weathered_copper_trapdoor",
+          "properties": {
+            "facing": "north",
+            "half": "top",
+            "open": "false",
+            "powered": "false",
+            "waterlogged": "false"
+          }
+        }
+      },
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:tag_match",
+          "tag": "incendium:copper_ruin_trapdoor_processor"
+        },
+        "output_state": {
+          "id": "minecraft:air"
+        }
+      },
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:waxed_weathered_copper",
+          "probability": 0.15
+        },
+        "output_state": {
+          "id": "minecraft:waxed_weathered_cut_copper"
+        }
+      },
+      {
+        "location_predicate": {
+          "predicate_type": "minecraft:always_true"
+        },
+        "input_predicate": {
+          "predicate_type": "minecraft:random_block_match",
+          "block": "minecraft:waxed_weathered_copper",
+          "probability": 0.15
+        },
+        "output_state": {
+          "id": "minecraft:waxed_weathered_chiseled_copper"
+        }
+      }
+    ]
+  }
+]

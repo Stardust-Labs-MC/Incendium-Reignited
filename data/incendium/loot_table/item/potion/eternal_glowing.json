@@ -1,0 +1,44 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:splash_potion",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "custom_name": {
+                  "translate": "incendium.item.eternal_glowing.name",
+                  "fallback": "Splash Potion of Eternal Glowing",
+                  "italic": false
+                },
+                "lore": [
+                  {
+                    "translate": "incendium.item.eternal_glowing.desc",
+                    "fallback": "Glowing (∞)",
+                    "color": "red",
+                    "italic": false
+                  }
+                ],
+                "minecraft:potion_contents": {
+                  "potion": "minecraft:water",
+                  "custom_color": 16514882,
+                  "custom_effects": [
+                    {
+                      "id": "minecraft:glowing",
+                      "duration": -1
+                    }
+                  ]
+                },
+                "minecraft:tooltip_display": {}
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

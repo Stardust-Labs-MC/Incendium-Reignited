@@ -1,0 +1,16 @@
+{
+    "name": "incendium:generic",
+    "fallback": "incendium:sanctum/misc/daybreaker",
+    "elements": [
+      {
+        "weight": 4,
+        "element": {
+          "location": "incendium:sanctum/misc/daybreaker",
+          "processors": "minecraft:empty",
+          "projection": "rigid",
+          "element_type": "minecraft:single_pool_element"
+        }
+      }
+    ]
+  }
+  

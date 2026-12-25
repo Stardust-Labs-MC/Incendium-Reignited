@@ -1,0 +1,30 @@
+{
+  "feature": "incendium:magma_marsh/marsh_tree_lava",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 8
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:matching_fluids",
+        "offset": [
+          0,
+          -1,
+          0
+        ],
+        "fluids": "#minecraft:lava"
+      }
+    },
+    {
+      "type": "minecraft:height_range",
+      "height": {
+        "absolute": 32
+      }
+    }
+  ]
+}

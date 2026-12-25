@@ -1,0 +1,1 @@
+execute as @e[type=item,tag=in.hovering_inferno_key,limit=1] at @s run function incendium:inferno/boss/death_animation/key_particle

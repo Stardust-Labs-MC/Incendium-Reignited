@@ -1,0 +1,4 @@
+summon minecraft:piglin_brute ~ ~ ~ {Tags: ["in.blacksmith", "in.castle"],equipment: {feet:{id: "minecraft:netherite_boots", count: 1b,"components": {"minecraft:trim": {"material": "minecraft:iron","pattern": "minecraft:bolt"}}}, legs:{id: "minecraft:iron_leggings", count: 1b,"components": {"minecraft:trim": {"material": "minecraft:copper","pattern": "minecraft:snout"}}}, chest:{id: "minecraft:netherite_chestplate", count: 1b,"components": {"minecraft:trim": {"material": "minecraft:iron","pattern": "minecraft:bolt"}}}, mainhand:{id: "minecraft:iron_sword", count: 1b,components:{"minecraft:item_model":"minecraft:mace",enchantments:{"incendium:technical/entity/castle/blacksmith":1}}}}}
+
+execute as @n[distance=..0.1,tag=!in.checked,tag=in.blacksmith,type=piglin_brute] run function incendium:entity/init
+

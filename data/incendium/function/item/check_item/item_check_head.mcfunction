@@ -1,0 +1,1 @@
+item modify entity @s armor.head incendium:remove_enchants/remove_enchant_head

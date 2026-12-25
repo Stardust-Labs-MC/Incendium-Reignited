@@ -1,0 +1,400 @@
+{
+  "description": "",
+  "exclusive_set": [
+    "incendium:alchemist_touch",
+    "infinity",
+    "flame",
+    "incendium:technical/item/ragnarok",
+    "multishot",
+    "piercing",
+    "punch"
+  ],
+  "supported_items": "redstone",
+  "weight": 1,
+  "max_level": 1,
+  "min_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "max_cost": {
+    "base": 0,
+    "per_level_above_first": 0
+  },
+  "anvil_cost": 0,
+  "slots": [
+    "mainhand",
+    "offhand"
+  ],
+  "effects": {
+    "minecraft:projectile_spawned": [
+      {
+        "effect": {
+          "type": "minecraft:ignite",
+          "duration": 60
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/trailblazer/arrow_init"
+        },
+        "requirements": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "#minecraft:arrows"
+          }
+        }
+      }
+    ],
+    "minecraft:hit_block": [
+      {
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "run_function",
+              "function": "incendium:item/trailblazer/hit"
+            },
+            {
+              "type": "minecraft:explode",
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "radius": 1,
+              "block_interaction": "none",
+              "small_particle": {
+                "type": "minecraft:small_flame"
+              },
+              "large_particle": {
+                "type": "minecraft:flame"
+              },
+              "sound": "entity.firework_rocket.blast_far",
+              "knockback_multiplier": 1.8,
+              "attribute_to_user": true
+            }
+          ]
+        },
+        "requirements": {
+          "type":"all_of",
+          "terms": {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:spectral_arrow",
+                "entity_tags": {
+                    "all_of": [
+                      "in.trailblazer_arrow"
+                    ]
+                  }
+              }
+            }
+        }
+      },
+      {
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "run_function",
+              "function": "incendium:item/trailblazer/hit_weak"
+            },
+            {
+              "type": "minecraft:explode",
+              "offset": [
+                0,
+                0.1,
+                0
+              ],
+              "radius": 2,
+              "block_interaction": "none",
+              "small_particle": {
+                "type": "minecraft:small_flame"
+              },
+              "large_particle": {
+                "type": "minecraft:flame"
+              },
+              "sound": "entity.firework_rocket.blast_far",
+              "knockback_multiplier": 1.2,
+              "attribute_to_user": true
+            }
+          ]
+        },
+        "requirements": {
+          "type":"all_of",
+          "terms": {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "entity_type": "minecraft:spectral_arrow",
+                "entity_tags": {
+                    "all_of": [
+                      "in.trailblazer_weak_arrow"
+                    ]
+                  }
+              }
+            }
+        }
+      }
+    ],
+    "projectile_piercing": [
+      {
+        "effect": {
+          "type": "minecraft:add",
+          "value": 10
+        }
+      }
+    ],
+    "minecraft:post_attack": [
+      {
+        "enchanted": "attacker",
+        "affected": "victim",
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "run_function",
+              "function": "incendium:item/trailblazer/tag_entity"
+            },
+            {
+              "type": "minecraft:explode",
+              "offset": [
+                0,
+                0,
+                0
+              ],
+              "radius": 2,
+              "block_interaction": "none",
+              "small_particle": {
+                "type": "minecraft:small_flame"
+              },
+              "large_particle": {
+                "type": "minecraft:flame"
+              },
+              "sound": "entity.firework_rocket.blast_far",
+              "knockback_multiplier": 1.4,
+              "attribute_to_user": true
+            }
+          ]
+        },
+        "requirements": {
+          "type": "all_of",
+          "terms": [
+            {
+              "type":"any_of",
+              "terms": [
+                {
+                  "type": "minecraft:entity_properties",
+                  "entity": "direct_attacker",
+                  "predicate": {
+                    "entity_type": "minecraft:spectral_arrow"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "all_of",
+              "terms": [
+                {
+                  "type": "inverted",
+                  "term": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "entity_type": "#incendium:other"
+                    }
+                  }
+                },
+                {
+                  "type": "inverted",
+                  "term": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                      "type_specific/player": {
+                        "gamemode": [
+                          "creative",
+                          "spectator"
+                        ]
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "enchanted": "attacker",
+        "affected": "damaging_entity",
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "run_function",
+              "function": "incendium:item/trailblazer/hit_weak"
+            }
+          ]
+        },
+        "requirements": {
+          "type":"any_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "direct_attacker",
+              "predicate": {
+                "entity_type": "minecraft:spectral_arrow",
+                "entity_tags": {
+                    "all_of": [
+                      "in.trailblazer_weak_arrow"
+                    ]
+                  }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "enchanted": "attacker",
+        "affected": "damaging_entity",
+        "effect": {
+          "type": "minecraft:all_of",
+          "effects": [
+            {
+              "type": "run_function",
+              "function": "incendium:item/trailblazer/hit"
+            }
+          ]
+        },
+        "requirements": {
+          "type":"any_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "direct_attacker",
+              "predicate": {
+                "entity_type": "minecraft:spectral_arrow",
+                "entity_tags": {
+                    "all_of": [
+                      "in.trailblazer_arrow"
+                    ]
+                  }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "minecraft:tick": [
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/check_item/item_check_main"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "slots": {
+                  "weapon.mainhand": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "incendium:technical/item/trailblazer"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "periodic_tick": 10
+              }
+            },
+            {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "weapon.mainhand": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "incendium": {
+                          "item": "trailblazer"
+                      }
+                    }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+      },
+      {
+        "effect": {
+          "type": "minecraft:run_function",
+          "function": "incendium:item/check_item/item_check_off"
+        },
+        "requirements": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "slots": {
+                  "weapon.offhand": {
+                    "predicates": {
+                      "minecraft:enchantments": [
+                        {
+                          "enchantments": "incendium:technical/item/trailblazer"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "periodic_tick": 10
+              }
+            },
+            {
+          "type": "minecraft:inverted",
+          "term": {
+            "type": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "slots": {
+                "weapon.offhand": {
+                  "predicates": {
+                    "minecraft:custom_data": {
+                      "incendium": {
+                          "item": "trailblazer"
+                      }
+                    }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+      }
+    ],
+    "damage": [
+      {
+        "effect": {
+          "type": "add",
+          "value": -99
+        }
+      }
+    ]
+  }
+}

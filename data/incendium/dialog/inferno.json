@@ -1,0 +1,192 @@
+{
+  "type": "minecraft:multi_action",
+  "title": [
+    {
+      "text": "",
+      "color": "#ffffff",
+      "shadow_color": 328965
+    }
+  ],
+  "external_title": {
+    "translate": "incendium",
+    "fallback": "Incendium"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": [
+        {
+          "translate": "incendium.menu.hovering_inferno.title",
+          "fallback": "Incendium Hovering Inferno Menu",
+          "color": "white"
+        },
+        {
+          "text": "\n\n\n"
+        },
+        {
+          "translate": "incendium.menu.admin.hovering_inferno.config.title",
+          "fallback": "Stat Configs"
+        }
+      ],
+      "width": 200
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "incendium:admin"
+    }
+  },
+  "inputs": [
+    {
+      "type": "minecraft:number_range",
+      "key": "inferno_health",
+      "width": 200,
+      "label": {
+        "translate": "incendium.inferno.health",
+        "fallback": "Health"
+      },
+      "start": 20,
+      "end": 4000,
+      "step": 20,
+      "initial": 700
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "inferno_bonus_health",
+      "width": 200,
+      "label": {
+        "translate": "incendium.inferno.inferno_bonus_health",
+        "fallback": "Bonus Health per Player"
+      },
+      "start": 0,
+      "end": 4000,
+      "step": 20,
+      "initial": 200
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "inferno_attack",
+      "width": 200,
+      "label": {
+        "translate": "incendium.inferno.attack",
+        "fallback": "Attack Scaling"
+      },
+      "start": 0.1,
+      "end": 5,
+      "step": 0.1,
+      "initial": 1
+    },
+    {
+      "type": "minecraft:number_range",
+      "key": "inferno_bonus_drops",
+      "width": 200,
+      "label": {
+        "translate": "incendium.inferno.inferno_bonus_drops",
+        "fallback": "Loot Drops per Player"
+      },
+      "start": 0,
+      "end": 4,
+      "step": 1,
+      "initial": 1
+    }
+  ],
+  "pause": false,
+  "after_action": "none",
+  "columns": 1,
+  "actions": [
+    {
+      "label": [
+        {
+          "text": "💾 ",
+          "color": "green"
+        },
+        {
+          "translate": "incendium.config.save_changes",
+          "fallback": "Save Changes",
+          "color": "green"
+        }
+      ],
+      "width": 180,
+      "action": {
+        "type": "minecraft:dynamic/run_command",
+        "template": "function incendium:admin/config/inferno/save_config {inferno_health:$(inferno_health),inferno_attack:$(inferno_attack),inferno_bonus_drops:$(inferno_bonus_drops),inferno_bonus_health:$(inferno_bonus_health)}"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "♻ ",
+          "color": "yellow"
+        },
+        {
+          "color": "white",
+          "translate": "incendium.menu.admin.hovering_inferno.config_default",
+          "fallback": "Reset Configs to Default"
+        }
+      ],
+      "width": 180,
+      "action": {
+        "type": "run_command",
+        "command": "function incendium:admin/config/inferno/config_defaults"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "🔥 ",
+          "color": "red"
+        },
+        {
+          "color": "white",
+          "translate": "incendium.menu.admin.hovering_inferno.summon",
+          "fallback": "Summon Hovering Inferno"
+        }
+      ],
+      "width": 180,
+      "action": {
+        "type": "run_command",
+        "command": "function incendium:admin/summon/hovering_inferno"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "☠ ",
+          "color": "white"
+        },
+        {
+          "color": "white",
+          "translate": "incendium.menu.admin.hovering_inferno.kill_near",
+          "fallback": "Kill Closest Hovering Inferno"
+        }
+      ],
+      "width": 180,
+      "action": {
+        "type": "run_command",
+        "command": "function incendium:inferno/kill_near"
+      }
+    },
+    {
+      "label": [
+        {
+          "text": "☠ ",
+          "color": "white"
+        },
+        {
+          "color": "white",
+          "translate": "incendium.menu.admin.hovering_inferno.kill_all",
+          "fallback": "Kill All Hovering Infernos"
+        }
+      ],
+      "width": 180,
+      "action": {
+        "type": "run_command",
+        "command": "function incendium:inferno/kill_all"
+      }
+    }
+  ]
+}

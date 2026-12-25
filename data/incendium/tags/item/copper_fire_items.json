@@ -1,0 +1,11 @@
+{
+    "values": [
+        "#minecraft:copper_ores",
+        "minecraft:raw_copper",
+        "minecraft:raw_copper_block",
+        "#minecraft:copper_tool_materials",
+        "minecraft:copper_nugget",
+        "minecraft:copper_torch",
+        "#minecraft:copper"
+    ]
+}

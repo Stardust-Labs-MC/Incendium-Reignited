@@ -1,0 +1,1 @@
+give @s bow[enchantments={"incendium:alchemist_touch":3}] 1 

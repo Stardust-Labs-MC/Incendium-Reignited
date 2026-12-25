@@ -1,0 +1,89 @@
+{
+  "parent": "incendium:technical/root",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "player": {
+            "type": "minecraft:any_of",
+            "terms": [
+              {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.*": {
+                      "predicates": {
+                        "minecraft:custom_data": {
+                          "incendium": {
+                            "item": "radiation_shield"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.*": {
+                      "predicates": {
+                        "minecraft:custom_data": {
+                          "incendium": {
+                            "item": "prismatic_shield"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.*": {
+                      "predicates": {
+                        "minecraft:custom_data": {
+                          "incendium": {
+                            "item": "warping_witherblade"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "slots": {
+                    "weapon.*": {
+                      "predicates": {
+                        "minecraft:custom_data": {
+                          "incendium": {
+                            "item": "scarlet_rapier"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            ]
+          },
+        "damage": {
+          "blocked": true
+        }
+      }
+    }
+  },
+  "rewards": {
+    "function": "incendium:player/event/on_block"
+  }
+}

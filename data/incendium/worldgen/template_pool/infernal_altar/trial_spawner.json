@@ -1,0 +1,14 @@
+{
+  "fallback": "incendium:infernal_altar/trial_spawner",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "location": "incendium:infernal/misc/spawners",
+        "processors": "minecraft:empty",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "type": "minecraft:sequence",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:simple_random_selector",
+        "features": [
+          {
+            "feature": {
+              "type": "minecraft:template",
+              "templates": [
+                {
+                  "weight": 1,
+                  "data": {
+                    "id": "incendium:inverted_forest/1"
+                  }
+                }
+              ],
+              "processors": "incendium:inverted_forest"
+            },
+            "placement": [
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": -3,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:template",
+              "templates": [
+                {
+                  "weight": 1,
+                  "data": {
+                    "id": "incendium:inverted_forest/2"
+                  }
+                }
+              ],
+              "processors": "incendium:inverted_forest"
+            },
+            "placement": [
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": -4,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:template",
+              "templates": [
+                {
+                  "weight": 1,
+                  "data": {
+                    "id": "incendium:inverted_forest/3"
+                  }
+                }
+              ],
+              "processors": "incendium:inverted_forest"
+            },
+            "placement": [
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": -5,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:template",
+              "templates": [
+                {
+                  "weight": 1,
+                  "data": {
+                    "id": "incendium:inverted_forest/4"
+                  }
+                }
+              ],
+              "processors": "incendium:inverted_forest"
+            },
+            "placement": [
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": -6,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:template",
+              "templates": [
+                {
+                  "weight": 1,
+                  "data": {
+                    "id": "incendium:inverted_forest/5"
+                  }
+                }
+              ],
+              "processors": "incendium:inverted_forest"
+            },
+            "placement": [
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": -4,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:template",
+              "templates": [
+                {
+                  "weight": 1,
+                  "data": {
+                    "id": "incendium:inverted_forest/6"
+                  }
+                }
+              ],
+              "processors": "incendium:inverted_forest"
+            },
+            "placement": [
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": -5,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:template",
+              "templates": [
+                {
+                  "weight": 1,
+                  "data": {
+                    "id": "incendium:inverted_forest/7"
+                  }
+                }
+              ],
+              "processors": "incendium:inverted_forest"
+            },
+            "placement": [
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": -6,
+                "z": 0
+              }
+            ]
+          },
+          {
+            "feature": {
+              "type": "minecraft:template",
+              "templates": [
+                {
+                  "weight": 1,
+                  "data": {
+                    "id": "incendium:inverted_forest/8"
+                  }
+                }
+              ],
+              "processors": "incendium:inverted_forest"
+            },
+            "placement": [
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": -7,
+                "z": 0
+              }
+            ]
+          }
+        ]
+      },
+      "placement": []
+    },
+    {
+      "feature": "incendium:inverted_forest/hat/wart_extension",
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": -2,
+          "y": 0,
+          "z": -2
+        },
+        {
+          "type": "minecraft:cuboid",
+          "xz_size": 4,
+          "y_size": 1
+        },
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": "#minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "offset": [
+                  0,
+                  -1,
+                  0
+                ],
+                "blocks": "minecraft:warped_wart_block"
+              },
+              {
+                "type": "minecraft:volume_match",
+                "min": [
+                  -1,
+                  0,
+                  -1
+                ],
+                "max": [
+                  1,
+                  0,
+                  1
+                ],
+                "match": {
+                  "type": "minecraft:not",
+                  "predicate": {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": "minecraft:warped_stem"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "type": "minecraft:random_chance",
+          "chance": 0.4
+        }
+      ]
+    }
+  ]
+}

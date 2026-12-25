@@ -1,0 +1,586 @@
+{
+  "type": "minecraft:multi_action",
+  "title": "",
+  "external_title": {
+    "translate": "incendium.menu.admin.summon.title",
+    "fallback": "Incendium Mob Summons"
+  },
+  "body": [
+    {
+      "type": "minecraft:plain_message",
+      "contents": {
+        "translate": "incendium.menu.admin.summon.title",
+        "fallback": "Incendium Mob Summons"
+      },
+      "width": 100
+    }
+  ],
+  "inputs": [],
+  "can_close_with_escape": true,
+  "pause": false,
+  "after_action": "none",
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "action": {
+      "type": "minecraft:show_dialog",
+      "dialog": "incendium:admin"
+    }
+  },
+  "columns": 3,
+  "actions": [
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.knight.name",
+        "fallback": "Piglin Knight"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 110"
+      }
+    },
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.knight_elite.name",
+        "fallback": "Piglin Elite Knight"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 111"
+      }
+    },
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.alchemist.name",
+        "fallback": "Piglin Alchemist"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 112"
+      }
+    },
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.archer.name",
+        "fallback": "Piglin Archer"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 113"
+      }
+    },
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.blacksmith.name",
+        "fallback": "Piglin Blacksmith"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 114"
+      }
+    },
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.paratrooper.name",
+        "fallback": "Piglin Paratrooper"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 115"
+      }
+    },
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.pyro.name",
+        "fallback": "Piglin Pyromancer"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 116"
+      }
+    },
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.scout.name",
+        "fallback": "Piglin Scout"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 117"
+      }
+    },
+    {
+      "label": {
+        "color": "#ec7676",
+        "translate": "incendium.mob.castle.knight_captain.name",
+        "fallback": "Piglin Knight Captain"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 118"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.apostle.name",
+        "fallback": "Sanctum Apostle"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 120"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.cultist.name",
+        "fallback": "Sanctum Cultist"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 121"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.inquisitor.name",
+        "fallback": "Sanctum Inquisitor"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 122"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.protector.name",
+        "fallback": "Sanctum Protector"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 123"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.ritualist.name",
+        "fallback": "Sanctum Ritualist"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 124"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.ravager.name",
+        "fallback": "Sanctum Ravager"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 125"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.illusionist.name",
+        "fallback": "Sanctum Illusionist"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 126"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.guardian.name",
+        "fallback": "Sanctum Guardian"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 127"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.sanctum_illusionist_ragnarok.name",
+        "fallback": "Illusionist (Ragnarok)"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 128"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.sewer_ghast.name",
+        "fallback": "Sewer Ghast"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 129"
+      }
+    },
+    {
+      "label": {
+        "color": "#7881f7",
+        "translate": "incendium.mob.sanctum.wither_loner.name",
+        "fallback": "Wither Loner"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 130"
+      }
+    },
+    {
+      "label": {
+        "color": "#72f581",
+        "translate": "incendium.mob.reactor.worker.name",
+        "fallback": "Reactor Worker"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 131"
+      }
+    },
+    {
+      "label": {
+        "color": "#72f581",
+        "translate": "incendium.mob.reactor.director.name",
+        "fallback": "Reactor Director"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 132"
+      }
+    },
+    {
+      "label": {
+        "color": "#72f581",
+        "translate": "incendium.mob.reactor.sentry.name",
+        "fallback": "Reactor Sentry"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 133"
+      }
+    },
+    {
+      "label": {
+        "color": "#72f581",
+        "translate": "incendium.mob.toxic.slime_small.name",
+        "fallback": "Toxic Slime (Small)"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 134"
+      }
+    },
+    {
+      "label": {
+        "color": "#72f581",
+        "translate": "incendium.mob.toxic.slime_medium.name",
+        "fallback": "Toxic Slime (Medium)"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 135"
+      }
+    },
+    {
+      "label": {
+        "color": "#72f581",
+        "translate": "incendium.mob.toxic.slime_large.name",
+        "fallback": "Toxic Slime (Large)"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 136"
+      }
+    },
+    {
+      "label": {
+        "color": "#ad90ec",
+        "translate": "incendium.mob.quartz.brother.name",
+        "fallback": "Skeleton Brother"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 140"
+      }
+    },
+    {
+      "label": {
+        "color": "#ad90ec",
+        "translate": "incendium.mob.quartz.torte.name",
+        "fallback": "Torte"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 141"
+      }
+    },
+    {
+      "label": {
+        "color": "#ad90ec",
+        "translate": "incendium.mob.quartz.pyre_ghastling.name",
+        "fallback": "Pyre Ghastling"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 142"
+      }
+    },
+    {
+      "label": {
+        "color": "#ad90ec",
+        "translate": "incendium.mob.quartz.pyre_ghastling_burning.name",
+        "fallback": "Baby Pyre Ghastling"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 143"
+      }
+    },
+    {
+      "label": {
+        "color": "#ca8f7f",
+        "translate": "incendium.mob.village.civilian.name",
+        "fallback": "Village Civilian"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 150"
+      }
+    },
+    {
+      "label": {
+        "color": "#ca8f7f",
+        "translate": "incendium.mob.village.lumberjack.name",
+        "fallback": "Village Lumberjack"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 151"
+      }
+    },
+    {
+      "label": {
+        "color": "#ca8f7f",
+        "translate": "incendium.mob.village.miner.name",
+        "fallback": "Village Miner"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 152"
+      }
+    },
+    {
+      "label": {
+        "color": "#ca8f7f",
+        "translate": "incendium.mob.village.brewer.name",
+        "fallback": "Village Brewer"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 153"
+      }
+    },
+    {
+      "label": {
+        "color": "#ca8f7f",
+        "translate": "incendium.mob.village.guard.name",
+        "fallback": "Village Guard"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 154"
+      }
+    },
+    {
+      "label": {
+        "color": "#d78df9",
+        "translate": "incendium.mob.withered.warrior.name",
+        "fallback": "Headless Warrior"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 160"
+      }
+    },
+    {
+      "label": {
+        "color": "#d78df9",
+        "translate": "incendium.mob.withered.scientist.name",
+        "fallback": "Withered Scientist"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 161"
+      }
+    },
+    {
+      "label": {
+        "color": "#d78df9",
+        "translate": "incendium.mob.withered.guard.name",
+        "fallback": "Withered Guard"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 162"
+      }
+    },
+    {
+      "label": {
+        "color": "#d78df9",
+        "translate": "incendium.mob.withered.forger.name",
+        "fallback": "Withered Forger"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 163"
+      }
+    },
+    {
+      "label": {
+        "color": "#d78df9",
+        "translate": "incendium.mob.warped_wither.forger.name",
+        "fallback": "Warped Wither"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 169"
+      }
+    },
+    {
+      "label": {
+        "color": "#f0f98d",
+        "translate": "incendium.mob.pipeline.sentry.name",
+        "fallback": "Pipeline Sentry"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 170"
+      }
+    },
+    {
+      "label": {
+        "color": "#f0f98d",
+        "translate": "incendium.mob.desert_blaze.name",
+        "fallback": "Dune Blaze"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 171"
+      }
+    },
+    {
+      "label": {
+        "color": "#f0f98d",
+        "translate": "incendium.mob.misc.spirit.sentry.name",
+        "fallback": "Restless Spirit"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 172"
+      }
+    },
+    {
+      "label": {
+        "color": "#f98df9",
+        "translate": "incendium.mob.voltaic_pylon.guard.name",
+        "fallback": "Voltaic Guard"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 180"
+      }
+    },
+    {
+      "label": {
+        "color": "#f98df9",
+        "translate": "incendium.mob.voltaic_pylon.ranger.name",
+        "fallback": "Voltaic Ranger"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 181"
+      }
+    },
+    {
+      "label": {
+        "color": "#f98df9",
+        "translate": "incendium.mob.voltaic_pylon.breeze.name",
+        "fallback": "Voltaic Breeze"
+      },
+      "width": 120,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger in.admin_trigger set 182"
+      }
+    }
+  ]
+}

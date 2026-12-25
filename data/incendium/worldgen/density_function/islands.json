@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:gradient",
+    "axis": "y",
+    "from_coordinate": 12,
+    "to_coordinate": 36,
+    "from_value": 0,
+    "to_value": -1.25
+  },
+  "right": {
+    "type": "minecraft:clamp",
+    "input": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:sub",
+        "left": {
+          "type": "minecraft:mul",
+          "left": 0.3,
+          "right": {
+            "type": "minecraft:noise",
+            "noise": "incendium:terrain/islands_additive",
+            "xz_scale": 1,
+            "y_scale": 0
+          }
+        },
+        "right": 0.1
+      },
+      "right": {
+        "type": "minecraft:mul",
+        "left": 1.4,
+        "right": {
+          "type": "minecraft:abs",
+          "input": {
+            "type": "minecraft:noise",
+            "noise": "incendium:terrain/islands_base",
+            "xz_scale": 3,
+            "y_scale": 0
+          }
+        }
+      }
+    },
+    "min": 0,
+    "max": 1.15
+  }
+}

@@ -1,0 +1,20 @@
+
+
+execute rotated ~ ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~20 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~40 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~60 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~80 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~120 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~140 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~160 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~180 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~200 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~220 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~240 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~260 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~280 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~300 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~320 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+execute rotated ~340 ~ run particle flame ^ ^ ^0 ^ ^ ^10000000000000000000000 0.00000000000000000000005 0 force @a[distance=..64]
+

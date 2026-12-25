@@ -1,0 +1,25 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/potion/death"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/potion/elixer_of_undying"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/potion/eternal_glowing"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/potion/miners_ale"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "incendium:item/potion/sus_brew"
+    }
+  ]
+}

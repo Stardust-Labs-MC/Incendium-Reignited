@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "weapon": {
+      "item_damage_per_attack": 2
+    },
+    "minecraft:attack_animation": {
+      "type": "whack",
+      "duration": 6
+    },
+    "minecraft:piercing_weapon": {
+      "deals_knockback": false,
+      "dismounts": false,
+      "hit_sound": "entity.player.attack.sweep"
+    }
+  }
+}

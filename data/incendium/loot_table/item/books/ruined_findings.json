@@ -1,0 +1,67 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:written_book_content": {
+                  "title": "Warped §kDesire",
+                  "author": "[Redacted]",
+                  "generation": 3,
+                  "resolved": true
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_written_book_pages",
+              "pages": [
+                {
+                  "raw": {
+                    "translate": "incendium.book.ruined_lab.page1",
+                    "fallback": "Log 1\n\n\nPushed back...\n...this Lab\nour last defense\nour last.....stand\nmust find....the solution\npigs.....must fall\nwe must....persist",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.ruined_lab.page2",
+                    "fallback": "Log 6\n\n\nStudies show\n...possibility\nexistence of...\nominous substance\ncan...enhance and §kwarp§0\nfurther study deemed\n....necessary",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.ruined_lab.page3",
+                    "fallback": "Log 43\n\n\nNew application of the\nsubstance has revealed\n...power...\nthe key to §kvictory§0\nharnessing substance\nwhile souls fill the air\nwe can enhance IT\nwe can §kwarp§0 IT\n....but first\nwe must control IT",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.ruined_lab.page4",
+                    "fallback": "Log 392\n\nCan't be controlled\n... can't be §kfought§0\n..............our end...\n...draws near...\n.........\n..no\nWe must...persist\nWe must §k[Redacted]§0\nEven if it §kends§0....us\nIt is our only §khope§0\nWarpi§kng With§0erblade\nFrom it's §kremains§0§0",
+                    "color": "black"
+                  }
+                },
+                {
+                  "raw": {
+                    "translate": "incendium.book.ruined_lab.page5",
+                    "fallback": "Log 2701\n\n\nAll in ruins\n§knothing§0 left\n....[Redacted]....\n..........\nStrength in§ksufficient§0\n[Redacted]....\n....\n§kWith§0er away you §kdamn§0 pigs.....",
+                    "color": "black"
+                  }
+                }
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

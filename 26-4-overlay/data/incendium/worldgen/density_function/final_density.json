@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:squeeze",
+    "input": {
+      "type": "minecraft:max",
+      "left": {
+        "type": "minecraft:upscale",
+        "x": {
+          "mode": "interpolate_linear",
+          "cell_size": 4
+        },
+        "y": {
+          "mode": "interpolate_linear",
+          "cell_size": 8
+        },
+        "z": {
+          "mode": "interpolate_linear",
+          "cell_size": 4
+        },
+        "input": {
+          "type": "minecraft:mul",
+          "left": {
+            "type": "minecraft:blend_density",
+            "input": {
+              "type": "minecraft:lerp",
+              "alpha": {
+                "type": "minecraft:gradient",
+                "axis": "y",
+                "from_coordinate": 0,
+                "from_value": 0.0,
+                "to_coordinate": 24,
+                "to_value": 1.0
+              },
+              "first": 1.5,
+              "second": {
+                "type": "minecraft:lerp",
+                "alpha": {
+                  "type": "minecraft:gradient",
+                  "axis": "y",
+                  "from_coordinate": 156,
+                  "from_value": 1.0,
+                  "to_coordinate": 192,
+                  "to_value": 0.0
+                },
+                "first": 0.9375,
+                "second": "incendium:sloped_cheese"
+              }
+            }
+          },
+          "right": 0.64
+        }
+      },
+      "right": "incendium:islands"
+    }
+  },
+  "right": {
+    "type": "minecraft:beardifier"
+  }
+}

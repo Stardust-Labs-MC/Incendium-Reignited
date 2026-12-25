@@ -1,0 +1,7 @@
+{
+    "replace": false,
+    "values": [
+        "#incendium:item_enchants",
+        "#incendium:entity_enchants"
+    ]
+  }

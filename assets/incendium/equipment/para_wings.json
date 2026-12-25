@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "wings": [
+      {
+        "texture": "incendium:vinci",
+        "use_player_texture": false
+      }
+    ]
+  }
+}

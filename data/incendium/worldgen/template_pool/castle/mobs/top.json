@@ -1,0 +1,24 @@
+{
+  "name": "incendium:generic",
+  "fallback": "incendium:castle/mobs/top",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "location": "incendium:castle/mobs/archer",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "location": "incendium:castle/mobs/paratrooper",
+        "processors": "incendium:castle_floor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

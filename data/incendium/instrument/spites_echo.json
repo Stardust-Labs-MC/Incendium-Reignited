@@ -1,0 +1,8 @@
+{
+    "description": {
+      "translate": "incendium.item.spites_echo.instrument","fallback": "Echoing Souls"
+    },
+    "range": 256.0,
+    "sound_event": "item.goat_horn.sound.5",
+    "use_duration": 15.0
+  }

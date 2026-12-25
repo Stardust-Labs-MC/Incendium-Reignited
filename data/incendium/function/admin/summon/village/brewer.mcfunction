@@ -1,0 +1,3 @@
+summon piglin ~ ~ ~ {Tags:["in.village_brewer","in.village_piglin"],equipment:{chest:{id:"leather_chestplate",count: 1,components:{enchantments:{"incendium:technical/entity/village_ai":1},enchantment_glint_override:false,dyed_color:8853699}},mainhand:{count:1b, id:"minecraft:potion", components:{potion_contents:"minecraft:water"}}}}
+
+execute as @n[type=piglin,distance=..2,tag=in.village_brewer,tag=!in.checked] run function incendium:entity/villagers/init/init

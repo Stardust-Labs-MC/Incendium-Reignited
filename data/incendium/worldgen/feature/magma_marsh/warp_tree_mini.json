@@ -1,0 +1,132 @@
+{
+  "type": "minecraft:tree",
+  
+    "decorators": [
+      {
+        "type": "minecraft:attached_to_leaves",
+        "probability": 0.5,
+        "exclusion_radius_xz": 1,
+        "exclusion_radius_y": 0,
+        "required_empty_blocks": 4,
+        "block_provider": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "weight": 15,
+              "data": {
+                "id": "minecraft:shroomlight"
+              }
+            },
+            {
+              "weight": 46,
+              "data": {
+                "id": "minecraft:warped_wart_block"
+              }
+            }
+          ]
+        },
+        "directions": [
+          "down"
+        ]
+      },
+      {
+        "type": "minecraft:attached_to_leaves",
+        "probability": 0.5,
+        "exclusion_radius_xz": 1,
+        "exclusion_radius_y": 1,
+        "required_empty_blocks": 2,
+        "block_provider": {
+          "type": "minecraft:simple",
+          "state": {
+            "id": "minecraft:twisting_vines"
+          }
+        },
+        "directions": [
+          "up"
+        ]
+      },
+      {
+        "type": "minecraft:place_on_ground",
+        "tries": 128,
+        "radius": 4,
+        "height": 3,
+        "block_state_provider": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "weight": 25,
+              "data": {
+                "id": "minecraft:nether_sprouts"
+              }
+            },
+            {
+              "weight": 25,
+              "data": {
+                "id": "minecraft:warped_roots"
+              }
+            },
+            {
+              "weight": 12,
+              "data": {
+                "id": "minecraft:warped_fungus"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "below_trunk_provider": {
+      "type": "minecraft:simple",
+        "state": {
+          "id": "minecraft:warped_nylium"
+        }
+    },
+    "foliage_placer": {
+      "type": "minecraft:cherry_foliage_placer",
+      "height": 4,
+      "offset": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 1,
+        "max_inclusive": 2
+      },
+      "radius": 3,
+      "wide_bottom_layer_hole_chance": 0,
+      "corner_hole_chance": 1,
+      "hanging_leaves_chance": 0.6,
+      "hanging_leaves_extension_chance": 1
+    },
+    "foliage_provider": {
+      "type": "minecraft:weighted",
+      "entries": [
+        {
+          "weight": 25,
+          "data": {
+            "id": "minecraft:warped_wart_block"
+          }
+        }
+      ]
+    },
+    "ignore_vines": true,
+    "minimum_size": {
+      "type": "minecraft:two_layers_feature_size",
+      "limit": 1,
+      "lower_size": 0,
+      "upper_size": 1
+    },
+    "trunk_placer": {
+      "type": "minecraft:straight_trunk_placer",
+      "base_height": 5,
+      "height_rand_a": 1,
+      "height_rand_b": 2
+    },
+    "trunk_provider": {
+      "type": "minecraft:simple",
+      "state": {
+        "id": "minecraft:warped_hyphae",
+        "properties": {
+          "axis": "y"
+        }
+      }
+    }
+  
+}
